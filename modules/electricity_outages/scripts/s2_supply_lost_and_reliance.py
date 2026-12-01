@@ -1,7 +1,7 @@
 """Share of supply lost (lambda, lambda_ops), exposure-controlled loss regressions, and the
 conversion of the outage-loss gap into the model's reliance measure.
 
-Manuscript results (v17 numbering):
+Manuscript results (v20 numbering):
   Table S4 (all rows) and Section S3.1
   Table 3, rows 7-8 ("+ share of supply lost"; "Supply lost (pp), if outages")
   Section 3.3, "Exposure" paragraph (calendar-time and operating-hours shares; 26% coefficient change)

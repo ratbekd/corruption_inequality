@@ -10,7 +10,8 @@ All four analysis scripts import this module. It
 The external input is looked up in this order:
   1. --raw PATH on the command line;
   2. the environment variable WBES_STANDARDIZED_DTA;
-  3. ../input/New_Comprehensive_October_26_2026.dta (relative to this folder).
+  3. ../input/WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta
+     (relative to this folder).
 If it is not found, scripts exit with code 3 (EXIT_MISSING_INPUT), which the master
 runner reports as "skipped: external input missing".
 """
@@ -44,9 +45,9 @@ PIP_CSV = ROOT / 'modules' / 'official_pip_results' / 'official_pip' / 'inputs' 
 WGI_CSV = ROOT / 'modules' / 'official_pip_results' / 'official_pip' / 'reference_inputs' / 'wgi_cc_2026.csv'
 SURVEY_LIST = INPUTS / 'paper_economy_waves.csv'
 
-RAW_NAME = 'New_Comprehensive_October_26_2026.dta'
-RAW_SHA256 = '1d777aae8c382030773a57d53cdded3615eb71fec89580b6e965d2b1baf87b88'
-RAW_BYTES = 1502372693
+RAW_NAME = 'WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta'
+RAW_SHA256 = 'd3f67cb3dae1885881ebda1491488234b268bd2c8de032e7e95bde8185d2d0ac'
+RAW_BYTES = 1908951970
 EXIT_MISSING_INPUT = 3
 
 # Columns read from the standardized file (see README for definitions).
@@ -57,7 +58,10 @@ COLUMNS = ['idstd', 'country', 'sector_MS', 'a3ax', 'c3', 'c5', 'c6', 'c7', 'c8'
 NAME_MAP = {'BurkinaFaso': 'Burkina Faso', "CÃ´te d'Ivoire": 'Côte d’Ivoire',
             "Côte d'Ivoire": 'Côte d’Ivoire', 'DRC': 'Democratic Republic of the Congo',
             'ElSalvador': 'El Salvador', 'Russia': 'Russian Federation', 'SouthAfrica': 'South Africa',
-            'Turkiye': 'Türkiye', 'West Bank And Gaza': 'West Bank and Gaza'}
+            'Turkiye': 'Türkiye', 'West Bank And Gaza': 'West Bank and Gaza',
+            "Cote d'Ivoire": 'Côte d’Ivoire', 'Southafrica': 'South Africa'}
+# "Cote d'Ivoire" and "Southafrica" are the spellings in the 11 November 2026 release used in the
+# manuscript; the other entries also cover the 26 October 2026 release.
 
 sys.path.insert(0, str(EST_DIR))
 from estimators import fit  # noqa: E402  (the paper's estimator)
@@ -136,7 +140,8 @@ def build_sample(raw_df, sample='harmonized'):
     """Establishment sample used in Sections 3.3-3.4 and Supplementary Section S3.
 
     sample='harmonized': surveys from 2009 matched by economy and wave to the 289 surveys of
-    the harmonized payment sample (inputs/paper_economy_waves.csv); 281 match.
+    the harmonized payment sample (inputs/paper_economy_waves.csv); 283 match in the
+    11 November 2026 release.
     sample='all': all surveys from 2009."""
     d = raw_df.copy()
     m = d['country'].astype(str).str.extract(r'^(.*?)(\d{4})$')
@@ -161,7 +166,7 @@ def build_sample(raw_df, sample='harmonized'):
     d['generator_pp'] = np.where(c10 == 1, 100., np.where(c10 == 2, 0., np.nan))
     d['outages_month'] = clean(d['c7']).where(c6 == 1)
     d['log1p_outages'] = np.log1p(d['outages_month'])
-    # Share of supply lost (lambda in the v17 manuscript; phi in earlier drafts): outages per
+    # Share of supply lost (lambda in the manuscript; phi in earlier drafts): outages per
     # month x hours per outage (c8) / 730 hours, capped at one. Under random timing this is also
     # the share of operating time lost. lambda_ops assumes every outage falls in operating hours
     # (f2, hours per week).

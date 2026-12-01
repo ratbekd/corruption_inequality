@@ -1,7 +1,8 @@
 """Offline replication from bundled analytical inputs. No PDF is generated.
 
 The electricity step needs one external input that the package cannot ship: the World Bank
-Enterprise Surveys standardized file New_Comprehensive_October_26_2026.dta (see
+Enterprise Surveys standardized file
+WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta (see
 modules/electricity_outages/README.md). Pass its path with --wbes-standardized, set
 WBES_STANDARDIZED_DTA, or place it in modules/electricity_outages/input/. Without it the step
 is reported as skipped and every other step still runs."""
@@ -65,7 +66,7 @@ def main():
  p.add_argument('--quick',action='store_true',help='Skip heavy resampling and its dependent verification; this is NOT full replication.')
  p.add_argument('--only',nargs='+',choices=list(STEPS),help='Run selected steps, in pipeline order. Dependencies must already exist.')
  p.add_argument('--list',action='store_true')
- p.add_argument('--wbes-standardized',metavar='PATH',help='Path to New_Comprehensive_October_26_2026.dta for the electricity step.')
+ p.add_argument('--wbes-standardized',metavar='PATH',help='Path to WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta for the electricity step.')
  args=p.parse_args()
  if args.list:
   print('\n'.join(STEPS));return

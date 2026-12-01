@@ -1,10 +1,10 @@
 {
- "loss_gap_if_outage_pp": 0.603319873268388,
+ "loss_gap_if_outage_pp": 0.6068234493323255,
  "loss_gap_if_outage_ci": [
-  0.37831536841976215,
-  0.8283243781170139
+  0.3839750809677888,
+  0.8296718176968619
  ],
- "loss_gap_all_pp": 0.18911560596443863,
+ "loss_gap_all_pp": 0.19301609340940412,
  "payment_contrast_payers_pp": 0.8086680170030907,
  "payment_contrast_all_pp": 0.13187014998771698,
  "payment_coefficients": {
@@ -12,15 +12,15 @@
   "positive_shares": -0.5024536894250664,
   "source": "expanded_analysis/firm_panel_expansion/hurdle_bootstrap/reproduce_results.json"
  },
- "mean_lambda": 0.05104733831208991,
+ "mean_lambda": 0.05180387648297941,
  "ops_control_change": {
-  "without": -0.6505435343823541,
-  "with_control": -0.4824855750439732,
+  "without": -0.6535284715074209,
+  "with_control": -0.48003240717510876,
   "per_doubling": [
-   -0.4509224166886306,
-   -0.3344335160025739
+   -0.45299141744101934,
+   -0.3327331096108303
   ],
-  "reduction_share": 0.2583346854687293
+  "reduction_share": 0.26547590793118503
  },
  "scenario_RQ": {
   "0.03": 32.333333333333336,

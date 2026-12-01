@@ -1,5 +1,5 @@
 {
- "source": "New_Comprehensive_October_26_2026.dta",
+ "source": "WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta",
  "waves": "2009 onward",
  "samples": {
   "harmonized": "surveys matched to inputs/paper_economy_waves.csv",
