@@ -1,14 +1,14 @@
 """Run every electricity analysis, then verify the results.
 
 Usage:
-  python run_all.py [--raw PATH_TO_New_Comprehensive_October_26_2026.dta]
+  python run_all.py [--raw PATH_TO_STANDARDIZED_DTA]
 
 The standardized Enterprise Surveys file is not shipped with the package (see ../README.md).
 The script looks for it, in order, at --raw, at the WBES_STANDARDIZED_DTA environment variable,
-and at ../input/New_Comprehensive_October_26_2026.dta. If none exists it exits with code 3,
+and at ../input/ under the documented file name. If none exists it exits with code 3,
 which reproduce_all.py reports as "skipped: external input missing".
 
-Runtime: about 4-5 minutes in total on one core, including the first read of the 1.5 GB file;
+Runtime: about 4-5 minutes in total on one core, including the first read of the 1.9 GB file;
 later runs reuse a cached column subset in ../work/.
 """
 import os

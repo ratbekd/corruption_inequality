@@ -5,6 +5,7 @@ venv/
 
 # Restricted inputs: provider terms bar redistribution (see DATA_ACCESS.md)
 New_Comprehensive_*.dta
+WBES-Combined-Standardized-*.dta
 modules/electricity_outages/input/*.dta
 modules/public_empirical/raw/
 modules/positive_share/data/

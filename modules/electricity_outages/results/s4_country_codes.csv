@@ -67,6 +67,8 @@ Democratic Republic of the Congo,COD,2010,6.02085337565149,harmonized
 Democratic Republic of the Congo,COD,2013,6.092070589859545,harmonized
 Denmark,DNK,2020,10.93193763621599,harmonized
 Denmark,DNK,2025,10.985749980450018,harmonized
+Dominican Republic,DOM,2010,8.642319216205266,harmonized
+Dominican Republic,DOM,2016,8.87874176696129,harmonized
 Ecuador,ECU,2010,8.521624109159822,harmonized
 Ecuador,ECU,2017,8.716744220594295,harmonized
 Ecuador,ECU,2024,8.699413728218833,harmonized
@@ -287,8 +289,8 @@ Albania,ALB,2019,8.53157654989607,all
 Albania,ALB,2025,,all
 Angola,AGO,2010,8.155812286778705,all
 Angola,AGO,2024,,all
+Antigua and Barbuda,ATG,2010,,all
 Antigua and Barbuda,ATG,2025,,all
-Antiguaandbarbuda,ATG,2010,,all
 Argentina,ARG,2010,,all
 Argentina,ARG,2017,,all
 Argentina,ARG,2026,,all
@@ -387,9 +389,9 @@ Denmark,DNK,2025,10.985749980450018,all
 Djibouti,DJI,2013,7.668625449134449,all
 Djibouti,DJI,2025,,all
 Dominica,DMA,2010,,all
+Dominican Republic,DOM,2010,8.642319216205266,all
+Dominican Republic,DOM,2016,8.87874176696129,all
 Dominican Republic,DOM,2025,9.123523978409294,all
-DominicanRepublic,DOM,2010,8.642319216205266,all
-DominicanRepublic,DOM,2016,8.87874176696129,all
 Ecuador,ECU,2010,8.521624109159822,all
 Ecuador,ECU,2017,8.716744220594295,all
 Ecuador,ECU,2024,8.699413728218833,all
@@ -530,7 +532,7 @@ Mauritius,MUS,2009,8.95122129986796,all
 Mauritius,MUS,2023,,all
 Mexico,MEX,2010,9.147301229764578,all
 Mexico,MEX,2023,9.226580179939697,all
-Micronesia,FSM,2009,7.942223896198805,all
+"Micronesia, Fed. Sts.",FSM,2009,7.942223896198805,all
 Moldova,MDA,2009,7.6577286177050174,all
 Moldova,MDA,2013,7.865514311622449,all
 Moldova,MDA,2019,8.14284217837886,all
@@ -607,7 +609,7 @@ Samoa,WSM,2009,8.272567523165439,all
 Samoa,WSM,2023,,all
 Sao Tome and Principe,STP,2025,,all
 Saudi Arabia,SAU,2022,,all
-SaudiArabia,SAU,2025,,all
+Saudi Arabia,SAU,2025,,all
 Senegal,SEN,2014,7.112731496990829,all
 Senegal,SEN,2024,7.2545593231464895,all
 Serbia,SRB,2009,8.626587714867293,all
@@ -636,11 +638,11 @@ Spain,ESP,2021,10.192619682417382,all
 Spain,ESP,2024,10.259714515507623,all
 SriLanka,LKA,2011,8.08171518934658,all
 SriLanka,LKA,2025,,all
+St. Lucia,LCA,2010,9.203732752781855,all
 St. Lucia,LCA,2025,,all
-St. Vincent and the Grenadines,VCT,2025,,all
-StKittsandNevis,KNA,2010,,all
-StLucia,LCA,2010,9.203732752781855,all
-StVincentandGrenadines,VCT,2010,,all
+Stkittsandnevis,KNA,2010,,all
+Stvincentandthegrenadines,VCT,2010,,all
+Stvincentandthegrenadines,VCT,2025,,all
 Sudan,SDN,2014,7.175787793476717,all
 Suriname,SUR,2010,,all
 Suriname,SUR,2018,,all

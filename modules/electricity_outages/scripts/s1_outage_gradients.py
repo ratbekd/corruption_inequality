@@ -1,6 +1,6 @@
 """Outage, loss and generator gradients by establishment size.
 
-Manuscript results (v17 numbering):
+Manuscript results (v20 numbering):
   Table 3, rows 1-6 (per doubling of employment, harmonized surveys)
   Table S3, Panels A (harmonized surveys) and B (all surveys from 2009)
   Section S3 "Robustness": leave-one-country-out range of the loss gradient and

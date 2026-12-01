@@ -1,6 +1,6 @@
 """National corruption and electricity supply, with and without an income control.
 
-Manuscript results (v17/v18 numbering):
+Manuscript results (v20 numbering):
   Table 5 and Section 3.4 (share of supply lost; per standard deviation of corruption)
   Table S6 and Section S3.3 (all outcomes, both samples, between and within countries)
 

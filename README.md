@@ -1,6 +1,6 @@
 # Corruption and inequality: replication code
 
-This repository holds the code, documentation, saved results and public country-level inputs for the paper "Corruption and inequality" (version 18 and its supplement). The paper itself is not included. Table and section numbers in the documentation follow version 18.
+This repository holds the code, documentation, saved results and public country-level inputs for the paper "Corruption and inequality" (version 20 and its supplement). The paper itself is not included. Table and section numbers in the documentation follow version 18.
 
 The repository is a public subset of the full replication package. It leaves out data files whose providers do not allow redistribution. `DATA_ACCESS.md` lists each of them, says where to obtain it and where to put it.
 

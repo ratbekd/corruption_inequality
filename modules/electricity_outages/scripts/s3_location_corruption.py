@@ -1,6 +1,6 @@
 """Location-level corruption, electricity service and the small-firm loss gradient.
 
-Manuscript results (v17/v18 numbering):
+Manuscript results (v20 numbering):
   Table S5 (Panels A and B, with the Holm-adjusted p-values in its note) and Section S3.2
   The one-sentence summary of these results in Section 3.4
 

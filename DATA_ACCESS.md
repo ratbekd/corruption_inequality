@@ -6,7 +6,7 @@ The providers of the files below do not allow redistribution, so this public rep
 
 Enterprise Surveys microdata are free to registered users of the Enterprise Surveys portal (<https://www.enterprisesurveys.org/en/survey-datasets>), but the data-use terms bar redistribution.
 
-**Standardized cross-country file.** `New_Comprehensive_October_26_2026.dta`, used by the electricity step. Download steps, version and SHA-256 hashes are in `modules/electricity_outages/README.md`. Pass it with `python reproduce_all.py --wbes-standardized PATH`.
+**Standardized cross-country file.** `WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta` (release of 11 November 2026), used by the electricity step. Download steps, version and SHA-256 hashes are in `modules/electricity_outages/README.md`. Pass it with `python reproduce_all.py --wbes-standardized PATH`.
 
 **Harmonized firm-level files.** These files hold one row per firm interview or firm pair. They were built from the Enterprise Surveys country and panel releases listed in `expanded_analysis/firm_panel_expansion/selected_sources.csv` and `source_metadata.json` (archive names and SHA-256 hashes).
 

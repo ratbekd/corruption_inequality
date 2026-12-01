@@ -1,6 +1,6 @@
 """Write inputs/paper_economy_waves.csv: the 289 economy-wave surveys of the harmonized payment sample.
 
-The electricity analyses restrict the standardized file to these surveys (281 match).
+The electricity analyses restrict the standardized file to these surveys (283 match in the 11 November 2026 release).
 Source: expanded_analysis/firm_panel_expansion/cache/analytical_interviews.csv (bundled).
 Run: python make_survey_list.py
 """
