@@ -1,0 +1,71 @@
+A FOCUSED STRATEGY FOR THE FOUR MECHANISMS
+
+1. Regressive bribes paid by producers
+Data requirement: independently reported own-producer payment amounts, true
+zeros/refusals/missingness, sales or output, service contact/type, and consistent
+producer identifiers. A native payment amount must not be reconstructed from
+a sales share and then offered as independent evidence of an amount-size slope.
+Prediction: within a comparable contact and bargaining regime, positive payment
+amounts rise less than proportionately with productive receipts. Estimate
+participation separately from positive payments. A subunit payment elasticity
+is a falsifiable conditional pattern, not identification of a fixed processing
+cost by itself. A positive fitted intercept needs supported scale variation.
+Current Olken archive: no own-producer bribe amounts. Project leakage is a
+different corruption measure. This mechanism remains unsupported by that archive.
+
+2. Corruption-induced earnings losses
+Data requirement: producer earnings/profits, revenues and reconciled cost
+accounts before and after independently justified enforcement variation, with
+initial groups fixed before treatment and complete follow-up status.
+Primary design: treatment ITT on earnings, plus prespecified initial-group
+heterogeneity, with correct assignment-level inference. Verify whether bribes
+are already included in costs; subtracting them twice or regressing an outcome
+constructed by subtracting bribes on bribes creates mechanical evidence.
+A randomized enforcement intervention can affect both bribes and services.
+It is therefore not automatically an excluded instrument for a direct bribe
+coefficient. Distinguishing direct payment and quality channels needs extra
+measurement and stronger identifying assumptions than a treatment effect.
+Current Olken archive: it identifies an audit-extraction component, not firm
+net-earnings losses. A household employment indicator is not total earnings.
+
+3. The inequality hump
+Data requirement: comparable net-earnings distributions, fixed cohorts/weights,
+actual corruption exposure with broad support, and sufficient independent units.
+Estimate dispersion directly; a growth-rank interaction is not a dispersion
+change. Separate the cohort accounting from entry, exit and observation effects.
+Compare a quadratic and a prespecified spline; test both endpoint slopes, report
+turning-point uncertainty and countries/markets on both sides. Do not impose a
+hump or use a fitted peak with unbounded uncertainty to classify regimes.
+Without exogenous exposure variation this remains a conditional shape test.
+A binary audit experiment alone cannot trace the full dose-response hump.
+Current Olken archive: expenditure discrepancies and project outcomes do not
+supply the model's producer earnings distribution; no hump regression is run.
+
+4. Full inequality -> monitoring -> corruption feedback
+Identification requirement: a valid pretreatment concentration measure, mean
+resources, observed monitoring, subsequent extraction, and variation that
+separates changes in concentration from other causes and endogenous monitoring.
+One randomized audit identifies neither the cause of private monitoring nor
+the effect of concentration. Poverty prevalence is not resource concentration.
+Do not create a baseline Gini from the small late-project Olken household
+sample: the proxy is predicted from assets and observed after assignment.
+Options: independent variation in resource concentration and monitoring access;
+or a clearly conditional structural/accounting exercise with independently
+disciplined inputs, comparable units and sensitivity ranges. The model's loop
+gain is not identified by multiplying unrelated regressions from different
+populations. No structural calibration or causal mediation is claimed here.
+
+PRIORITY AND GO/NO-GO
+Use Olken as a credited, reproduced enforcement-extraction benchmark. Its
+participation and elite-capture analyses are already published, so replaying
+them is not a new contribution. Do not select post-treatment resource splits
+or switch outcome definitions to find significance.
+The next candidate audit should target one producer panel that jointly records
+payment incidence/amounts and economic accounts. The official UNU-WIDER Viet
+Nam SME database is a candidate: it provides enterprise and accounts modules
+and lists 2011/2013/2015 access via a form. Own versus typical-firm payment
+wording, native amounts, dates and panel identifiers still require verification.
+This is not a claim that all necessary variables or a defensible shock exist.
+If only conditional producer patterns are feasible, report them as such and
+retain the feedback as a theoretical/conditional account. No dataset currently
+in this archive can causally identify all four mechanisms.

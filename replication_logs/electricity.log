@@ -1,0 +1,252 @@
+
+=== s1_outage_gradients.py ===
+harmonized surveys 281 countries 118
+all surveys 423 countries 186
+wrote results/s1_outage_gradients.csv
+wrote results/s1_leave_one_out.csv
+leave-one-out range: -0.4003 (without Papua New Guinea) to -0.3538 (without Nicaragua)
+wrote results/s1_loss_by_size_class.csv
+        sample                               model  estimate      se  doubling  weighted_mean       n  countries
+0   harmonized                 generator_ownership    9.4813  0.4130    6.5719        35.6083  176609        118
+1   harmonized                    outage_incidence    1.4999  0.2342    1.0397        54.6169  185128        118
+2   harmonized                   outages_per_month    0.0340  0.2362    0.0236         9.8666   78203        118
+3   harmonized                            loss_all   -0.1175  0.0498   -0.0814         3.3499  157079        118
+4   harmonized                      loss_if_outage   -0.3749  0.0706   -0.2598         5.6421   55174        116
+5   harmonized            loss_if_outage_frequency   -0.4007  0.0686   -0.2777         5.6599   52297        115
+7   harmonized  loss_if_outage_frequency_generator   -0.4240  0.0782   -0.2939         5.6413   50517        114
+10  harmonized               self_generation_share   -0.0860  0.2000   -0.0596        20.6035   49218        115
+11         all                 generator_ownership    9.4526  0.3526    6.5520        34.7292  250647        185
+12         all                    outage_incidence    1.0126  0.1895    0.7019        52.2674  259595        186
+13         all                   outages_per_month    0.0811  0.1636    0.0562         7.7208  106067        179
+14         all                            loss_all   -0.0881  0.0336   -0.0611         2.4628  224084        186
+15         all                      loss_if_outage   -0.2731  0.0516   -0.1893         4.3766   77033        178
+16         all            loss_if_outage_frequency   -0.2920  0.0501   -0.2024         4.3654   73210        177
+18         all  loss_if_outage_frequency_generator   -0.3085  0.0556   -0.2138         4.3620   71149        176
+21         all               self_generation_share   -0.0062  0.1699   -0.0043        19.3192   67788        172
+
+=== s2_supply_lost_and_reliance.py ===
+wrote results/s2_supply_lost_models.csv
+wrote results/s2_supply_lost_descriptives.csv
+wrote results/s2_reliance_conversions.csv
+wrote results/s2_contrasts.json
+                        model            term  estimate      se   ci_low  ci_high  weighted_mean      n  countries
+0              loss_if_outage  log_employment   -0.3749  0.0706  -0.5147  -0.2351         5.6421  55174        116
+1             lambda_gradient  log_employment   -0.0447  0.0490  -0.1417   0.0523         5.1764  64861        118
+2         lambda_ops_gradient  log_employment   -0.0088  0.0018  -0.0124  -0.0052         0.1493  28814        101
+3             loss_log_lambda  log_employment   -0.3920  0.0686  -0.5279  -0.2561         5.9840  45708        112
+4             loss_log_lambda         log_phi    1.3211  0.0974   1.1282   1.5140         5.9840  45708        112
+5   loss_on_lambda_ops_sample  log_employment   -0.6505  0.1257  -0.9005  -0.4006         8.0227  19786         84
+6         loss_log_lambda_ops  log_employment   -0.4825  0.1179  -0.7170  -0.2479         8.0227  19786         84
+7         loss_log_lambda_ops     log_phi_ops    1.5483  0.1574   1.2352   1.8614         8.0227  19786         84
+8     loss_lambda_interaction             phi   20.8233  2.5210  15.8276  25.8189         5.9795  45870        112
+9     loss_lambda_interaction    phi_x_logemp   -0.9807  0.6963  -2.3605   0.3991         5.9795  45870        112
+10    loss_lambda_interaction  log_employment   -0.3750  0.0666  -0.5070  -0.2430         5.9795  45870        112
+            group      n  countries  mean_lambda  median_lambda  p90_lambda  mean_loss  loss_to_lambda
+0             all  47576        118       0.0510         0.0072      0.1233     5.8254          1.1412
+1     small (<20)  22364        118       0.0577         0.0082      0.1397     6.5498          1.1358
+2  medium (20-99)  16303        118       0.0467         0.0068      0.1096     5.3317          1.1417
+3    large (100+)   8909        118       0.0396         0.0055      0.0822     4.6146          1.1645
+                                    conversion  reliance_pp  ci_low  ci_high  ratio_to_payer_contrast  scenarios_satisfied_of_5  ratio_to_all_contrast
+0                            lambda set to one        0.603     NaN      NaN                    0.746                       2.0                    NaN
+1  loss per unit of supply lost varies by size        1.578  -0.642    3.799                    1.952                       3.0                    NaN
+2                       measured common lambda       11.819     NaN      NaN                   14.615                       4.0                    NaN
+3        lambda set to one, all establishments        0.189   0.030    0.348                      NaN                       NaN                  1.434
+{
+ "loss_gap_if_outage_pp": 0.6033198732683879,
+ "loss_gap_if_outage_ci": [
+  0.37831536841976204,
+  0.8283243781170136
+ ],
+ "loss_gap_all_pp": 0.18911560596443872,
+ "payment_contrast_payers_pp": 0.8086680170030907,
+ "payment_contrast_all_pp": 0.13187014998771698,
+ "payment_coefficients": {
+  "all_valid": -0.08193553101298433,
+  "positive_shares": -0.5024536894250664,
+  "source": "expanded_analysis/firm_panel_expansion/hurdle_bootstrap/reproduce_results.json"
+ },
+ "mean_lambda": 0.05104733831208991,
+ "ops_control_change": {
+  "without": -0.6505435343823542,
+  "with_control": -0.4824855750439733,
+  "per_doubling": [
+   -0.45092241668863065,
+   -0.334433516002574
+  ],
+  "reduction_share": 0.2583346854687292
+ },
+ "scenario_RQ": {
+  "0.03": 32.333333333333336,
+  "0.3": 2.3333333333333335,
+  "0.5": 1.0,
+  "0.9": 0.11111111111111108,
+  "2.0": 0.5
+ }
+}
+
+=== s3_location_corruption.py ===
+wrote results/s3_location_corruption_models.csv
+wrote results/s3_location_corruption_holm.csv
+wrote results/s3_location_corruption_measures.csv
+   panel                        model                term  estimate      se       p       n  countries
+0      A       A:outage_any~corr_elec           corr_elec   -0.1218  1.4999  0.9354   99259        118
+1      A       A:outage_any~corr_elec      log_employment    1.4336  0.2730  0.0000   99259        118
+2      A    A:outages_month~corr_elec           corr_elec    0.2583  0.3603  0.4748   46406        118
+3      A    A:outages_month~corr_elec      log_employment    0.1143  0.2332  0.6248   46406        118
+4      A           A:phi_pp~corr_elec           corr_elec   -0.1399  0.6178  0.8212   37988        117
+5      A           A:phi_pp~corr_elec      log_employment   -0.0861  0.0537  0.1114   37988        117
+6      A         A:loss_all~corr_elec           corr_elec   -0.1557  0.2460  0.5281   81321        118
+7      A         A:loss_all~corr_elec      log_employment   -0.1238  0.0667  0.0658   81321        118
+8      B        B:loss_all~corr_elecx      log_employment   -0.1337  0.0649  0.0416   81305        118
+9      B        B:loss_all~corr_elecx  corr_elec_x_logemp   -0.0750  0.0657  0.2555   81305        118
+10     B  B:loss_if_outage~corr_elecx      log_employment   -0.4157  0.0877  0.0000   31478        114
+11     B  B:loss_if_outage~corr_elecx  corr_elec_x_logemp   -0.0479  0.0722  0.5088   31478        114
+12     A        A:outage_any~corr_pay            corr_pay   -0.9740  0.6652  0.1458  173413        118
+13     A        A:outage_any~corr_pay      log_employment    1.6240  0.2438  0.0000  173413        118
+14     A     A:outages_month~corr_pay            corr_pay    1.0773  0.7818  0.1708   73854        118
+15     A     A:outages_month~corr_pay      log_employment    0.0200  0.2485  0.9360   73854        118
+16     A            A:phi_pp~corr_pay            corr_pay   -0.1056  0.4965  0.8319   61579        118
+17     A            A:phi_pp~corr_pay      log_employment   -0.1213  0.0646  0.0628   61579        118
+18     A          A:loss_all~corr_pay            corr_pay    0.0249  0.1705  0.8841  149124        118
+19     A          A:loss_all~corr_pay      log_employment   -0.1320  0.0567  0.0217  149124        118
+20     B         B:loss_all~corr_payx      log_employment   -0.1220  0.0493  0.0147  149058        118
+21     B         B:loss_all~corr_payx   corr_pay_x_logemp    0.0069  0.0505  0.8923  149058        118
+22     B   B:loss_if_outage~corr_payx      log_employment   -0.3728  0.0708  0.0000   53645        116
+23     B   B:loss_if_outage~corr_payx   corr_pay_x_logemp   -0.1203  0.0628  0.0579   53645        116
+24     A       A:outage_any~corr_obst           corr_obst    1.5565  1.2589  0.2188  184588        118
+25     A       A:outage_any~corr_obst      log_employment    1.4416  0.2462  0.0000  184588        118
+26     A    A:outages_month~corr_obst           corr_obst    1.5610  1.2310  0.2073   78615        118
+27     A    A:outages_month~corr_obst      log_employment    0.0334  0.2481  0.8930   78615        118
+28     A           A:phi_pp~corr_obst           corr_obst    0.4339  0.5164  0.4025   65701        118
+29     A           A:phi_pp~corr_obst      log_employment   -0.1098  0.0659  0.0985   65701        118
+30     A         A:loss_all~corr_obst           corr_obst   -0.1294  0.2428  0.5950  156735        118
+31     A         A:loss_all~corr_obst      log_employment   -0.1272  0.0563  0.0258  156735        118
+32     B        B:loss_all~corr_obstx      log_employment   -0.1067  0.0455  0.0206  156632        118
+33     B        B:loss_all~corr_obstx  corr_obst_x_logemp   -0.1077  0.0523  0.0418  156632        118
+34     B  B:loss_if_outage~corr_obstx      log_employment   -0.3575  0.0656  0.0000   55045        116
+35     B  B:loss_if_outage~corr_obstx  corr_obst_x_logemp   -0.1526  0.0589  0.0108   55045        116
+     measure         outcome  estimate       p  holm_primary_family  holm_all_six  steepening_share
+0  corr_elec        loss_all   -0.0750  0.2555                  NaN        0.7664            0.5613
+1  corr_elec  loss_if_outage   -0.0479  0.5088               0.5088        1.0000            0.1151
+2   corr_pay        loss_all    0.0069  0.8923                  NaN        1.0000           -0.0561
+3   corr_pay  loss_if_outage   -0.1203  0.0579               0.1157        0.2314            0.3228
+4  corr_obst        loss_all   -0.1077  0.0418                  NaN        0.2090            1.0091
+5  corr_obst  loss_if_outage   -0.1526  0.0108               0.0324        0.0648            0.4269
+
+=== s4_national_corruption.py ===
+harmonized done
+all done
+wrote results/s4_national_models.csv
+wrote results/s4_national_measures.csv
+wrote results/s4_country_codes.csv
+wrote results/s4_table5.csv
+wrote results/s4_holm_supply_lost.csv
+     measure  between_no_control  between_no_control_se  between_no_control_p  between_log_gdp  between_log_gdp_se  between_log_gdp_p  between_log_gdp_all_surveys  between_log_gdp_all_surveys_se  between_log_gdp_all_surveys_p  within_log_gdp  within_log_gdp_se  within_log_gdp_p
+0   corr_wgi               3.051                  0.684                   0.0            2.829               1.123              0.013                        3.243                           1.147                          0.005           0.407              0.293             0.168
+1  corr_elec               4.129                  1.007                   0.0            4.030               1.174              0.001                        2.923                           0.910                          0.002           0.289              0.288             0.317
+2   corr_pay               2.156                  0.480                   0.0            1.878               0.509              0.000                        3.235                           1.099                          0.004           0.488              0.531             0.360
+3  corr_obst               2.906                  0.798                   0.0            2.554               0.898              0.005                        2.593                           0.967                          0.008          -0.442              0.429             0.305
+      measure  estimate_per_sd       p      n  countries  country_waves  weighted_mean    holm
+11   corr_wgi           2.8286  0.0132  61344        112            246         5.3522  0.0132
+31  corr_obst           2.5542  0.0053  61344        112            246         5.3522  0.0106
+51   corr_pay           1.8779  0.0003  60387        112            245         5.3209  0.0014
+71  corr_elec           4.0302  0.0008  61261        112            243         5.4097  0.0025
+       sample    measure  country_waves_with_measure  countries_multiwave  country_waves_multiwave  sd_between  sd_within
+0  harmonized   corr_wgi                         281                  105                      268       0.809      0.136
+1  harmonized  corr_obst                         281                  105                      268       0.786      0.381
+2  harmonized   corr_pay                         279                  104                      265       2.458      1.886
+3  harmonized  corr_elec                         276                  105                      263       0.140      0.070
+4         all   corr_wgi                         420                  140                      375       0.895      0.157
+5         all  corr_obst                         423                  141                      378       0.786      0.385
+6         all   corr_pay                         421                  140                      375       2.842      2.141
+7         all  corr_elec                         403                  136                      361       0.136      0.075
+
+=== verify.py ===
+PASS reference s1_leave_one_out.csv
+PASS reference s1_loss_by_size_class.csv
+PASS reference s1_outage_gradients.csv
+PASS reference s2_reliance_conversions.csv
+PASS reference s2_supply_lost_descriptives.csv
+PASS reference s2_supply_lost_models.csv
+PASS reference s3_location_corruption_holm.csv
+PASS reference s3_location_corruption_measures.csv
+PASS reference s3_location_corruption_models.csv
+PASS reference s4_country_codes.csv
+PASS reference s4_holm_supply_lost.csv
+PASS reference s4_national_measures.csv
+PASS reference s4_national_models.csv
+PASS reference s4_table5.csv
+PASS T3 generator per doubling: 6.572 (manuscript 6.6)
+PASS T3 losses if outage per doubling: -0.2598 (manuscript -0.26)
+PASS S3 losses if outage, coefficient: -0.37486 (manuscript -0.375)
+PASS S3 losses if outage, SE: 0.07058 (manuscript 0.071)
+PASS S3 losses if outage, N: 55174.00 (manuscript 55174)
+PASS S3 losses if outage, countries: 116.00 (manuscript 116)
+PASS S3 + frequency: -0.40070 (manuscript -0.401)
+PASS S3 + frequency and generator: -0.42395 (manuscript -0.424)
+PASS S3 all surveys losses if outage: -0.27313 (manuscript -0.273)
+PASS S3 leave-one-out minimum: -0.40033 (manuscript -0.4)
+PASS S3 leave-one-out maximum: -0.35379 (manuscript -0.354)
+PASS S4 loss | log lambda: -0.39199 (manuscript -0.392)
+PASS S4 lambda_ops sample, no control: -0.65054 (manuscript -0.651)
+PASS S4 lambda_ops sample, control: -0.48249 (manuscript -0.482)
+PASS S3.1 mean lambda: 0.05105 (manuscript 0.051)
+PASS S3.1 median lambda: 0.00719 (manuscript 0.007)
+PASS S3.1 p90 lambda: 0.1233 (manuscript 0.12)
+PASS S3.1 loss-to-lambda ratio: 1.1412 (manuscript 1.14)
+PASS T4 lambda = 1: 0.60332 (manuscript 0.603)
+PASS T4 lambda = 1 ratio: 0.7461 (manuscript 0.75)
+PASS T4 interaction: 1.5783 (manuscript 1.58)
+PASS T4 interaction CI low: -0.642 (manuscript -0.6)
+PASS T4 interaction CI high: 3.799 (manuscript 3.8)
+PASS T4 measured lambda: 11.819 (manuscript 11.8)
+PASS T4 measured lambda ratio: 14.615 (manuscript 14.6)
+PASS S1 all-establishment ratio: 1.4341 (manuscript 1.43)
+PASS payer contrast d_s: 0.8087 (manuscript 0.81)
+PASS all-establishment contrast d_s: 0.1319 (manuscript 0.13)
+PASS S5 obstacle x size, losses if outage: -0.15263 (manuscript -0.153)
+PASS S5 obstacle x size, SE: 0.05891 (manuscript 0.059)
+PASS S5 obstacle Holm p (3 measures): 0.03242 (manuscript 0.032)
+PASS S5 payment x size: -0.12034 (manuscript -0.12)
+PASS S5 electricity x size: -0.04786 (manuscript -0.048)
+PASS S5 obstacle x size, all losses: -0.10767 (manuscript -0.108)
+PASS S5 gradient, electricity model: -0.41568 (manuscript -0.416)
+PASS S5 gradient, payment model: -0.37276 (manuscript -0.373)
+PASS S5 gradient, obstacle model: -0.35754 (manuscript -0.358)
+PASS T5 corr_wgi between_no_control: 3.0507 (manuscript 3.05)
+PASS T5 corr_wgi between_log_gdp: 2.8286 (manuscript 2.83)
+PASS T5 corr_wgi between_log_gdp_all_surveys: 3.2428 (manuscript 3.24)
+PASS T5 corr_wgi within_log_gdp: 0.4072 (manuscript 0.41)
+PASS T5 corr_elec between_no_control: 4.1292 (manuscript 4.13)
+PASS T5 corr_elec between_log_gdp: 4.0302 (manuscript 4.03)
+PASS T5 corr_elec between_log_gdp_all_surveys: 2.9225 (manuscript 2.92)
+PASS T5 corr_elec within_log_gdp: 0.2890 (manuscript 0.29)
+PASS T5 corr_pay between_no_control: 2.1560 (manuscript 2.16)
+PASS T5 corr_pay between_log_gdp: 1.8779 (manuscript 1.88)
+PASS T5 corr_pay between_log_gdp_all_surveys: 3.2350 (manuscript 3.24)
+PASS T5 corr_pay within_log_gdp: 0.4884 (manuscript 0.49)
+PASS T5 corr_obst between_no_control: 2.9063 (manuscript 2.91)
+PASS T5 corr_obst between_log_gdp: 2.5542 (manuscript 2.55)
+PASS T5 corr_obst between_log_gdp_all_surveys: 2.5934 (manuscript 2.59)
+PASS T5 corr_obst within_log_gdp: -0.4421 (manuscript -0.44)
+PASS T5 largest p (between, log GDP): 0.01321 (manuscript 0.013)
+PASS T5 largest Holm p: 0.01321 (manuscript 0.013)
+PASS T5 establishments: 61344.00 (manuscript 61344)
+PASS T5 countries: 112.00 (manuscript 112)
+PASS T5 country-waves: 246.00 (manuscript 246)
+PASS T5 mean: 5.352 (manuscript 5.4)
+PASS T5 all-surveys countries: 146.00 (manuscript 146)
+PASS T5 multi-wave countries: 90.00 (manuscript 90)
+PASS S3.3 between SD corr_wgi: 0.8092 (manuscript 0.81)
+PASS S3.3 within SD corr_wgi: 0.1360 (manuscript 0.14)
+PASS S3.3 between SD corr_obst: 0.7862 (manuscript 0.79)
+PASS S3.3 within SD corr_obst: 0.3806 (manuscript 0.38)
+PASS S3.3 between SD corr_pay: 2.4578 (manuscript 2.46)
+PASS S3.3 within SD corr_pay: 1.8858 (manuscript 1.89)
+PASS S3.3 between SD corr_elec: 0.1395 (manuscript 0.14)
+PASS S3.3 within SD corr_elec: 0.0700 (manuscript 0.07)
+PASS S3.3 manual name matches: 26.00 (manuscript 26)
+
+All checks passed.
+
+All electricity analyses ran and passed verification.

@@ -1,0 +1,7 @@
+sample,welfare,observations,countries,first_year,last_year,micro,group,imputed
+official_all_matched,consumption,791,122,1996,2025,752,33,6
+official_all_matched,income,1184,74,1996,2025,1178,6,0
+official_nonimputed,consumption,785,121,1996,2025,752,33,0
+official_nonimputed,income,1184,74,1996,2025,1178,6,0
+official_comparable,consumption,541,92,1996,2025,527,14,0
+official_comparable,income,959,67,1996,2025,957,2,0

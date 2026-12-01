@@ -1,0 +1,5 @@
+numpy
+pandas
+scipy
+matplotlib
+# Optional: pyreadstat. The supplied classic-compression SAV has a local fallback.

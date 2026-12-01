@@ -1,0 +1,8 @@
+{
+  "models": 12,
+  "max_archived_coefficient_error": 3.9462897949427145e-08,
+  "max_legacy_archived_se_error": 3.589611105581092e-08,
+  "max_legacy_archived_p_error": 5.591403118287985e-08,
+  "max_fullrank_archived_se_difference": 0.004460843367728604,
+  "note": "Archive targets and journal benchmarks are distinct. All covariance corrections use full design rank and subdistrict clusters; the legacy archived areg scale excludes absorbed FE in the N-k correction, reported separately for faithful reproduction; full-rank corrections are not passed off as archived inference. No new interaction fitted."
+}

@@ -1,0 +1,27 @@
+{
+  "analysis_date": "2026-11-05",
+  "requested_PIP_version": "20260922_2021_01_02_PROD",
+  "requested_version_note": "Specified in the download link; response CSV contains PPP conversion factors but no embedded release/version identifier.",
+  "sources": [
+    {
+      "file": "pip.csv",
+      "bytes": 1252324,
+      "sha256": "12a0b0d0a5d37ef3c1a0253e0f4d7946cdb20c66a7342eb66ed4e86656cf4022"
+    },
+    {
+      "file": "wgidataset_with_sourcedata-2026.xlsx",
+      "bytes": 10958620,
+      "sha256": "67c38d2e9253fb1a72ee302c3b7c47b2ba7b177a04673163796ca1666f506ecb"
+    },
+    {
+      "file": "wgi_cc_2026.csv",
+      "bytes": 413583,
+      "sha256": "76f39a68f68ff3e95c522164af4cb3743588b8ea4a8164293df74d09f1b0fc83"
+    }
+  ],
+  "main_sample": "official_nonimputed",
+  "all_matched_role": "same-key comparison with former grouped-Gini estimates",
+  "comparable_rule": "Nonimputed; >=2 matched years in one spell; largest matched observation count, then latest ending year, latest starting year, highest comparability code.",
+  "survey_alignment": "PIP reporting_year used for annual WGI matching; fractional survey_year retained without flooring.",
+  "inference": "Country CR1; 499 whole-country bootstrap draws; no causal identification; no extra covariates."
+}

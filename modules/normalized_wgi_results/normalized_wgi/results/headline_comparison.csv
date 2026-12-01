@@ -1,0 +1,13 @@
+sample,welfare,spec,model,n_normalized_score,countries_normalized_score,hump_IUT_p_negative_estimate,hump_IUT_p_normalized_score,turning_point_negative_estimate,turning_point_normalized_score,turning_fieller_95_normalized_score
+official_all_matched,income,country_year_FE,quadratic,1184,74,0.5465503443805717,0.546550345218785,1.257509498059438,0.7732322065719839,all real numbers
+official_all_matched,income,country_year_FE,spline,1184,74,0.3454695841614966,0.3454695852084677,,,
+official_all_matched,consumption,country_year_FE,quadratic,791,122,0.0312799174295964,0.0312799173194412,0.2029702306011175,0.5605155583359029,"[-0.333724, 1.12959]"
+official_all_matched,consumption,country_year_FE,spline,791,122,0.1450169117286046,0.1450169114625706,,,
+official_nonimputed,income,country_year_FE,quadratic,1184,74,0.5465503443805717,0.546550345218785,1.257509498059438,0.7732322065719839,all real numbers
+official_nonimputed,income,country_year_FE,spline,1184,74,0.3454695841614966,0.3454695852084677,,,
+official_nonimputed,consumption,country_year_FE,quadratic,785,121,0.0323975327937284,0.0323975326580263,0.1994069545839372,0.5597967912525079,all real numbers
+official_nonimputed,consumption,country_year_FE,spline,785,121,0.1416319769889161,0.1416319765211893,,,
+official_comparable,income,country_year_FE,quadratic,959,67,0.6004851837840723,0.6004851843695134,3.0351637891690912,1.1318121818968316,all real numbers
+official_comparable,income,country_year_FE,spline,959,67,0.5315358007093784,0.5315358007490205,,,
+official_comparable,consumption,country_year_FE,quadratic,541,92,0.4401801947268735,0.4401801964588847,0.872705484334878,0.6956113705107625,all real numbers
+official_comparable,consumption,country_year_FE,spline,541,92,0.8586229593068382,0.8586229588411779,,,

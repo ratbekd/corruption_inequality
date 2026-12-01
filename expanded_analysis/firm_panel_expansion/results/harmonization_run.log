@@ -1,0 +1,123 @@
+/workspace/scratch/12943a1abe39/firm_panel_expansion/harmonize.py:75: SyntaxWarning: invalid escape sequence '\.'
+  label=labels[n];rev=4 if re.search('rev\.?\s*4',label,re.I) or n.lower().endswith('_v4') else 3 if re.search('rev\.?\s*3',label,re.I) or year<=2021 else None
+/workspace/scratch/12943a1abe39/firm_panel_expansion/harmonize.py:75: SyntaxWarning: invalid escape sequence '\.'
+  label=labels[n];rev=4 if re.search('rev\.?\s*4',label,re.I) or n.lower().endswith('_v4') else 3 if re.search('rev\.?\s*3',label,re.I) or year<=2021 else None
+1 Afghanistan 836 FY 426 market 836
+2 Albania 1277 FY 742 market 1277
+3 Angola 360 FY 0 market 224
+4 Argentina 2045 FY 0 market 2045
+5 Armenia 1280 FY 546 market 1280
+6 Azerbaijan 1363 FY 593 market 1363
+7 Bangladesh 2440 FY 0 market 2440
+8 Belarus 960 FY 600 market 600
+9 Belgium 1212 FY 1212 market 1212
+10 Benin 300 FY 0 market 300
+11 Bhutan 658 FY 155 market 658
+12 Bolivia 726 FY 0 market 726
+13 Bosnia and Herzegovina 1434 FY 713 market 1434
+14 Botswana 268 FY 0 market 267
+15 Brazil 1802 FY 0 market 1802
+16 Bulgaria 2063 FY 1482 market 2063
+17 Burkina Faso 394 FY 0 market 0
+18 Burundi 318 FY 161 market 318
+19 Cabo Verde 156 FY 0 market 0
+20 Cambodia 1364 FY 519 market 892
+21 Cameroon 724 FY 0 market 724
+22 Chad 303 FY 153 market 303
+23 Chile 1033 FY 0 market 1032
+24 China 4889 FY 2189 market 4889
+25 Colombia 1935 FY 0 market 1935
+26 Costa Rica 895 FY 357 market 895
+27 Croatia 923 FY 404 market 923
+28 Cyprus 486 FY 486 market 486
+29 Czechia 1006 FY 502 market 1006
+30 Côte d’Ivoire 887 FY 0 market 869
+31 Democratic Republic of the Congo 888 FY 0 market 886
+32 Denmark 1817 FY 1817 market 1817
+33 Dominican Republic 719 FY 0 market 719
+34 Ecuador 1072 FY 706 market 1072
+35 Egypt 7786 FY 4885 market 7779
+36 El Salvador 1808 FY 729 market 1808
+37 Estonia 906 FY 360 market 906
+38 Ethiopia 1492 FY 0 market 1492
+39 Finland 1361 FY 1361 market 1361
+40 Georgia 1533 FY 1173 market 1533
+41 Ghana 720 FY 0 market 720
+42 Greece 1200 FY 1200 market 1200
+43 Guatemala 935 FY 0 market 935
+44 Guinea 310 FY 160 market 310
+45 Honduras 692 FY 0 market 692
+46 Hungary 2237 FY 1636 market 2237
+47 India 29136 FY 19855 market 29136
+48 Indonesia 2764 FY 0 market 2756
+49 Iraq 1775 FY 0 market 1775
+50 Ireland 1215 FY 1215 market 1215
+51 Italy 1976 FY 1976 market 1976
+52 Jordan 1766 FY 1193 market 1766
+53 Kazakhstan 2590 FY 1446 market 2590
+54 Kenya 2806 FY 2806 market 2806
+55 Kosovo 1012 FY 540 market 1012
+56 Kyrgyz Republic 1219 FY 714 market 984
+57 Lao PDR 1439 FY 332 market 1439
+58 Latvia 966 FY 359 market 966
+59 Lebanon 1093 FY 532 market 1093
+60 Lesotho 451 FY 150 market 310
+61 Liberia 459 FY 158 market 459
+62 Lithuania 904 FY 358 market 904
+63 Malawi 673 FY 0 market 523
+64 Malaysia 2200 FY 2198 market 2200
+65 Mali 545 FY 0 market 537
+66 Malta 483 FY 483 market 483
+67 Mauritius 751 FY 353 market 751
+68 Mexico 2802 FY 1322 market 2802
+69 Moldova 1083 FY 360 market 1083
+70 Mongolia 1082 FY 360 market 1082
+71 Montenegro 567 FY 301 market 567
+72 Morocco 2101 FY 1694 market 2101
+73 Myanmar 1239 FY 607 market 1239
+74 Nepal 1432 FY 582 market 1432
+75 Nicaragua 669 FY 0 market 669
+76 Niger 457 FY 156 market 457
+77 Nigeria 5833 FY 0 market 4485
+78 North Macedonia 1086 FY 360 market 1086
+79 Pakistan 1247 FY 0 market 0
+80 Panama 647 FY 282 market 647
+81 Papua New Guinea 210 FY 145 market 210
+82 Paraguay 1103 FY 742 market 1097
+83 Peru 1990 FY 1990 market 1990
+84 Philippines 3663 FY 1002 market 3663
+85 Poland 4091 FY 3094 market 4091
+86 Portugal 2069 FY 2069 market 2069
+87 Romania 1895 FY 814 market 1895
+88 Russian Federation 6547 FY 1323 market 6547
+89 Rwanda 601 FY 360 market 601
+90 Samoa 266 FY 157 market 266
+91 Senegal 601 FY 0 market 601
+92 Serbia 1611 FY 863 market 1609
+93 Sierra Leone 511 FY 209 market 511
+94 Slovak Republic 1436 FY 893 market 1406
+95 Slovenia 1357 FY 811 market 1357
+96 Solomon Islands 301 FY 150 market 301
+97 South Africa 1097 FY 1097 market 1097
+98 South Sudan 895 FY 157 market 895
+99 Spain 2482 FY 2482 market 2482
+100 Suriname 537 FY 385 market 537
+101 Sweden 1791 FY 1191 market 1791
+102 Tajikistan 711 FY 352 market 711
+103 Tanzania 813 FY 0 market 813
+104 Timor-Leste 514 FY 238 market 364
+105 Togo 305 FY 0 market 305
+106 Tonga 300 FY 150 market 300
+107 Tunisia 1852 FY 1260 market 1852
+108 Türkiye 4423 FY 3079 market 4423
+109 Uganda 1367 FY 605 market 1367
+110 Ukraine 2339 FY 1337 market 2338
+111 Uruguay 1314 FY 707 market 1314
+112 Uzbekistan 1629 FY 1239 market 1629
+113 Vanuatu 239 FY 111 market 239
+114 Venezuela 320 FY 0 market 320
+115 Viet Nam 3077 FY 1028 market 2024
+116 West Bank and Gaza 1159 FY 725 market 1159
+117 Yemen 830 FY 0 market 353
+118 Zambia 1321 FY 601 market 1321
+119 Zimbabwe 1199 FY 600 market 1199

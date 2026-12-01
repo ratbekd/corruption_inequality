@@ -1,0 +1,91 @@
+{
+  "prepared_on": "2026-11-12",
+  "status": "Exploratory continuation; written after inspecting profile summaries, before obtaining either bulk input. Not a preregistration.",
+  "pilot": {
+    "countries": [
+      "India",
+      "Kenya",
+      "Nepal",
+      "Philippines"
+    ],
+    "surveys": [
+      2022,
+      2018,
+      2023,
+      2023
+    ],
+    "selection": "Existing paper countries; four explicitly identified accessible published profiles, not latest-release coverage.",
+    "inference": "Point estimates only; no SEs or denominator counts available."
+  },
+  "wbes": {
+    "scope": "National public indicators, latest eligible survey per country",
+    "minimum_n": 30,
+    "sizes": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "primary": "bribery_incidence",
+    "secondary": [
+      "tax_gifts",
+      "construction_gifts",
+      "outage_sales_loss"
+    ],
+    "selection": "Latest survey with all three primary size groups. Secondary outcomes use exactly that survey.",
+    "covariance": "Unknown between-size covariance; report individual SEs and conservative normal intervals using their sum, only away from boundaries and with positive SEs.",
+    "mapping": "Actual source column, group, indicator and unit mapping must be verified after file inspection."
+  },
+  "afro": {
+    "round": 9,
+    "source_population": "Adults in repeated cross-sectional national surveys, not producers or a household panel.",
+    "resource": "Q6E=1..4 versus Q6E=0. Contemporaneous cash-income deprivation, not monetary income, baseline wealth, or concentration.",
+    "weight": "WITHINWT_HH; equal country total weight in each analytical sample.",
+    "fixed_effects": [
+      "COUNTRY",
+      "URBRUR"
+    ],
+    "inference": "Country-clustered CR1 with full design rank and t(G-1). At least 20 countries with target exposure variation before intervals or p-values are reported.",
+    "minimum_country_model_n": 30,
+    "services": {
+      "school": [
+        "Q40A",
+        "Q40B",
+        "Q40C"
+      ],
+      "clinic": [
+        "Q41A",
+        "Q41B",
+        "Q41C"
+      ],
+      "documents": [
+        "Q42A",
+        "Q42B",
+        "Q42C"
+      ],
+      "police_assistance": [
+        "Q43A",
+        "Q43B",
+        "Q43C"
+      ]
+    },
+    "outcomes": {
+      "primary": [
+        "service contact",
+        "any bribe conditional on service contact"
+      ],
+      "secondary": [
+        "access difficulty conditional on contact"
+      ],
+      "clinic_cooccurrence": [
+        "Q41E",
+        "Q41F",
+        "Q41G",
+        "Q41H"
+      ],
+      "supplementary_fear": "Q39B; perceived retaliation risk, not reporting actions."
+    },
+    "multiplicity": "Holm across 8 primary coefficients and separately across 4 clinic co-occurrence coefficients.",
+    "no_contact": "Exclude from conditional payment/quality outcomes; retain as zero only for the actual contact outcome.",
+    "causal_scope": "No corruption-induced earnings estimate, monetary payment regressivity, effective redress, same-episode identification, or full feedback claim."
+  }
+}

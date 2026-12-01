@@ -1,0 +1,3 @@
+share_market: N=141,383; positive N=15,097; mean positive share=8.808219878910%
+positive_share_market: N=12,927; positive N=12,927; mean positive share=9.071737201108%
+PASS: both samples, weights and means reproduced from the included source DTA.

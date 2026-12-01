@@ -1,0 +1,7 @@
+{
+  "parameter_cases": 1000,
+  "interior_peak_cases": 805,
+  "all_participation_regressivity_earnings_loss_and_hump_checks_pass": true,
+  "max_gap_derivative_error": 1.0549412732263619e-10,
+  "scope": "Illustrative equation checks, not empirical validation, calibration or a global monitoring-equilibrium theorem."
+}

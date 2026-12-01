@@ -1,0 +1,10 @@
+{
+  "status": "Inference extension after inspection of conventional coefficients, before inspecting IQR bootstrap results",
+  "reason": "Complete bootstrap reporting for both predefined dispersion sensitivities, using exactly the original region/firm draws; no new outcome, threshold or country selection.",
+  "models": [
+    "balanced_sd",
+    "balanced_iqr",
+    "balanced_sd_baseline_control"
+  ],
+  "seed": 20261109
+}

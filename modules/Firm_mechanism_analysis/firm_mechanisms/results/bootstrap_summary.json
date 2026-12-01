@@ -1,0 +1,22 @@
+{
+  "requested_draws": 499,
+  "successful_draws": 499,
+  "seed": 20261105,
+  "slope_lower_95": [
+    -0.44384788332322456,
+    0.9330792810811339
+  ],
+  "slope_upper_95": [
+    -0.46647240815587915,
+    0.2557423868279748
+  ],
+  "b1_95": [
+    -0.44384788332322456,
+    0.9330792810811339
+  ],
+  "b2_95": [
+    -1.535618757740891,
+    0.6492688082089632
+  ],
+  "note": "Percentile intervals from two-stage region/firm bootstrap; endpoints fixed at original central range; noisy curvature means root ratios are not summarized by percentile intervals."
+}

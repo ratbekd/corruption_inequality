@@ -1,0 +1,34 @@
+IMPLEMENTATION DETAILS — 12 November 2026
+
+1. The frozen design predates outcome extraction for the expanded exercise but
+   follows prior four-country estimates. It is exploratory, not preregistered.
+2. Primary support: 5 complete observations per payment/growth market cell and
+   30 per country; repeated fixed-effect groups in the firm and dispersion
+   models. Level dispersion uses 10 directional cells per country after fixed-
+   effect support filters. Cohort changes use 5 cells per country and repeated
+   country-interval groups. The minimum inference support remains 20 countries.
+   These thresholds were in the estimator calls before the first model results.
+3. Country-sector-wave baseline employment ranks are calculated before selecting
+   survivors. All raw identified interviews in the selected release determine
+   scheduled-wave adjacency and match availability, including missing markets.
+   Valid market, measurement and timing restrictions enter only afterwards.
+4. Fiscal dates are explicitly labelled closing-year fields. Equal-scope fiscal
+   candidates for Bangladesh and Iraq 2022 are excluded rather than selected.
+   Philippines 2009 timing remains unverified and excluded. No date is imputed.
+5. Region labels, or raw codes scoped to their source variable, are used for
+   continuity. This is not an administrative-boundary audit. Explicit ISIC
+   revisions or sampling-sector labels give broad manufacturing/services groups.
+6. J7 negative/nonresponse codes are not zeros. Share and native amount answers
+   use separate samples. Inspected 2013, 2019 and 2025 questionnaires confirm
+   establishments-like-this-one wording and alternative percent/currency routes.
+7. Stable identified firms have fixed random halves. Source-row hashes assign
+   otherwise unidentified observations only in level exposure/outcome cells.
+   Fixed-cohort changes require verified panel IDs and identical endpoint firms.
+8. All four primary growth tests are kept in the planned Holm family. An
+   unavailable p-value is treated as 1 for internal family-size accounting, and
+   remains unreported rather than promoted to a valid inferential result.
+9. The service delivery/monitoring follow-up is coverage-only, conducted after
+   the models. It adds no regression or result-dependent mechanism choice.
+10. Country clustering is conditional on constructed exposure cells and knots;
+    it does not recompute first-stage exposure sampling uncertainty. No causal
+    claims, full survey-design inference, or population-exit rates are asserted.

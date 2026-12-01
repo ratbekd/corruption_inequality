@@ -1,0 +1,17 @@
+{
+ "source": "New_Comprehensive_October_26_2026.dta",
+ "other_inputs": [
+  "modules/official_pip_results/official_pip/inputs/pip.csv",
+  "modules/official_pip_results/official_pip/reference_inputs/wgi_cc_2026.csv",
+  "modules/electricity_outages/inputs/iso_manual_matches.csv"
+ ],
+ "between_effects": "survey year",
+ "within_effects": "country and survey year",
+ "controls": "log employment, broad-sector indicators; optionally log GDP per capita",
+ "gdp": "PIP reporting_gdp, national rows; log-linear interpolation within country; nearest value up to 3 years outside PIP years",
+ "scaling": "per between-country SD (between) or within-country SD (within) across country-waves",
+ "elec_min_applicants": 10,
+ "estimator": "expanded_analysis/firm_panel_expansion/estimators.py (fit)",
+ "weights": "equal total weight per country within each estimation sample",
+ "inference": "country-clustered CR1, t(G-1); intervals require >= 20 countries"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "archive": "assets-download (17).zip",
+    "path": "WBES-Panel_India2025_Documentation/India_2014_2022_2025_documentation.zip!India 2025_ES_B-READY 2025 Questionnaire.pdf",
+    "sha256": "9aa24f9afbcf15cd4f652f9c39129023a6a2ef3118a1ed1599b9822a607fc870",
+    "pages": [
+      43
+    ]
+  },
+  {
+    "archive": "assets-download (11).zip",
+    "path": "WBES-Panel_Czechia2019_Documentation/Czech Republic_2009_2013_2019-panel documentation-.zip!Czech Republic_2019_ES_Questionnaire_Manufacturing.pdf",
+    "sha256": "6de64f4070f9067472c14d1460445ffd778abbdfdaf911f7e4ca6d87550d24f6",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  {
+    "archive": "assets-download (11).zip",
+    "path": "WBES-Panel_Czechia2019_Documentation/Czech Republic_2009_2013_2019-panel documentation-.zip!BEEPS 2013_Manu_EN_w_varname.pdf",
+    "sha256": "17c7341eacf7045f7ae34e1de67276a7c141b0d439c82890ab0620e090074710",
+    "pages": [
+      38,
+      39,
+      46
+    ]
+  }
+]

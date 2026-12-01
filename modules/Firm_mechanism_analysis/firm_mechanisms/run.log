@@ -1,0 +1,21 @@
+share_cross 31337 0.004944845309815098
+share_cross_weighted 31337 -0.03620250469635094
+share_panel 12928 -0.3416127349722358
+share_panel_geo_cluster 12928 -0.3416127349722358
+amount_cross_positive 1351 0.4699137845304127
+amount_panel_positive 20 -0.4110249145041981
+request_rpw_panel 2437 -0.010894132789079726
+sd_primary {'N': 276, 'unique_cells': 152, 'countries': 4, 'clusters': 37, 'rank': np.int64(50), 'model': 'sd_primary', 'status': 'estimated', 'b1': np.float64(0.3942962726455269), 'b2': np.float64(-0.570837402302357), 'se_b1': np.float64(0.33990124344396794), 'se_b2': np.float64(0.4632783086421905), 'p_b1': np.float64(0.2536715655951861), 'p_b2': np.float64(0.22587311774327234), 'B10': np.float64(0.0), 'B90': np.float64(0.39338235294117646), 'hump_IUT_p': np.float64(0.34063877662698144), 'stationary_point': np.float64(0.3453665361232575), 'kind': 'maximum', 'within_central_range': True, 'fieller_95': 'all real values', 'N_directions_left': 245, 'N_directions_right': 31, 'unique_cells_left': 140, 'unique_cells_right': 20}
+iqr_robustness {'N': 276, 'unique_cells': 152, 'countries': 4, 'clusters': 37, 'rank': np.int64(50), 'model': 'iqr_robustness', 'status': 'estimated', 'b1': np.float64(0.7380881294615607), 'b2': np.float64(-0.8246648965387928), 'se_b1': np.float64(0.6680468067208424), 'se_b2': np.float64(0.8452679025917594), 'p_b1': np.float64(0.2765565509470599), 'p_b2': np.float64(0.33576075362217983), 'B10': np.float64(0.0), 'B90': np.float64(0.39338235294117646), 'hump_IUT_p': np.float64(0.6596881674451873), 'stationary_point': np.float64(0.4475079105218349), 'kind': 'maximum', 'within_central_range': False, 'fieller_95': 'all real values', 'N_directions_left': 256, 'N_directions_right': 20, 'unique_cells_left': 144, 'unique_cells_right': 12}
+sd_min_tax_5 {'N': 331, 'unique_cells': 179, 'countries': 4, 'clusters': 37, 'rank': np.int64(50), 'model': 'sd_min_tax_5', 'status': 'estimated', 'b1': np.float64(0.24248959584446866), 'b2': np.float64(-0.3503275667999141), 'se_b1': np.float64(0.29338238074335754), 'se_b2': np.float64(0.38027732815327703), 'p_b1': np.float64(0.41394774709429494), 'p_b2': np.float64(0.36305667643038225), 'B10': np.float64(0.0), 'B90': np.float64(0.375), 'hump_IUT_p': np.float64(0.43205448573439587), 'stationary_point': np.float64(0.346089801124563), 'kind': 'maximum', 'within_central_range': True, 'fieller_95': 'all real values', 'N_directions_left': 295, 'N_directions_right': 36, 'unique_cells_left': 165, 'unique_cells_right': 24}
+sd_weighted {'N': 276, 'unique_cells': 152, 'countries': 4, 'clusters': 37, 'rank': np.int64(50), 'model': 'sd_weighted', 'status': 'estimated', 'b1': np.float64(-0.2906676098135804), 'b2': np.float64(0.20375652032921154), 'se_b1': np.float64(0.32563232432395517), 'se_b2': np.float64(0.34917136991637526), 'p_b1': np.float64(0.3779861106099244), 'p_b2': np.float64(0.5631662297336616), 'B10': np.float64(0.0), 'B90': np.float64(0.4445050325426574), 'hump_IUT_p': np.float64(0.8110069446950379), 'stationary_point': np.float64(0.7132719221547995), 'kind': 'minimum', 'within_central_range': False, 'fieller_95': 'all real values', 'N_directions_left': 269, 'N_directions_right': 7, 'unique_cells_left': 149, 'unique_cells_right': 5}
+Bootstrap 50
+Bootstrap 100
+Bootstrap 150
+Bootstrap 200
+Bootstrap 250
+Bootstrap 300
+Bootstrap 350
+Bootstrap 400
+Bootstrap 450
+{'requested_draws': 499, 'successful_draws': 499, 'seed': 20261105, 'slope_lower_95': [-0.44511056070680705, 0.9299551263318809], 'slope_upper_95': [-0.4659188634702109, 0.2561480414922632], 'b1_95': [-0.44511056070680705, 0.9299551263318809], 'b2_95': [-1.5290063724529637, 0.6509955909683504], 'note': 'Percentile intervals from two-stage region/firm bootstrap; endpoints fixed at original central range; noisy curvature means root ratios are not summarized by percentile intervals.'}

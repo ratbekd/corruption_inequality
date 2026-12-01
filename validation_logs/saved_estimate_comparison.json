@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "expected": "validation_expected/baseline_0.csv",
+      "actual": "modules/normalized_wgi_results/normalized_wgi/results/combined_summary.csv",
+      "source_archive": "normalized_wgi_results.zip",
+      "source_member": "normalized_wgi/results/combined_summary.csv"
+    },
+    {
+      "expected": "validation_expected/baseline_1.csv",
+      "actual": "modules/Firm_panel_followup_package/results/relative_growth_contrasts.csv",
+      "source_archive": "Firm_panel_followup_package.zip",
+      "source_member": "results/relative_growth_contrasts.csv"
+    },
+    {
+      "expected": "validation_expected/baseline_2.csv",
+      "actual": "modules/Firm_panel_followup_package/results/dispersion_slopes.csv",
+      "source_archive": "Firm_panel_followup_package.zip",
+      "source_member": "results/dispersion_slopes.csv"
+    }
+  ],
+  "rtol": 1e-07,
+  "atol": 1e-08,
+  "dispersion_region_ci_atol": 0.0001,
+  "knots_comparison": "Parsed numeric arrays; same tolerances as scalar estimates"
+}

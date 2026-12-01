@@ -1,0 +1,32 @@
+{
+  "share_market": {
+    "n": 141383,
+    "countries": 116,
+    "positive_n": 15097,
+    "positive_countries": 115,
+    "weighted_mean_share_pct": 1.2027762651729736,
+    "weighted_zero_fraction": 0.8634484286600455,
+    "weighted_mean_positive_share_pct": 8.808219878909924,
+    "unweighted_mean_positive_share_pct": 8.34373627708955,
+    "matches_saved_model": true
+  },
+  "positive_share_market": {
+    "n": 12927,
+    "countries": 68,
+    "positive_n": 12927,
+    "positive_countries": 68,
+    "weighted_mean_share_pct": 9.071737201107895,
+    "weighted_zero_fraction": 0.0,
+    "weighted_mean_positive_share_pct": 9.071737201107895,
+    "unweighted_mean_positive_share_pct": 8.135496375073375,
+    "matches_saved_model": true
+  },
+  "source": {
+    "package": "Joint_mechanism_test_package.zip",
+    "package_version": 20,
+    "package_sha256": "6285264c2ae3a5757f105f2062ba36956359efe60bb2afd3c8e25cedccee297f",
+    "source_csv": "expanded_analysis/firm_panel_expansion/cache/analytical_interviews.csv",
+    "source_sha256": "8be170544c48fe8a79d36fdbb40c3ec495991a3d0675e9e6e505ed12f9024073",
+    "weighting": "Equal total weight per country within each original estimation sample. For the positive conditional mean in the primary sample, retain its original weights and normalize over positive observations only."
+  }
+}

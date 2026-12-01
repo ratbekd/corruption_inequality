@@ -1,0 +1,20 @@
+model,N,firms,regions,countries,status,rank
+lag_linear,6400,5359.0,35,4,estimated,367
+lag_quadratic,6400,5359.0,35,4,estimated,368
+no_baseline_control,6400,5359.0,35,4,estimated,366
+sales_growth,6400,5359.0,35,4,estimated,367
+equal_country,6400,5359.0,35,4,estimated,367
+earlier_classification,1268,1266.0,26,4,estimated,144
+followup_weighted,6400,5359.0,35,4,estimated,367
+leave_out_India,810,748.0,12,3,insufficient support or unidentified target,120
+leave_out_Kenya,5955,4973.0,30,3,estimated,282
+leave_out_Nepal,6204,5166.0,32,3,estimated,352
+leave_out_Philippines,6231,5190.0,31,3,estimated,350
+balanced_sd,126,,26,4,estimated,38
+balanced_iqr,126,,26,4,estimated,38
+balanced_sd_baseline_control,126,,26,4,estimated,39
+electricity_request_later_growth,283,,33,4,estimated,63
+electricity_request_noncompletion,1409,,37,4,estimated,75
+initial_sales_rank,6343,5302.0,35,4,estimated,367
+employment_same_sales_rank_sample,6343,5302.0,35,4,estimated,367
+initial_sales_rank_earlier_classification,1205,1203.0,26,4,estimated,137

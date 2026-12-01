@@ -1,0 +1,13 @@
+/workspace/scratch/12943a1abe39/firm_panel_expansion/harmonize.py:75: SyntaxWarning: invalid escape sequence '\.'
+  label=labels[n];rev=4 if re.search('rev\.?\s*4',label,re.I) or n.lower().endswith('_v4') else 3 if re.search('rev\.?\s*3',label,re.I) or year<=2021 else None
+/workspace/scratch/12943a1abe39/firm_panel_expansion/harmonize.py:75: SyntaxWarning: invalid escape sequence '\.'
+  label=labels[n];rev=4 if re.search('rev\.?\s*4',label,re.I) or n.lower().endswith('_v4') else 3 if re.search('rev\.?\s*3',label,re.I) or year<=2021 else None
+{
+  "scope": "Coverage only; no new association selected or estimated after results",
+  "monitoring_item_country_wave_records": 334,
+  "tax_complaint_opportunity_countries": 47,
+  "tax_complaint_opportunity_valid_responses": 23692,
+  "joint_request_credit_and_complaint_opportunity": 10292,
+  "delivery_country_wave_records": 288,
+  "measurement_gap": "Ability to voice complaints is not actual reporting, implemented redress or sanctions. Electrical requests and waits do not reveal withholding or actual payments for one identified episode."
+}

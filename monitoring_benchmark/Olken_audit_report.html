@@ -1,0 +1,475 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Olken replication and four-mechanism strategy</title><style>body{max-width:1180px;margin:40px auto;padding:0 25px;background:#fcfcfa;color:#173a49;font:16px/1.6 system-ui}h1,h2{line-height:1.2}.status{background:#e8f2ef;padding:18px;border-left:4px solid #267e6d}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:12px}td,th{padding:9px;border-bottom:1px solid #d6e0e4;text-align:right}td:first-child,th:first-child{text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}</style><h1>Monitoring, extraction and the four empirical mechanisms</h1><p>11 November 2026</p><p class="status">All six Stata data files were inspected. Twelve Table 4 regressions reproduce the archive's own coefficient, standard-error and p-value outputs within 10⁻⁶. This is an archival reproduction, not an exact reproduction of every journal-table entry. No new heterogeneity regression or manuscript change has been made.</p><h2>Reproduction result</h2><p>The combined road/ancillary outcome has 538 villages. The no-fixed-effects audit coefficient is −0.090954, with subdistrict-clustered standard error 0.042566 and p=0.034261. It is a change in a log expenditure discrepancy, not a direct producer bribe payment or an exact fraction stolen.</p><p>The archived Stata 9 areg inference uses a finite-sample scale that excludes absorbed fixed effects from the N−k correction. Matching that convention reproduces the stored outputs. Full-design-rank CR1 inference is supplied separately. The combined-outcome stratum coefficient in the archive is −0.090372, whereas the journal table reports −0.084. The unresolved source discrepancy is retained rather than changing the sample to force a match.</p><h2>Journal versus archival output</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>fixed_effects</th>
+      <th>journal_coefficient</th>
+      <th>archive_reproduced_coefficient</th>
+      <th>journal_se</th>
+      <th>archive_legacy_se</th>
+      <th>fullrank_cr1_se</th>
+      <th>journal_p</th>
+      <th>archive_legacy_p</th>
+      <th>fullrank_cr1_p</th>
+      <th>journal_rounding_match</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>none</td>
+      <td>-0.091000</td>
+      <td>-0.090954</td>
+      <td>0.043000</td>
+      <td>0.042566</td>
+      <td>0.042566</td>
+      <td>0.034000</td>
+      <td>0.034261</td>
+      <td>0.034261</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>engineer</td>
+      <td>-0.086000</td>
+      <td>-0.086301</td>
+      <td>0.036000</td>
+      <td>0.037259</td>
+      <td>0.037649</td>
+      <td>0.017000</td>
+      <td>0.021917</td>
+      <td>0.023299</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>audit randomization stratum</td>
+      <td>-0.084000</td>
+      <td>-0.090372</td>
+      <td>0.031000</td>
+      <td>0.033840</td>
+      <td>0.035508</td>
+      <td>0.007000</td>
+      <td>0.008419</td>
+      <td>0.011948</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table><h2>All twelve reproduced models</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>outcome</th>
+      <th>fixed_effects</th>
+      <th>N</th>
+      <th>clusters</th>
+      <th>design_rank</th>
+      <th>audit_estimate</th>
+      <th>se</th>
+      <th>p</th>
+      <th>ci_low</th>
+      <th>ci_high</th>
+      <th>archived_estimate</th>
+      <th>archived_se</th>
+      <th>archived_p</th>
+      <th>legacy_areg_se</th>
+      <th>legacy_areg_p</th>
+      <th>legacy_se_diff</th>
+      <th>legacy_p_diff</th>
+      <th>estimate_diff</th>
+      <th>se_diff</th>
+      <th>p_diff</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>lndiffeall4</td>
+      <td>none</td>
+      <td>477</td>
+      <td>143</td>
+      <td>4</td>
+      <td>-0.084668</td>
+      <td>0.044257</td>
+      <td>0.057745</td>
+      <td>-0.172155</td>
+      <td>0.002819</td>
+      <td>-0.084668</td>
+      <td>0.044256</td>
+      <td>0.057745</td>
+      <td>0.044257</td>
+      <td>0.057745</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>lndiffeall4</td>
+      <td>z7enumcode</td>
+      <td>477</td>
+      <td>143</td>
+      <td>15</td>
+      <td>-0.075798</td>
+      <td>0.036807</td>
+      <td>0.041292</td>
+      <td>-0.148559</td>
+      <td>-0.003037</td>
+      <td>-0.075798</td>
+      <td>0.036377</td>
+      <td>0.038981</td>
+      <td>0.036377</td>
+      <td>0.038981</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000430</td>
+      <td>0.002310</td>
+    </tr>
+    <tr>
+      <td>lndiffeall4</td>
+      <td>auditstratnum</td>
+      <td>477</td>
+      <td>143</td>
+      <td>53</td>
+      <td>-0.048318</td>
+      <td>0.032855</td>
+      <td>0.143594</td>
+      <td>-0.113266</td>
+      <td>0.016629</td>
+      <td>-0.048318</td>
+      <td>0.031106</td>
+      <td>0.122572</td>
+      <td>0.031106</td>
+      <td>0.122572</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.001748</td>
+      <td>0.021022</td>
+    </tr>
+    <tr>
+      <td>lndiffeall4mainancil</td>
+      <td>none</td>
+      <td>538</td>
+      <td>149</td>
+      <td>4</td>
+      <td>-0.090954</td>
+      <td>0.042566</td>
+      <td>0.034261</td>
+      <td>-0.175069</td>
+      <td>-0.006838</td>
+      <td>-0.090954</td>
+      <td>0.042566</td>
+      <td>0.034261</td>
+      <td>0.042566</td>
+      <td>0.034261</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>lndiffeall4mainancil</td>
+      <td>z7enumcode</td>
+      <td>538</td>
+      <td>149</td>
+      <td>15</td>
+      <td>-0.086301</td>
+      <td>0.037649</td>
+      <td>0.023299</td>
+      <td>-0.160700</td>
+      <td>-0.011903</td>
+      <td>-0.086301</td>
+      <td>0.037259</td>
+      <td>0.021916</td>
+      <td>0.037259</td>
+      <td>0.021917</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000390</td>
+      <td>0.001383</td>
+    </tr>
+    <tr>
+      <td>lndiffeall4mainancil</td>
+      <td>auditstratnum</td>
+      <td>538</td>
+      <td>149</td>
+      <td>53</td>
+      <td>-0.090372</td>
+      <td>0.035508</td>
+      <td>0.011948</td>
+      <td>-0.160541</td>
+      <td>-0.020204</td>
+      <td>-0.090372</td>
+      <td>0.033840</td>
+      <td>0.008419</td>
+      <td>0.033840</td>
+      <td>0.008419</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.001668</td>
+      <td>0.003529</td>
+    </tr>
+    <tr>
+      <td>lndiffeall3mat</td>
+      <td>none</td>
+      <td>477</td>
+      <td>143</td>
+      <td>4</td>
+      <td>-0.077731</td>
+      <td>0.052733</td>
+      <td>0.142681</td>
+      <td>-0.181973</td>
+      <td>0.026512</td>
+      <td>-0.077731</td>
+      <td>0.052733</td>
+      <td>0.142681</td>
+      <td>0.052733</td>
+      <td>0.142681</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>lndiffeall3mat</td>
+      <td>z7enumcode</td>
+      <td>477</td>
+      <td>143</td>
+      <td>15</td>
+      <td>-0.062714</td>
+      <td>0.042367</td>
+      <td>0.141015</td>
+      <td>-0.146465</td>
+      <td>0.021037</td>
+      <td>-0.062714</td>
+      <td>0.041871</td>
+      <td>0.136407</td>
+      <td>0.041871</td>
+      <td>0.136407</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.000496</td>
+      <td>0.004609</td>
+    </tr>
+    <tr>
+      <td>lndiffeall3mat</td>
+      <td>auditstratnum</td>
+      <td>477</td>
+      <td>143</td>
+      <td>53</td>
+      <td>-0.033525</td>
+      <td>0.039579</td>
+      <td>0.398398</td>
+      <td>-0.111766</td>
+      <td>0.044715</td>
+      <td>-0.033525</td>
+      <td>0.037473</td>
+      <td>0.372490</td>
+      <td>0.037473</td>
+      <td>0.372490</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>0.002106</td>
+      <td>0.025908</td>
+    </tr>
+    <tr>
+      <td>lndiffeburuh</td>
+      <td>none</td>
+      <td>426</td>
+      <td>135</td>
+      <td>4</td>
+      <td>-0.076666</td>
+      <td>0.107522</td>
+      <td>0.477072</td>
+      <td>-0.289326</td>
+      <td>0.135995</td>
+      <td>-0.076666</td>
+      <td>0.107522</td>
+      <td>0.477072</td>
+      <td>0.107522</td>
+      <td>0.477072</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+    </tr>
+    <tr>
+      <td>lndiffeburuh</td>
+      <td>z7enumcode</td>
+      <td>426</td>
+      <td>135</td>
+      <td>15</td>
+      <td>-0.089816</td>
+      <td>0.088203</td>
+      <td>0.310377</td>
+      <td>-0.264267</td>
+      <td>0.084635</td>
+      <td>-0.089816</td>
+      <td>0.087046</td>
+      <td>0.304014</td>
+      <td>0.087046</td>
+      <td>0.304014</td>
+      <td>-0.000000</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>0.001157</td>
+      <td>0.006363</td>
+    </tr>
+    <tr>
+      <td>lndiffeburuh</td>
+      <td>auditstratnum</td>
+      <td>426</td>
+      <td>135</td>
+      <td>52</td>
+      <td>-0.041117</td>
+      <td>0.076139</td>
+      <td>0.590076</td>
+      <td>-0.191707</td>
+      <td>0.109473</td>
+      <td>-0.041117</td>
+      <td>0.071678</td>
+      <td>0.567177</td>
+      <td>0.071678</td>
+      <td>0.567177</td>
+      <td>-0.000000</td>
+      <td>0.000000</td>
+      <td>-0.000000</td>
+      <td>0.004461</td>
+      <td>0.022899</td>
+    </tr>
+  </tbody>
+</table><h2>Data readiness and timing</h2><p>The household file contains 4,679 observations in 608 villages, with a median of six and mean of 7.70 households per village. Its resource proxy is predicted per-capita expenditure. The published methods place collection around the end of construction and explain that expenditures are predicted from assets. This does not establish a pretreatment population wealth distribution. The released village poverty measure is not wealth concentration. Two road-file villages lack balance-file matches; linked assignments agree. No records are silently reclassified.</p><p>The archive therefore supports an enforcement-to-extraction component. It does not directly identify producer payment regressivity, earnings losses, an earnings-inequality hump or the complete concentration–monitoring–corruption chain.</p><h2>Concrete strategy for the four objectives</h2><pre>A FOCUSED STRATEGY FOR THE FOUR MECHANISMS
+
+1. Regressive bribes paid by producers
+Data requirement: independently reported own-producer payment amounts, true
+zeros/refusals/missingness, sales or output, service contact/type, and consistent
+producer identifiers. A native payment amount must not be reconstructed from
+a sales share and then offered as independent evidence of an amount-size slope.
+Prediction: within a comparable contact and bargaining regime, positive payment
+amounts rise less than proportionately with productive receipts. Estimate
+participation separately from positive payments. A subunit payment elasticity
+is a falsifiable conditional pattern, not identification of a fixed processing
+cost by itself. A positive fitted intercept needs supported scale variation.
+Current Olken archive: no own-producer bribe amounts. Project leakage is a
+different corruption measure. This mechanism remains unsupported by that archive.
+
+2. Corruption-induced earnings losses
+Data requirement: producer earnings/profits, revenues and reconciled cost
+accounts before and after independently justified enforcement variation, with
+initial groups fixed before treatment and complete follow-up status.
+Primary design: treatment ITT on earnings, plus prespecified initial-group
+heterogeneity, with correct assignment-level inference. Verify whether bribes
+are already included in costs; subtracting them twice or regressing an outcome
+constructed by subtracting bribes on bribes creates mechanical evidence.
+A randomized enforcement intervention can affect both bribes and services.
+It is therefore not automatically an excluded instrument for a direct bribe
+coefficient. Distinguishing direct payment and quality channels needs extra
+measurement and stronger identifying assumptions than a treatment effect.
+Current Olken archive: it identifies an audit-extraction component, not firm
+net-earnings losses. A household employment indicator is not total earnings.
+
+3. The inequality hump
+Data requirement: comparable net-earnings distributions, fixed cohorts/weights,
+actual corruption exposure with broad support, and sufficient independent units.
+Estimate dispersion directly; a growth-rank interaction is not a dispersion
+change. Separate the cohort accounting from entry, exit and observation effects.
+Compare a quadratic and a prespecified spline; test both endpoint slopes, report
+turning-point uncertainty and countries/markets on both sides. Do not impose a
+hump or use a fitted peak with unbounded uncertainty to classify regimes.
+Without exogenous exposure variation this remains a conditional shape test.
+A binary audit experiment alone cannot trace the full dose-response hump.
+Current Olken archive: expenditure discrepancies and project outcomes do not
+supply the model&#x27;s producer earnings distribution; no hump regression is run.
+
+4. Full inequality -&gt; monitoring -&gt; corruption feedback
+Identification requirement: a valid pretreatment concentration measure, mean
+resources, observed monitoring, subsequent extraction, and variation that
+separates changes in concentration from other causes and endogenous monitoring.
+One randomized audit identifies neither the cause of private monitoring nor
+the effect of concentration. Poverty prevalence is not resource concentration.
+Do not create a baseline Gini from the small late-project Olken household
+sample: the proxy is predicted from assets and observed after assignment.
+Options: independent variation in resource concentration and monitoring access;
+or a clearly conditional structural/accounting exercise with independently
+disciplined inputs, comparable units and sensitivity ranges. The model&#x27;s loop
+gain is not identified by multiplying unrelated regressions from different
+populations. No structural calibration or causal mediation is claimed here.
+
+PRIORITY AND GO/NO-GO
+Use Olken as a credited, reproduced enforcement-extraction benchmark. Its
+participation and elite-capture analyses are already published, so replaying
+them is not a new contribution. Do not select post-treatment resource splits
+or switch outcome definitions to find significance.
+The next candidate audit should target one producer panel that jointly records
+payment incidence/amounts and economic accounts. The official UNU-WIDER Viet
+Nam SME database is a candidate: it provides enterprise and accounts modules
+and lists 2011/2013/2015 access via a form. Own versus typical-firm payment
+wording, native amounts, dates and panel identifiers still require verification.
+This is not a claim that all necessary variables or a defensible shock exist.
+If only conditional producer patterns are feasible, report them as such and
+retain the feedback as a theoretical/conditional account. No dataset currently
+in this archive can causally identify all four mechanisms.
+</pre><h2>Checks</h2><pre>{
+  &quot;models&quot;: 12,
+  &quot;max_archived_coefficient_error&quot;: 3.9462897949427145e-08,
+  &quot;max_legacy_archived_se_error&quot;: 3.589611105581092e-08,
+  &quot;max_legacy_archived_p_error&quot;: 5.591403118287985e-08,
+  &quot;max_fullrank_archived_se_difference&quot;: 0.004460843367728604,
+  &quot;note&quot;: &quot;Archive targets and journal benchmarks are distinct. All covariance corrections use full design rank and subdistrict clusters; the legacy archived areg scale excludes absorbed FE in the N-k correction, reported separately for faithful reproduction; full-rank corrections are not passed off as archived inference. No new interaction fitted.&quot;
+}</pre><pre>{
+  &quot;raw_files&quot;: {
+    &quot;jpeauditdata&quot;: {
+      &quot;rows&quot;: 283,
+      &quot;villages&quot;: 283,
+      &quot;subdistricts&quot;: 73
+    },
+    &quot;jpehouseholddata&quot;: {
+      &quot;rows&quot;: 4679,
+      &quot;villages&quot;: 608,
+      &quot;subdistricts&quot;: 156
+    },
+    &quot;jpemeetingdata&quot;: {
+      &quot;rows&quot;: 4270,
+      &quot;villages&quot;: 606,
+      &quot;subdistricts&quot;: 155
+    },
+    &quot;jpeproblemdata&quot;: {
+      &quot;rows&quot;: 4272,
+      &quot;villages&quot;: 608,
+      &quot;subdistricts&quot;: 156
+    },
+    &quot;jperandomizationdata&quot;: {
+      &quot;rows&quot;: 606,
+      &quot;villages&quot;: 606,
+      &quot;subdistricts&quot;: 155
+    },
+    &quot;jperoaddata&quot;: {
+      &quot;rows&quot;: 567,
+      &quot;villages&quot;: 567,
+      &quot;subdistricts&quot;: 152
+    }
+  },
+  &quot;archive_sha256&quot;: &quot;edd77bfb7bb82699438a718b12aa10a121a58c71013485213de5ca664daac971&quot;,
+  &quot;assignment_constant_within_subdistrict&quot;: true,
+  &quot;village_linkage&quot;: {
+    &quot;road_rows&quot;: 567,
+    &quot;linked_to_balance_file&quot;: 565,
+    &quot;unlinked_to_balance_file&quot;: 2,
+    &quot;assignment_agrees_for_linked_rows&quot;: true
+  },
+  &quot;households_per_village&quot;: {
+    &quot;mean&quot;: 7.6957236842105265,
+    &quot;median&quot;: 6.0,
+    &quot;min&quot;: 1,
+    &quot;max&quot;: 13
+  },
+  &quot;household_pce_proxy_nonmissing&quot;: 4418,
+  &quot;resource_concentration_baseline&quot;: &quot;Not verified: no released population-baseline wealth Gini; predicted expenditure is measured in a late-project household survey.&quot;,
+  &quot;baseline_poverty_field&quot;: &quot;zpercentpoorpra exists for 601 of 606 balance-file villages; poverty prevalence is not wealth concentration. Timing requires additional documentation before a moderator design.&quot;,
+  &quot;new_heterogeneity_run&quot;: false,
+  &quot;go_no_go&quot;: &quot;No-go for treating a sample Gini of late-project predicted expenditure as baseline wealth inequality. Archive reproduction supports an enforcement\u2013extraction component; the four requested mechanisms require additional measurement/identification.&quot;
+}</pre><h2>Sources and interpretation</h2><ul><li>Benjamin A. Olken (2007), <em>Monitoring Corruption: Evidence from a Field Experiment in Indonesia</em>, Journal of Political Economy 115(2), 200–249, DOI 10.1086/517935. Original data and Stata code supplied by the user as roadsdata.zip, author README dated 7 March 2007.</li><li><a href="https://www.povertyactionlab.org/sites/default/files/research-paper/27_Olken_Monitoring_Corruption.pdf">Published paper</a>: Table 4 benchmarks and Appendix A for household timing. Participation and elite-capture analyses are already in the paper.</li><li><a href="https://economics.mit.edu/people/faculty/benjamin-olken/publications-forthcoming-papers">Author's publication/data page</a>.</li><li><a href="https://www.wider.unu.edu/database/viet-nam-sme-database">UNU-WIDER Viet Nam SME candidate data</a>: official description confirms enterprise/accounts modules; the payment wording and identifying variation are not verified here.</li></ul><p>Run python run_all.py after installing requirements.txt. The original archive is included unchanged with provenance. Code never executes archived Stata scripts. Published results are credited; new calculations are labeled separately. The original model and empirical paper are not revised on the strength of a reproduced result alone.</p></html>

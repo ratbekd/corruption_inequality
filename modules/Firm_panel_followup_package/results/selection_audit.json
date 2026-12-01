@@ -1,0 +1,10 @@
+{
+  "N": 22322,
+  "raw_reinterview": 9535,
+  "usable": 8639,
+  "converged": true,
+  "iterations": 8,
+  "clipped_predictions": 321,
+  "weight_min": 0.43478260869565216,
+  "weight_max": 1.585529173941138
+}

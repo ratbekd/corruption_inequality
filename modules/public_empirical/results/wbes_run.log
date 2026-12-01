@@ -1,0 +1,44 @@
+{
+  "status": "Run on supplied public indicator CSV",
+  "sha256": "c5091e2874da7f34d7492a6e1623a13e8861129f2d2375ec6786f52a0a089d02",
+  "mapping": {
+    "geography_scope": "national",
+    "encoding": "utf-8-sig",
+    "unit_multiplier": 1,
+    "columns": {
+      "country": "cabr",
+      "year": "year",
+      "indicator": "indicator",
+      "size": "subcut",
+      "estimate": "value",
+      "se": "se",
+      "n": "N"
+    },
+    "filters": {
+      "cut": [
+        "Size"
+      ],
+      "method": [
+        "Global"
+      ]
+    },
+    "size_map": {
+      "Small (5-19)": "small",
+      "Medium (20-99)": "medium",
+      "Large (100+)": "large"
+    },
+    "indicator_map": {
+      "bribery_incidence": "graft3",
+      "tax_gifts": "corr1",
+      "construction_gifts": "corr8",
+      "outage_sales_loss": null
+    },
+    "measurement_note": "bready_in4_median is deliberately not substituted for the planned outage-loss mean.",
+    "excluded_source_survey": "Slovak Republic2019"
+  },
+  "filtered_rows": 2634,
+  "selected_surveys": 92,
+  "comparisons": 177,
+  "rule": "Latest survey per country with all three bribery-incidence sizes and n>=30 in each. Other indicators use that same country-survey.",
+  "scope": "Descriptive national size-group means; request incidence is not a payment burden, and outage losses are not attributed to corruption."
+}

@@ -1,0 +1,9 @@
+{
+  "countries": 4,
+  "country_cluster_se": 0.018633016833195494,
+  "country_cluster_t_df": 3,
+  "country_cluster_p": 0.859068558423089,
+  "wild_patterns": 16,
+  "wild_two_sided_p": 0.875,
+  "note": "Four-country sensitivity; not a reliable causal test or a claim of exact finite-sample validity."
+}

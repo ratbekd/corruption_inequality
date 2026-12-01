@@ -1,0 +1,5 @@
+country,survey_year,indicator,all,large,medium,small,small_minus_large_pp,inference
+India,2022,bribery_incidence,27.2,36.0,31.1,25.9,-10.100000000000001,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,bribery_incidence,23.9,27.3,23.6,23.6,-3.6999999999999993,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,bribery_incidence,6.2,27.6,5.1,5.3,-22.3,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,bribery_incidence,8.3,18.4,5.4,8.6,-9.799999999999999,Unavailable: profile lacks subgroup SE and covariance

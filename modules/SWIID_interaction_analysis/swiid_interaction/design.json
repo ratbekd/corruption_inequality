@@ -1,0 +1,15 @@
+{
+  "status": "Design fixed before regression coefficients were computed; exploratory analysis, not external preregistration",
+  "mechanism": "Initial public-service quality moderates corruption's distributional association. Structural peak increases with Q0 holding other parameters fixed; no uniform sign for marginal-effect interaction is imposed.",
+  "moderator": "Country mean WGI Government Effectiveness absolute score in 1996, 1998, 2000; require all three; standardize across eligible analysis countries, equally weighted",
+  "corruption": "D=1-WGI Control of Corruption absolute score/100",
+  "source": "SWIID 9.92 April 2026, all 100 joint posterior draws; supplied WGI 2026 workbook",
+  "sample": "2007-2025; common country-year sample across both outcomes and corruption calendar lags 0,1,3,5; at least two observations per country; no interpolation",
+  "primary": "Market-income Gini, 3-year lag, quadratic D plus D*Z and D^2*Z, country and calendar-year fixed effects",
+  "sensitivities": "Disposable-income Gini and lags 0,1,5; same sample; quadratic without interactions as benchmark; all 16 fitted specifications reported",
+  "inference": "OLS in each draw; CR1 country-clustered covariance with full fixed-effect rank; Rubin pooling; scalar t inference with Barnard-Rubin df, complete-data df=country clusters-1; pooled joint Wald chi-square interaction diagnostic is asymptotic",
+  "support": "Z at country 25th and 75th percentiles; central D range is intersection of 10th-90th percentiles for countries below/above median Z; no moderator or sample change based on significance",
+  "reporting": "Coefficients, conditional endpoint slopes per 0.1 D, joint interaction diagnostic, conditional stationary points and inverted derivative confidence sets, observations on either side, all lags/outcomes, common support",
+  "limitations": "GE is broad governance capacity, not direct service exposure; common WGI measurement sources; omitted time-varying confounding; baseline is not exogenous; no causal claim; SWIID modelled data uncertainty retained but WGI measurement uncertainty not propagated; country series dependence beyond clusters not modelled",
+  "fixed_at_utc": "2026-11-05T05:09:12.767294+00:00"
+}

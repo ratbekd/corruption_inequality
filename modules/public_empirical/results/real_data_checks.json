@@ -1,0 +1,12 @@
+{
+  "actual_Afrobarometer_run": true,
+  "actual_WBES_run": true,
+  "respondents": 53444,
+  "countries": 39,
+  "streaming_numeric_checkpoints": 126,
+  "compression_opcode_fixture": true,
+  "FWL_coefficient_and_cluster_SE_match": true,
+  "India_profile_incidence_match": true,
+  "partial_WBES_tail_excluded": true,
+  "reader_limit": "Independent checkpoint traversal, not validation by a separate SPSS library."
+}

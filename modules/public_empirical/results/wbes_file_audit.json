@@ -1,0 +1,37 @@
+{
+  "file": "indicators_long_view_November_11_2024.csv",
+  "sha256": "bb3155ee0093c2833878b16e5f3587afa97b536ab3db0a893a8b870113d2b920",
+  "bytes": 88976891,
+  "rows": 1048576,
+  "valid_rows": 1048575,
+  "malformed_rows": [
+    {
+      "country": "System.IO.MemoryStream",
+      "cabr": "",
+      "year": "",
+      "cut": "",
+      "subcut": "",
+      "indicator": "",
+      "value": "",
+      "se": "",
+      "N": "",
+      "method": "",
+      "fielddate": "",
+      "sector_MS": ""
+    }
+  ],
+  "economies": 127,
+  "surveys": 294,
+  "last_valid_survey": "Slovak Republic2019",
+  "excluded_partial_survey": "Slovak Republic2019",
+  "exclusion_reason": "Final size group ends before its full indicator block, followed by a malformed System.IO.MemoryStream record. Exclude the whole tail survey; do not call the extract complete global coverage.",
+  "encoding": "latin-1 byte-preserving decode: mixed non-ASCII bytes prevent strict UTF-8 and cp1252 reads. Analysis uses ASCII ISO codes.",
+  "outage_loss": "Only bready_in4_median is present. It is a median, not the planned mean. Not substituted into the planned mean-loss comparison.",
+  "metadata_map": {
+    "graft3": "Bribery incidence",
+    "corr1": "Gifts expected in tax meetings",
+    "corr8": "Gifts expected for construction permit"
+  },
+  "metadata_source": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Indicator-Description.pdf",
+  "crosscheck": "graft3 and corr1/corr8 checked against published India 2022 profile values; estimates already in percentage units."
+}

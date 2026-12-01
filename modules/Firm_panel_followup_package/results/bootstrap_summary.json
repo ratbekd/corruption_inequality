@@ -1,0 +1,32 @@
+{
+  "lag_linear_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.23579507287891688,
+    "upper": 0.24123820310038938
+  },
+  "lag_quadratic_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.8164640002996867,
+    "upper": 0.4658793550460515
+  },
+  "lag_quadratic_b2": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.67399551350501,
+    "upper": 1.2431722077716432
+  },
+  "balanced_sd_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.3882674654918706,
+    "upper": 0.37295322837502737
+  },
+  "balanced_sd_b2": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.7499279322333058,
+    "upper": 0.5124331210410403
+  }
+}

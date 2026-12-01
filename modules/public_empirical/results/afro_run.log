@@ -1,0 +1,13 @@
+{
+  "status": "Run on supplied microdata",
+  "source_file": "afro_round9_selected.csv",
+  "sha256": "a0b2526a6c72760a3eaaed1c689647e8c6df2e99cfb5dc37012818972ec32c3c",
+  "source_rows": 53444,
+  "countries": 39,
+  "round": 9,
+  "resource": "Any cash-income deprivation (Q6E=1..4) versus none (Q6E=0); not monetary income or wealth concentration.",
+  "uncertainty": "Country-clustered conditional-model inference; no actual episode timing, reporting action, effective redress, or causal mediation observed.",
+  "weighting": "Within-country HH weights, normalized to equal country totals in each estimation sample.",
+  "tests": "Holm correction across 8 primary contact/bribery coefficients and, separately, 4 clinic co-occurrence coefficients.",
+  "assumptions": "Country and urban/rural effects. No causal interpretation or monetary payment-share estimate."
+}

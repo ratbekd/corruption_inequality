@@ -1,0 +1,3 @@
+model,n,countries,positive_n,weighted_mean_share_pct,weighted_zero_fraction,weighted_mean_positive_share_pct,unweighted_mean_positive_share_pct
+share_market,141383,116,15097,1.20277626517297,0.863448428660045,8.80821987890992,8.34373627708955
+positive_share_market,12927,68,12927,9.0717372011079,0,9.0717372011079,8.13549637507337

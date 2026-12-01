@@ -1,0 +1,12 @@
+/workspace/scratch/12943a1abe39/firm_panel_expansion/build_samples.py:15: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  pairs=pairs[pairs.reinterviewed & pairs.valid_market_0 & pairs.valid_market_1.fillna(False) & (pairs.market_0==pairs.market_1)].copy();pairs['h']=pairs.fiscal_1-pairs.fiscal_0
+{
+  "interviews_valid_market": 188644,
+  "countries_valid_market": 116,
+  "adjacent_growth_pairs": 7107,
+  "growth_countries": 36,
+  "level_cells": 2107,
+  "cohort_change_cells": 74,
+  "scheduled_opportunities": 105607,
+  "reinterviews": 32564
+}

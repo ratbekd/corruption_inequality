@@ -1,0 +1,5 @@
+country,year,field,variable,label,value_labels
+Brazil,2003,sales,d2,"In fiscal year 2007, what were this establishments total annual sales?","{""-9"": ""Don\u0092t know""}"
+Brazil,2003,employment,l1,"At the end of 2007, how many permanent, full-time employees did this firm have?","{""-9"": ""Don\u0092t know""}"
+Brazil,2009,sales,d2,"In fiscal year 2007, what were this establishments total annual sales?","{""-9"": ""Don\u0092t know""}"
+Brazil,2009,employment,l1,"At the end of 2007, how many permanent, full-time employees did this firm have?","{""-9"": ""Don\u0092t know""}"

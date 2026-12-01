@@ -1,0 +1,12 @@
+{
+  "constructed_fixture_only": true,
+  "contact_gating_verified": true,
+  "noncontact_never_recoded_as_no_bribe": true,
+  "nonresponse_excluded_from_resources": true,
+  "equal_country_weighting_invariant_to_country_weight_scale": true,
+  "duplicate_respondent_check": true,
+  "holm_correction_checked": true,
+  "full_pipeline_fixture_checks": true,
+  "WBES_metadata_units_wave_selection_and_duplicate_checks": true,
+  "scope": "Software fixture checks only. Actual survey execution is documented separately in real_data_checks.json and per-analysis status files."
+}

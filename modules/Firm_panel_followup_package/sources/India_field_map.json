@@ -1,0 +1,11 @@
+{
+  "cost_fields": {
+    "n2a": "Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year",
+    "n2e": "Cost of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year",
+    "n2i": "Total Annual Cost of Finished Goods/Materials Bought To Resell In Last FY",
+    "_2014_2022_n2b": "Total Annual Costs of Electricity In Last Fiscal Year"
+  },
+  "fiscal_fields": {
+    "_2022_2025_a20y": "Close Year of The Last Completed Fiscal Year"
+  }
+}

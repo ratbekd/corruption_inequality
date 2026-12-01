@@ -1,0 +1,1263 @@
+{
+  "archive": "<package-root>\\monitoring_benchmark\\raw\\roadsdata.zip",
+  "archive_sha256": "edd77bfb7bb82699438a718b12aa10a121a58c71013485213de5ca664daac971",
+  "files": [
+    {
+      "path": "jpepublic/070306analysisjpe.do",
+      "uncompressed_bytes": 22913,
+      "sha256": "bb0a7fdb58cdc324c3ba5d7753a3cfc924c4f87a4c87c6328cfdf3a10abd791f",
+      "status": "read as text; never executed"
+    },
+    {
+      "path": "jpepublic/CDF.gph",
+      "uncompressed_bytes": 11850,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/jpeauditdata.dta",
+      "uncompressed_bytes": 10267,
+      "sha256": "d9855832987bab2d0f68611c892f6060732c0c3427b3c6da558f1065cfcaac28",
+      "status": "read",
+      "raw_rows": 283,
+      "columns": 12,
+      "variable_labels": {
+        "k02_abk": "Receipts improperly archived",
+        "k03_bkk": "Daily expenditure ledger problem",
+        "k07_bmk": "Insufficient materials documentation",
+        "k09_btk": "Insufficient labor documentation",
+        "k14_pbk": "Tendering problem",
+        "k25_bk": "Insufficient receipts",
+        "anyadmin": "Any administrative finding",
+        "anyfisik": "Any physical construction finding",
+        "anyproblem": "Any auditor finding",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "k02_abk": 1,
+        "k03_bkk": 1,
+        "k07_bmk": 1,
+        "k09_btk": 1,
+        "k14_pbk": 2,
+        "k25_bk": 1,
+        "anyadmin": 0,
+        "anyfisik": 0,
+        "anyproblem": 0,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/jpehouseholddata.dta",
+      "uncompressed_bytes": 238298,
+      "sha256": "2188aac7fe601077a51d27784fbc6e2ab7a94aec4cb34eb01503e1a9ee93fb3e",
+      "status": "read",
+      "raw_rows": 4679,
+      "columns": 21,
+      "variable_labels": {
+        "audit": "Audits",
+        "auditstratnum": "Audit stratum",
+        "und": "Invites",
+        "fpm": "Comments",
+        "undfpm": "Invites / Comments",
+        "zage": "Respondent age",
+        "zfemale": "Dummy = 1 if respondent female",
+        "zrespondtype": "Type of respondent",
+        "zrespondlate": "Late-respondent",
+        "zavgadultedyearsinhh": "Years of education",
+        "zknowsfamilyH": "Project Head Family Member",
+        "zknowsfamilygovt": "Village Gov't Family Member",
+        "zlhhexpcap": "Predicted per-capita expenditure",
+        "zhhworkedwageanyhh": "Did anyone in the HH work on the project for a wage?",
+        "activitiesnumberpercapita": "Social activities",
+        "auditzknowsfamilygovt": "Audit * Village Gov't Family Member",
+        "auditzknowsfamilyH": "Audit * Project Head Family Member",
+        "auditactivitiesnumberpercapita": "Audit * Social activities",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "audit": 0,
+        "auditstratnum": 0,
+        "und": 0,
+        "fpm": 0,
+        "undfpm": 0,
+        "zage": 2,
+        "zfemale": 2,
+        "zrespondtype": 35,
+        "zrespondlate": 2,
+        "zavgadultedyearsinhh": 6,
+        "zknowsfamilyH": 2,
+        "zknowsfamilygovt": 2,
+        "zlhhexpcap": 261,
+        "zhhworkedwageanyhh": 834,
+        "activitiesnumberpercapita": 281,
+        "auditzknowsfamilygovt": 2,
+        "auditzknowsfamilyH": 2,
+        "auditactivitiesnumberpercapita": 281,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/jpemeetingdata.dta",
+      "uncompressed_bytes": 138862,
+      "sha256": "6f088814b481a8d5d7e137235e79aef105febdb0e16f814ad3b5a624c18165e9",
+      "status": "read",
+      "raw_rows": 4270,
+      "columns": 13,
+      "variable_labels": {
+        "lm08": "Meeting number",
+        "totaltanyone": "Attendance",
+        "totalttalk": "Number Talk",
+        "totaltperson": "Outsider Attendance",
+        "totalttalktperson": "Number Outsiders Talk",
+        "und": "Invitations",
+        "fpm": "Invitations + Comment",
+        "musdpj1": "Meeting #1",
+        "musdpj2": "Meeting #2",
+        "musdpj3": "Meeting #3",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "lm08": 0,
+        "totaltanyone": 44,
+        "totalttalk": 44,
+        "totaltperson": 44,
+        "totalttalktperson": 44,
+        "und": 0,
+        "fpm": 0,
+        "musdpj1": 0,
+        "musdpj2": 0,
+        "musdpj3": 0,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/jpeproblemdata.dta",
+      "uncompressed_bytes": 130875,
+      "sha256": "22780fe6b142689b3d66cb94bfe899ababc4a5dc54af561acc9bd34df9d40022",
+      "status": "read",
+      "raw_rows": 4272,
+      "columns": 13,
+      "variable_labels": {
+        "und": "Invitations",
+        "fpm": "Invitations + Comment",
+        "lm08": "Meeting number",
+        "musdpj1": "Meeting #1",
+        "musdpj2": "Meeting #2",
+        "musdpj3": "Meeting #3",
+        "anypeny": "Corruption-related problem",
+        "numprobs": "Number problems",
+        "anysevere": "Serious response",
+        "anysevere2": "Fire someone",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "und": 0,
+        "fpm": 0,
+        "lm08": 2,
+        "musdpj1": 2,
+        "musdpj2": 2,
+        "musdpj3": 2,
+        "anypeny": 2,
+        "numprobs": 2,
+        "anysevere": 2,
+        "anysevere2": 2,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/jperandomizationdata.dta",
+      "uncompressed_bytes": 34942,
+      "sha256": "a66bb5a52716661bc7434e1b4d9c9676dbca071573fa4dec73be8006c21588eb",
+      "status": "read",
+      "raw_rows": 606,
+      "columns": 17,
+      "variable_labels": {
+        "zdistancekec": "Distance to subdistrict",
+        "zkadesedyears": "Village head education",
+        "zkadesage": "Village head age",
+        "zpop": "Population (000s)",
+        "zpercentpoorpra": "Percent hh poor",
+        "zkadesbengkoktotal": "Village head salary (hectares)",
+        "podeszhill": "Mountainous",
+        "audit": "Audits",
+        "und": "Invites",
+        "fpm": "Comments",
+        "undfpm": "Invites / Comments",
+        "z4RABnumsubproj": "Number sub-projects",
+        "totalmesjid": "Mosques per 1000",
+        "totalallocation": "Total budget (Rp. million)",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "zdistancekec": 0,
+        "zkadesedyears": 3,
+        "zkadesage": 3,
+        "zpop": 0,
+        "zpercentpoorpra": 5,
+        "zkadesbengkoktotal": 6,
+        "podeszhill": 2,
+        "audit": 0,
+        "und": 0,
+        "fpm": 0,
+        "undfpm": 0,
+        "z4RABnumsubproj": 12,
+        "totalmesjid": 0,
+        "totalallocation": 0,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/jperoaddata.dta",
+      "uncompressed_bytes": 64842,
+      "sha256": "b023f66216ae6f37951833fa3bcd2ed54ecb1bde016e27acbf39195415a9016f",
+      "status": "read",
+      "raw_rows": 567,
+      "columns": 29,
+      "variable_labels": {
+        "z7enumcode": "Enumerator code",
+        "audit": "Audits",
+        "auditstratnum": "Audit stratum",
+        "und": "Invites",
+        "fpm": "Comments",
+        "undfpm": "Invites / Comments",
+        "sd": "Invites / comments distributed via schools",
+        "lndiffeburuh": "Missing expenditures - unskilled labor in road project",
+        "lndiffeall4": "Missing expenditures - major items in road project",
+        "lndiffeall3mat": "Missing expenditures - materials in road project",
+        "lndiffeall4mainancil": "Missing expenditures - major items in road and ancillary project",
+        "shareroadsand": "Share of road expenses in sand",
+        "shareroadrock": "Share of road expenses in rock",
+        "shareroadtop": "Share of road expenses in gravel",
+        "shareroadburuh": "Share of road expenses in unskilled labor",
+        "shareroadother": "Share of road expenses in other",
+        "sharetotalroad": "Share of expenses in road",
+        "sharetotalancil": "Share of expenses in ancillary projects",
+        "sharetotalother": "Share of expenses in other categories",
+        "lndiffqtall4": "Missing quantities - road project",
+        "lndiffpall4": "Missing prices - road project",
+        "totalprojusd": "Total project size USD",
+        "stdz13scorefisik": "Auditor physical score",
+        "stdz13scoreadmin": "Auditor admin score",
+        "stdz12scorefisikboth": "Engineering team physical score",
+        "stdz12scoreadminboth": "Engineering team admin score",
+        "kecnum": "Subdistrict id",
+        "desaid": "Village id",
+        "kecid": "Subdistrict id"
+      },
+      "missing_counts": {
+        "z7enumcode": 0,
+        "audit": 0,
+        "auditstratnum": 0,
+        "und": 0,
+        "fpm": 0,
+        "undfpm": 0,
+        "sd": 0,
+        "lndiffeburuh": 141,
+        "lndiffeall4": 90,
+        "lndiffeall3mat": 90,
+        "lndiffeall4mainancil": 29,
+        "shareroadsand": 73,
+        "shareroadrock": 73,
+        "shareroadtop": 73,
+        "shareroadburuh": 73,
+        "shareroadother": 73,
+        "sharetotalroad": 20,
+        "sharetotalancil": 20,
+        "sharetotalother": 20,
+        "lndiffqtall4": 90,
+        "lndiffpall4": 73,
+        "totalprojusd": 20,
+        "stdz13scorefisik": 309,
+        "stdz13scoreadmin": 314,
+        "stdz12scorefisikboth": 319,
+        "stdz12scoreadminboth": 318,
+        "kecnum": 0,
+        "desaid": 0,
+        "kecid": 0
+      }
+    },
+    {
+      "path": "jpepublic/PDF.gph",
+      "uncompressed_bytes": 12857,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/PDFCDF.eps",
+      "uncompressed_bytes": 31577,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/PDFCDF.gph",
+      "uncompressed_bytes": 26840,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/README.pdf",
+      "uncompressed_bytes": 7209,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableauditmeans.out",
+      "uncompressed_bytes": 717,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableauditnep.out",
+      "uncompressed_bytes": 1109,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableauditpricequantities.out",
+      "uncompressed_bytes": 404,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableauditresults.out",
+      "uncompressed_bytes": 810,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableauditsumstats.out",
+      "uncompressed_bytes": 544,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tablecommentmeans.out",
+      "uncompressed_bytes": 777,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tablecommentmeanssd.out",
+      "uncompressed_bytes": 886,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableinvitemeans.out",
+      "uncompressed_bytes": 778,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableinvitemeanssd.out",
+      "uncompressed_bytes": 894,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tabletreatmentsrandom.out",
+      "uncompressed_bytes": 902,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableundfpmfirststage.out",
+      "uncompressed_bytes": 791,
+      "status": "listed, not opened"
+    },
+    {
+      "path": "jpepublic/tableundfpmprobres.out",
+      "uncompressed_bytes": 687,
+      "status": "listed, not opened"
+    }
+  ],
+  "candidate_fields": [
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "k07_bmk",
+      "label": "Insufficient materials documentation",
+      "nonmissing": 282,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "k09_btk",
+      "label": "Insufficient labor documentation",
+      "nonmissing": 282,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "anyadmin",
+      "label": "Any administrative finding",
+      "nonmissing": 283,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "anyproblem",
+      "label": "Any auditor finding",
+      "nonmissing": 283,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 283,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeauditdata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 283,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "audit",
+      "label": "Audits",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "auditstratnum",
+      "label": "Audit stratum",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "und",
+      "label": "Invites",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "fpm",
+      "label": "Comments",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "undfpm",
+      "label": "Invites / Comments",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "zavgadultedyearsinhh",
+      "label": "Years of education",
+      "nonmissing": 4673,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "auditzknowsfamilygovt",
+      "label": "Audit * Village Gov't Family Member",
+      "nonmissing": 4677,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "auditzknowsfamilyH",
+      "label": "Audit * Project Head Family Member",
+      "nonmissing": 4677,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "auditactivitiesnumberpercapita",
+      "label": "Audit * Social activities",
+      "nonmissing": 4398,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpehouseholddata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 4679,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpemeetingdata.dta",
+      "variable": "und",
+      "label": "Invitations",
+      "nonmissing": 4270,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpemeetingdata.dta",
+      "variable": "fpm",
+      "label": "Invitations + Comment",
+      "nonmissing": 4270,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpemeetingdata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 4270,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpemeetingdata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 4270,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeproblemdata.dta",
+      "variable": "und",
+      "label": "Invitations",
+      "nonmissing": 4272,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeproblemdata.dta",
+      "variable": "fpm",
+      "label": "Invitations + Comment",
+      "nonmissing": 4272,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeproblemdata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 4272,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jpeproblemdata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 4272,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "zdistancekec",
+      "label": "Distance to subdistrict",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "zkadesedyears",
+      "label": "Village head education",
+      "nonmissing": 603,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "zpercentpoorpra",
+      "label": "Percent hh poor",
+      "nonmissing": 601,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "zkadesbengkoktotal",
+      "label": "Village head salary (hectares)",
+      "nonmissing": 600,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "audit",
+      "label": "Audits",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "und",
+      "label": "Invites",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "fpm",
+      "label": "Comments",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "undfpm",
+      "label": "Invites / Comments",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperandomizationdata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 606,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "audit",
+      "label": "Audits",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "auditstratnum",
+      "label": "Audit stratum",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "und",
+      "label": "Invites",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "fpm",
+      "label": "Comments",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "undfpm",
+      "label": "Invites / Comments",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "sd",
+      "label": "Invites / comments distributed via schools",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffeburuh",
+      "label": "Missing expenditures - unskilled labor in road project",
+      "nonmissing": 426,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffeall4",
+      "label": "Missing expenditures - major items in road project",
+      "nonmissing": 477,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffeall3mat",
+      "label": "Missing expenditures - materials in road project",
+      "nonmissing": 477,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffeall4mainancil",
+      "label": "Missing expenditures - major items in road and ancillary project",
+      "nonmissing": 538,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "shareroadburuh",
+      "label": "Share of road expenses in unskilled labor",
+      "nonmissing": 494,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffqtall4",
+      "label": "Missing quantities - road project",
+      "nonmissing": 477,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "lndiffpall4",
+      "label": "Missing prices - road project",
+      "nonmissing": 494,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "stdz13scorefisik",
+      "label": "Auditor physical score",
+      "nonmissing": 258,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "stdz13scoreadmin",
+      "label": "Auditor admin score",
+      "nonmissing": 253,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "stdz12scorefisikboth",
+      "label": "Engineering team physical score",
+      "nonmissing": 248,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "stdz12scoreadminboth",
+      "label": "Engineering team admin score",
+      "nonmissing": 249,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "kecnum",
+      "label": "Subdistrict id",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    },
+    {
+      "file": "jpepublic/jperoaddata.dta",
+      "variable": "kecid",
+      "label": "Subdistrict id",
+      "nonmissing": 567,
+      "timing_and_role": "Unverified: candidate only; requires code/questionnaire confirmation."
+    }
+  ],
+  "matching_code_lines": [
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 19,
+      "text": "dprobit audit zpop totalmesjid totalallocation z4RABnumsubproj  zpercentpoorpra zdistancekec zkadesedyears zkadesage zkadesbengkoktotal  podeszhill, cluster(kecnum)  "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 24,
+      "text": "dprobit undfpm zpop totalmesjid totalallocation z4RABnumsubproj  zpercentpoorpra zdistancekec zkadesedyears zkadesage zkadesbengkoktotal  podeszhill, cluster(kecnum)  "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 29,
+      "text": "dprobit fpm zpop totalmesjid totalallocation z4RABnumsubproj  zpercentpoorpra zdistancekec zkadesedyears zkadesage zkadesbengkoktotal  podeszhill if undfpm == 1 , cluster(kecnum)  "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 55,
+      "text": "outsheet varname outinfo using tableauditsumstats.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 59,
+      "text": "* Table 4 - Audit effects"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 94,
+      "text": "\tqui summ `X' if audit == 1 & samplevar == 1"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 96,
+      "text": "\tqui reg `X' if audit == 1 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 99,
+      "text": "\tqui summ `X' if audit == 0 & samplevar == 1"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 101,
+      "text": "\tqui reg `X' if audit == 0 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 106,
+      "text": "\treg `X' audit und fpm if samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 108,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 111,
+      "text": "\treplace diffmeans = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 112,
+      "text": "\treplace diffmeans  = -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 115,
+      "text": "\tareg `X' audit und fpm if samplevar == 1, cluster(kecnum) absorb(auditstratnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 118,
+      "text": "\treplace diffmeanskabfe = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 119,
+      "text": "\treplace diffmeanskabfe =  -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 121,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 124,
+      "text": "\tareg `X' audit und fpm if samplevar == 1, cluster(kecnum) absorb(z7enumcode)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 127,
+      "text": "\treplace diffmeansengfe = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 128,
+      "text": "\treplace diffmeansengfe =  -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 129,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 137,
+      "text": "outsheet varname controlmean treatmean diffmeans pval diffmeansengfe pvalengfe diffmeanskabfe pvalkabfe numobs using tableauditmeans.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 141,
+      "text": "* Table 5 - Audits - prices vs. quantities "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 176,
+      "text": "\tqui summ `X' if audit == 1 & samplevar == 1"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 178,
+      "text": "\tqui reg `X' if audit == 1 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 181,
+      "text": "\tqui summ `X' if audit == 0 & samplevar == 1"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 183,
+      "text": "\tqui reg `X' if audit == 0 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 188,
+      "text": "\treg `X' audit und fpm if samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 190,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 193,
+      "text": "\treplace diffmeans = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 194,
+      "text": "\treplace diffmeans  = -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 197,
+      "text": "\tareg `X' audit und fpm if samplevar == 1, cluster(kecnum) absorb(auditstratnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 200,
+      "text": "\treplace diffmeanskabfe = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 201,
+      "text": "\treplace diffmeanskabfe =  -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 203,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 206,
+      "text": "\tareg `X' audit und fpm if samplevar == 1, cluster(kecnum) absorb(z7enumcode)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 209,
+      "text": "\treplace diffmeansengfe = _b[audit] in `numvar'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 210,
+      "text": "\treplace diffmeansengfe =  -1 * _se[audit] in `numvarse'"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 211,
+      "text": "\ttest audit"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 219,
+      "text": "outsheet varname controlmean treatmean diffmeans pval diffmeansengfe pvalengfe diffmeanskabfe pvalkabfe numobs using tableauditpricequantities.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 226,
+      "text": "bys audit: cumul lndiffeall4, g(cdf) equal"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 227,
+      "text": "g cdf1 = cdf if audit == 1"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 228,
+      "text": "g cdf0 = cdf if audit == 0"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 229,
+      "text": "label var cdf1 \"Audits\""
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 240,
+      "text": "kdensity lndiffeall4 if audit==1, n(200) g(a1x a1y) ep"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 241,
+      "text": "kdensity lndiffeall4 if audit==0, n(200) g(a0x a0y) ep"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 242,
+      "text": "label var a1y \"Audits\""
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 254,
+      "text": "* Table 6 -- auditor findings and survey team findings"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 257,
+      "text": "areg stdz12scorefisik stdz13*, cluster(kecnum) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 258,
+      "text": "outreg using tableauditresults.out, 3aster coefastr se  replace title(\"Audit findings\")"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 260,
+      "text": "areg stdz12scoreadmin stdz13*, cluster(kecnum) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 261,
+      "text": "outreg using tableauditresults.out, 3aster coefastr se  append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 263,
+      "text": "areg lndiffeall4 stdz13*, cluster(kecnum) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 264,
+      "text": "outreg using tableauditresults.out, 3aster coefastr se  append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 308,
+      "text": "\tqui reg `X' if und == 1 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 314,
+      "text": "\tqui reg `X' if fpm == 1 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 320,
+      "text": "\tqui reg `X' if und == 1 & fpm == 0 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 324,
+      "text": "\treg `X' audit und fpm if samplevar == 1,  cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 339,
+      "text": "\tareg `X' und fpm if samplevar == 1, absorb(kecnum) robust"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 352,
+      "text": "\tareg `X' audit und fpm if samplevar == 1, absorb(z7enumcode) cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 369,
+      "text": "outsheet varname controlmean treatmeanund diffmeansund pvalund diffmeansundengfe pvalundengfe diffmeansundfe pvalundfe numobs using tableinvitemeans.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 370,
+      "text": "outsheet varname controlmean treatmeanfpm diffmeansfpm pvalfpm diffmeansfpmengfe pvalfpmengfe diffmeansfpmfe pvalfpmfe numobs using tablecommentmeans.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 417,
+      "text": "\tqui reg `X' if und == 1 & samplevar == 1 & sd == 0, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 423,
+      "text": "\tqui reg `X' if fpm == 1 & samplevar == 1 & sd == 0, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 429,
+      "text": "\tqui reg `X' if und == 1 & fpm == 0 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 433,
+      "text": "\treg `X' audit undnosd fpmnosd undsd fpmsd if samplevar == 1,  cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 447,
+      "text": "\tareg `X' undnosd fpmnosd undsd fpmsd if samplevar == 1, absorb(kecnum) robust"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 462,
+      "text": "\tareg `X' audit undnosd fpmnosd undsd fpmsd if samplevar == 1, absorb(z7enumcode) cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 495,
+      "text": "\tqui reg `X' if und == 1 & samplevar == 1 & sd == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 501,
+      "text": "\tqui reg `X' if fpm == 1 & samplevar == 1 & sd == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 507,
+      "text": "\tqui reg `X' if und == 1 & fpm == 0 & samplevar == 1, cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 511,
+      "text": "\treg `X' audit undnosd fpmnosd undsd fpmsd if samplevar == 1,  cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 525,
+      "text": "\tareg `X' undnosd fpmnosd undsd fpmsd if samplevar == 1, absorb(kecnum) robust"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 540,
+      "text": "\tareg `X' audit undnosd fpmnosd undsd fpmsd if samplevar == 1, absorb(z7enumcode) cluster(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 560,
+      "text": "outsheet varname controlmean treatmeanund diffmeansund pvalund diffmeansundengfe pvalundengfe diffmeansundfe pvalundfe numobs using tableinvitemeanssd.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 561,
+      "text": "outsheet varname controlmean treatmeanfpm diffmeansfpm pvalfpm diffmeansfpmengfe pvalfpmengfe diffmeansfpmfe pvalfpmfe numobs using tablecommentmeanssd.out in 1/`numvar', replace"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 572,
+      "text": "xi: areg zhhworkedwageanyhh  audit und fpm auditzknowsfamilygovt zavgadultedyearsinhh activitiesnumberpercapita   zage zfemale zlhhexpcap zknowsfamilygovt zknowsfamilyH  i.zrespondtype zrespondlate, cluster(kecnum) absorb(auditstrat)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 579,
+      "text": "outreg audit zknowsfamilygovt zknowsfamilyH activitiesnumberpercapita  auditzknowsfamilygovt using tableauditnep, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"FE\",`fe') replace title (\"Nepotism\")"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 581,
+      "text": "xi: areg zhhworkedwageanyhh  audit und fpm  auditzknowsfamilyH zavgadultedyearsinhh zage zfemale activitiesnumberpercapita  zlhhexpcap zknowsfamilygovt zknowsfamilyH  i.zrespondtype zrespondlate, cluster(kecnum) absorb(auditstrat) "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 588,
+      "text": "outreg audit zknowsfamilygovt zknowsfamilyH auditzknowsfamilyH activitiesnumberpercapita  using tableauditnep, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"FE\",`fe') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 590,
+      "text": "xi: areg zhhworkedwageanyhh  audit  und fpm auditactivitiesnumberpercapita   zavgadultedyearsinhh zage zfemale  activitiesnumberpercapita  zlhhexpcap zknowsfamilygovt zknowsfamilyH  i.zrespondtype zrespondlate, cluster(kecnum) absorb(auditstrat) "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 597,
+      "text": "outreg audit zknowsfamilygovt zknowsfamilyH auditactivitiesnumberpercapita   activitiesnumberpercapita  using tableauditnep, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"FE\",`fe') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 600,
+      "text": "xi: areg zhhworkedwageanyhh  audit und fpm auditzknowsfamilygovt auditzknowsfamilyH auditactivitiesnumberpercapita    zavgadultedyearsinhh  activitiesnumberpercapita  zage zfemale zlhhexpcap zknowsfamilygovt zknowsfamilyH  i.zrespondtype zrespondlate, cluster(kecnum) absorb(auditstrat) "
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 607,
+      "text": "outreg audit zknowsfamilygovt zknowsfamilyH auditzknowsfamilygovt auditzknowsfamilyH auditactivitiesnumberpercapita   activitiesnumberpercapita  using tableauditnep, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"FE\",`fe') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 616,
+      "text": "areg totaltanyone und fpm musdpj2 musdpj3 if musdpj1 | musdpj2 | musdpj3,  cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 621,
+      "text": "outreg using tableundfpmfirststage, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') replace title(\"First stage\") bd(2)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 623,
+      "text": "areg totaltperson und fpm musdpj2 musdpj3 if musdpj1 | musdpj2 | musdpj3,  cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 628,
+      "text": "outreg using tableundfpmfirststage, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') append bd(2)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 630,
+      "text": "areg totalttalk und fpm musdpj2 musdpj3 if musdpj1 | musdpj2 | musdpj3,  cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 635,
+      "text": "outreg using tableundfpmfirststage, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 637,
+      "text": "areg totalttalktperson und fpm musdpj2 musdpj3 if musdpj1 | musdpj2 | musdpj3,  cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 642,
+      "text": "outreg using tableundfpmfirststage, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 652,
+      "text": "areg numprobs  und fpm musdpj2 musdpj3  if musdpj1 | musdpj2 | musdpj3, cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 657,
+      "text": "outreg using tableundfpmprobres, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') replace title(\"Number of problems\")"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 659,
+      "text": "areg anypeny  und fpm musdpj2 musdpj3 if musdpj1 | musdpj2 | musdpj3, cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 664,
+      "text": "outreg using tableundfpmprobres, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 670,
+      "text": "areg anysevere   und fpm musdpj2 musdpj3  if (musdpj1 | musdpj2 | musdpj3  ), cluster(desaid) absorb(kecnum)"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 675,
+      "text": "outreg using tableundfpmprobres, 3aster coefastr se adds(\"Mean dep. var\",r(mean),\"P-value Invitations = Invitations + Comment Forms\", `undfpmsame') append"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 679,
+      "text": "* Tabulate audit findings for Table 7"
+    },
+    {
+      "file": "jpepublic/070306analysisjpe.do",
+      "line": 681,
+      "text": "use jpeauditdata"
+    }
+  ],
+  "estimates_reproduced": false,
+  "interpretation": "Raw rows are not analytical samples. Candidate names/labels do not establish baseline timing or the randomization design. No archived code has been executed."
+}

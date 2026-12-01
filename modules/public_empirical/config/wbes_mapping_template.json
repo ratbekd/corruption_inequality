@@ -1,0 +1,22 @@
+{
+  "geography_scope": "national",
+  "encoding": "utf-8-sig",
+  "unit_multiplier": null,
+  "columns": {
+    "country": null,
+    "year": null,
+    "indicator": null,
+    "size": null,
+    "estimate": null,
+    "se": null,
+    "n": null
+  },
+  "filters": {},
+  "size_map": {},
+  "indicator_map": {
+    "bribery_incidence": null,
+    "construction_gifts": null,
+    "tax_gifts": null,
+    "outage_sales_loss": null
+  }
+}

@@ -1,0 +1,97 @@
+country,survey_year,size,indicator,estimate,se,n,unit,source_url,pdf_page,missing_reason
+India,2022,all,bribery_incidence,27.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,small,bribery_incidence,25.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,medium,bribery_incidence,31.1,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,large,bribery_incidence,36.0,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,all,construction_gifts,38.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,small,construction_gifts,32.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,medium,construction_gifts,55.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,large,construction_gifts,27.5,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,all,tax_gifts,31.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,small,tax_gifts,30.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,medium,tax_gifts,33.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,large,tax_gifts,42.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,all,government_contract_gifts,45.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,small,government_contract_gifts,43.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,medium,government_contract_gifts,49.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,large,government_contract_gifts,72.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,12,
+India,2022,all,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,Not published in this profile
+India,2022,small,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,Not published in this profile
+India,2022,medium,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,Not published in this profile
+India,2022,large,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,Not published in this profile
+India,2022,all,outage_experience,19.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,
+India,2022,small,outage_experience,18.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,
+India,2022,medium,outage_experience,25.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,
+India,2022,large,outage_experience,26.1,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/India-2022.pdf,11,
+Kenya,2018,all,bribery_incidence,23.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,small,bribery_incidence,23.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,medium,bribery_incidence,23.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,large,bribery_incidence,27.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,all,construction_gifts,30.0,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,small,construction_gifts,17.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,medium,construction_gifts,49.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,large,construction_gifts,21.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,all,tax_gifts,20.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,small,tax_gifts,22.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,medium,tax_gifts,14.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,large,tax_gifts,23.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,all,government_contract_gifts,34.0,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,small,government_contract_gifts,38.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,medium,government_contract_gifts,31.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,large,government_contract_gifts,17.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,12,
+Kenya,2018,all,outage_sales_loss,4.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,
+Kenya,2018,small,outage_sales_loss,4.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,
+Kenya,2018,medium,outage_sales_loss,4.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,
+Kenya,2018,large,outage_sales_loss,3.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,
+Kenya,2018,all,outage_experience,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,Not published in this profile
+Kenya,2018,small,outage_experience,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,Not published in this profile
+Kenya,2018,medium,outage_experience,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,Not published in this profile
+Kenya,2018,large,outage_experience,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Kenya-2018.pdf,11,Not published in this profile
+Nepal,2023,all,bribery_incidence,6.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,small,bribery_incidence,5.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,medium,bribery_incidence,5.1,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,large,bribery_incidence,27.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,all,construction_gifts,6.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,small,construction_gifts,2.5,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,medium,construction_gifts,1.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,large,construction_gifts,33.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,all,tax_gifts,4.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,small,tax_gifts,3.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,medium,tax_gifts,4.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,large,tax_gifts,20.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,
+Nepal,2023,all,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,Not published in this profile
+Nepal,2023,small,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,Not published in this profile
+Nepal,2023,medium,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,Not published in this profile
+Nepal,2023,large,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,13,Not published in this profile
+Nepal,2023,all,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,Not published in this profile
+Nepal,2023,small,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,Not published in this profile
+Nepal,2023,medium,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,Not published in this profile
+Nepal,2023,large,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,Not published in this profile
+Nepal,2023,all,outage_experience,75.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,
+Nepal,2023,small,outage_experience,73.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,
+Nepal,2023,medium,outage_experience,86.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,
+Nepal,2023,large,outage_experience,85.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Nepal-2023.pdf,11,
+Philippines,2023,all,bribery_incidence,8.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,small,bribery_incidence,8.6,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,medium,bribery_incidence,5.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,large,bribery_incidence,18.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,all,construction_gifts,7.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,small,construction_gifts,11.8,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,medium,construction_gifts,0.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,large,construction_gifts,0.2,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,all,tax_gifts,5.5,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,small,tax_gifts,5.7,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,medium,tax_gifts,5.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,large,tax_gifts,3.4,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,
+Philippines,2023,all,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,Not published in this profile
+Philippines,2023,small,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,Not published in this profile
+Philippines,2023,medium,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,Not published in this profile
+Philippines,2023,large,government_contract_gifts,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,12,Not published in this profile
+Philippines,2023,all,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,Not published in this profile
+Philippines,2023,small,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,Not published in this profile
+Philippines,2023,medium,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,Not published in this profile
+Philippines,2023,large,outage_sales_loss,,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,Not published in this profile
+Philippines,2023,all,outage_experience,43.9,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,
+Philippines,2023,small,outage_experience,47.3,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,
+Philippines,2023,medium,outage_experience,34.1,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,
+Philippines,2023,large,outage_experience,43.1,,,percent,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Philippines-2023.pdf,11,

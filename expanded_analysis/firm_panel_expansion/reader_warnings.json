@@ -1,0 +1,510 @@
+[
+  {
+    "country": "Afghanistan",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Albania",
+    "warnings": []
+  },
+  {
+    "country": "Angola",
+    "warnings": []
+  },
+  {
+    "country": "Argentina",
+    "warnings": []
+  },
+  {
+    "country": "Armenia",
+    "warnings": []
+  },
+  {
+    "country": "Azerbaijan",
+    "warnings": []
+  },
+  {
+    "country": "Bangladesh",
+    "warnings": []
+  },
+  {
+    "country": "Belarus",
+    "warnings": []
+  },
+  {
+    "country": "Belgium",
+    "warnings": []
+  },
+  {
+    "country": "Benin",
+    "warnings": []
+  },
+  {
+    "country": "Bhutan",
+    "warnings": []
+  },
+  {
+    "country": "Bolivia",
+    "warnings": []
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "warnings": []
+  },
+  {
+    "country": "Botswana",
+    "warnings": []
+  },
+  {
+    "country": "Brazil",
+    "warnings": []
+  },
+  {
+    "country": "Bulgaria",
+    "warnings": []
+  },
+  {
+    "country": "Burkina Faso",
+    "warnings": []
+  },
+  {
+    "country": "Burundi",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Cabo Verde",
+    "warnings": []
+  },
+  {
+    "country": "Cambodia",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Cameroon",
+    "warnings": []
+  },
+  {
+    "country": "Chad",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Chile",
+    "warnings": []
+  },
+  {
+    "country": "China",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Colombia",
+    "warnings": []
+  },
+  {
+    "country": "Costa Rica",
+    "warnings": []
+  },
+  {
+    "country": "Croatia",
+    "warnings": []
+  },
+  {
+    "country": "Cyprus",
+    "warnings": []
+  },
+  {
+    "country": "Czechia",
+    "warnings": []
+  },
+  {
+    "country": "C\u00f4te d\u2019Ivoire",
+    "warnings": []
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "warnings": []
+  },
+  {
+    "country": "Denmark",
+    "warnings": []
+  },
+  {
+    "country": "Dominican Republic",
+    "warnings": []
+  },
+  {
+    "country": "Ecuador",
+    "warnings": []
+  },
+  {
+    "country": "Egypt",
+    "warnings": []
+  },
+  {
+    "country": "El Salvador",
+    "warnings": []
+  },
+  {
+    "country": "Estonia",
+    "warnings": []
+  },
+  {
+    "country": "Ethiopia",
+    "warnings": []
+  },
+  {
+    "country": "Finland",
+    "warnings": []
+  },
+  {
+    "country": "Georgia",
+    "warnings": []
+  },
+  {
+    "country": "Ghana",
+    "warnings": []
+  },
+  {
+    "country": "Greece",
+    "warnings": []
+  },
+  {
+    "country": "Guatemala",
+    "warnings": []
+  },
+  {
+    "country": "Guinea",
+    "warnings": []
+  },
+  {
+    "country": "Honduras",
+    "warnings": []
+  },
+  {
+    "country": "Hungary",
+    "warnings": []
+  },
+  {
+    "country": "India",
+    "warnings": []
+  },
+  {
+    "country": "Indonesia",
+    "warnings": []
+  },
+  {
+    "country": "Iraq",
+    "warnings": []
+  },
+  {
+    "country": "Ireland",
+    "warnings": []
+  },
+  {
+    "country": "Italy",
+    "warnings": []
+  },
+  {
+    "country": "Jordan",
+    "warnings": []
+  },
+  {
+    "country": "Kazakhstan",
+    "warnings": []
+  },
+  {
+    "country": "Kenya",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Kosovo",
+    "warnings": []
+  },
+  {
+    "country": "Kyrgyz Republic",
+    "warnings": []
+  },
+  {
+    "country": "Lao PDR",
+    "warnings": []
+  },
+  {
+    "country": "Latvia",
+    "warnings": []
+  },
+  {
+    "country": "Lebanon",
+    "warnings": []
+  },
+  {
+    "country": "Lesotho",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Liberia",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Lithuania",
+    "warnings": []
+  },
+  {
+    "country": "Malawi",
+    "warnings": []
+  },
+  {
+    "country": "Malaysia",
+    "warnings": []
+  },
+  {
+    "country": "Mali",
+    "warnings": []
+  },
+  {
+    "country": "Malta",
+    "warnings": []
+  },
+  {
+    "country": "Mauritius",
+    "warnings": []
+  },
+  {
+    "country": "Mexico",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Moldova",
+    "warnings": []
+  },
+  {
+    "country": "Mongolia",
+    "warnings": []
+  },
+  {
+    "country": "Montenegro",
+    "warnings": []
+  },
+  {
+    "country": "Morocco",
+    "warnings": []
+  },
+  {
+    "country": "Myanmar",
+    "warnings": []
+  },
+  {
+    "country": "Nepal",
+    "warnings": []
+  },
+  {
+    "country": "Nicaragua",
+    "warnings": []
+  },
+  {
+    "country": "Niger",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Nigeria",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "North Macedonia",
+    "warnings": []
+  },
+  {
+    "country": "Pakistan",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Panama",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Papua New Guinea",
+    "warnings": []
+  },
+  {
+    "country": "Paraguay",
+    "warnings": []
+  },
+  {
+    "country": "Peru",
+    "warnings": []
+  },
+  {
+    "country": "Philippines",
+    "warnings": []
+  },
+  {
+    "country": "Poland",
+    "warnings": []
+  },
+  {
+    "country": "Portugal",
+    "warnings": []
+  },
+  {
+    "country": "Romania",
+    "warnings": []
+  },
+  {
+    "country": "Russian Federation",
+    "warnings": []
+  },
+  {
+    "country": "Rwanda",
+    "warnings": []
+  },
+  {
+    "country": "Samoa",
+    "warnings": []
+  },
+  {
+    "country": "Senegal",
+    "warnings": []
+  },
+  {
+    "country": "Serbia",
+    "warnings": []
+  },
+  {
+    "country": "Sierra Leone",
+    "warnings": []
+  },
+  {
+    "country": "Slovak Republic",
+    "warnings": []
+  },
+  {
+    "country": "Slovenia",
+    "warnings": []
+  },
+  {
+    "country": "Solomon Islands",
+    "warnings": []
+  },
+  {
+    "country": "South Africa",
+    "warnings": []
+  },
+  {
+    "country": "South Sudan",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Spain",
+    "warnings": []
+  },
+  {
+    "country": "Suriname",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Sweden",
+    "warnings": []
+  },
+  {
+    "country": "Tajikistan",
+    "warnings": []
+  },
+  {
+    "country": "Tanzania",
+    "warnings": []
+  },
+  {
+    "country": "Timor-Leste",
+    "warnings": []
+  },
+  {
+    "country": "Togo",
+    "warnings": []
+  },
+  {
+    "country": "Tonga",
+    "warnings": []
+  },
+  {
+    "country": "Tunisia",
+    "warnings": []
+  },
+  {
+    "country": "T\u00fcrkiye",
+    "warnings": []
+  },
+  {
+    "country": "Uganda",
+    "warnings": [
+      "One or more strings in the dta file could not be decoded using utf-8, and\nso the fallback encoding of latin-1 is being used.  This can happen when a file\nhas been incorrectly encoded by Stata or some other software. You should verify\nthe string values returned are correct."
+    ]
+  },
+  {
+    "country": "Ukraine",
+    "warnings": []
+  },
+  {
+    "country": "Uruguay",
+    "warnings": []
+  },
+  {
+    "country": "Uzbekistan",
+    "warnings": []
+  },
+  {
+    "country": "Vanuatu",
+    "warnings": []
+  },
+  {
+    "country": "Venezuela",
+    "warnings": []
+  },
+  {
+    "country": "Viet Nam",
+    "warnings": []
+  },
+  {
+    "country": "West Bank and Gaza",
+    "warnings": []
+  },
+  {
+    "country": "Yemen",
+    "warnings": []
+  },
+  {
+    "country": "Zambia",
+    "warnings": []
+  },
+  {
+    "country": "Zimbabwe",
+    "warnings": []
+  }
+]

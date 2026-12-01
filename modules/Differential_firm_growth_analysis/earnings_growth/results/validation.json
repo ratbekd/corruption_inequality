@@ -1,0 +1,7 @@
+{
+  "full_dummy_beta_error": 3.219646771412954e-15,
+  "full_dummy_cov_error": 3.3306690738754696e-15,
+  "full_rank": 96,
+  "absorbed_rank": 96,
+  "common_deflator_invariance_error": 0.0
+}

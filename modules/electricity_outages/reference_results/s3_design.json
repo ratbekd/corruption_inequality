@@ -1,0 +1,11 @@
+{
+ "source": "New_Comprehensive_October_26_2026.dta",
+ "sample": "harmonized surveys",
+ "measure_level": "country x location (a3ax) x wave, other broad sector only, >= 5 respondents",
+ "panel_A_effects": "country x broad sector x wave",
+ "panel_B_effects": "country x location x sector x wave",
+ "holm": "primary family = three interactions for losses among establishments with outages; secondary = all six interactions",
+ "estimator": "expanded_analysis/firm_panel_expansion/estimators.py (fit)",
+ "weights": "equal total weight per country within each estimation sample",
+ "inference": "country-clustered CR1, t(G-1); intervals require >= 20 countries"
+}

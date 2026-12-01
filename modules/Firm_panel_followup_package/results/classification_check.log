@@ -1,0 +1,4 @@
+initial_sales_rank {'N': 6343, 'firms': 5302, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367} 0.013445828458296297
+employment_same_sales_rank_sample {'N': 6343, 'firms': 5302, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367} 0.005124653589620801
+initial_sales_rank_earlier_classification {'N': 1205, 'firms': 1203, 'regions': 26, 'countries': 4, 'status': 'estimated', 'rank': 137} -0.2827240292365479
+Sales-classification sensitivity complete.

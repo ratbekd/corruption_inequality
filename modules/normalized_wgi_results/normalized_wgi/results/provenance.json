@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-05",
+  "normalization": "D=1-WGI absolute CC score/100",
+  "score_source": "WGI 2026, same supplied workbook as earlier official-PIP analysis",
+  "sample_rule": "All three samples unchanged from official-PIP results; only corruption measure and its sample quantiles change.",
+  "seed": 20261105,
+  "bootstrap_draws": 499,
+  "sources": [
+    {
+      "file": "official_all_matched_panel.csv",
+      "sha256": "06689a874a896c7414ff373dda1ec0cc85c7e6a2afcb89cc8bfc3b66891ab887",
+      "n": 1975
+    },
+    {
+      "file": "official_nonimputed_panel.csv",
+      "sha256": "968bf4a34a21fc62355e3e4bb511a7657d03ef4ac25886f99f57d8badd1e104a",
+      "n": 1969
+    },
+    {
+      "file": "official_comparable_panel.csv",
+      "sha256": "395cd8cbbabe73574a5d200bfb1b394d8862e21b16377d70847f2ef5d11cacd6",
+      "n": 1500
+    }
+  ],
+  "note": "Scores are not globally fixed affine transformations of statistical estimates across time. This is a genuine re-estimation, not coefficient relabelling."
+}

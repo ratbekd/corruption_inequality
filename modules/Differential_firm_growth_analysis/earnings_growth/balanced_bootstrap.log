@@ -1,0 +1,5 @@
+Equal-country bootstrap 100
+Equal-country bootstrap 200
+Equal-country bootstrap 300
+Equal-country bootstrap 400
+{'requested': 499, 'successful': 499, 'percentile_95': [-9.53517652024848, 5.612641822863145], 'same_resample_replay_max_error': 0.0, 'status': 'Post-fit inference addition for an already pre-specified sensitivity; no new coefficient specification'}

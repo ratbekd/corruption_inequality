@@ -1,0 +1,7 @@
+{
+  "status": "Post-fit inference addition; original design and specifications unchanged",
+  "trigger": "The pre-specified equal-country weighting sensitivity has a substantial negative point estimate, unlike the imprecise primary estimate, so uncertainty in generated bribery rates must be checked before interpreting it.",
+  "action": "Replay the same 499 region/firm resamples, same seed and exposure reconstruction as the primary bootstrap; estimate the already pre-specified equal-country linear coefficient in every draw. Add no new outcome, moderator, sample rule or country selection.",
+  "reporting": "Label this bootstrap inference extension as post-fit. Retain the primary analysis and all other specifications regardless of the resulting interval. Check replay identity against selected primary bootstrap coefficients.",
+  "recorded_at_utc": "2026-11-05T08:26:33.234441+00:00"
+}

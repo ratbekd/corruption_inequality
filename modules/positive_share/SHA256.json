@@ -1,0 +1,14 @@
+{
+  "suggested_sentence.tex": "c1e1c4486a872fc049389593a3a71401e2918474f8df2a731c0e60085116c1c0",
+  "requirements.txt": "7c3194b101c68d4c524948fd09ec3dff5e7ecf54f11e8ccc23440ff932a604e7",
+  "README.txt": "ab67f05b67b534d019a501c1d7183076736e1fc510b9a79b4ddb5722e8abfb59",
+  "mean_positive_share_results.json": "f00dedd5ef1d8b2c2dd5726f11b30f7975f184ab51961618397d8b0f29c1d8c3",
+  "scripts/reproduce.py": "fdbd9874ee137deb00f453576127bee96c87acd618c50f6a8b3c59503b44c63d",
+  "scripts/reproduce.do": "047ed6ca26ed2058f09a049836f40645da45ba856792efe1814be53e259be2a5",
+  "data/wbes_share_source.dta": "7501fe3a2cee4920bda3bb4bbca1e756475400f95a3d1a4016a3d13d9953c1fa",
+  "data/wbes_share_analysis.dta": "92b5155252cbb137c4d4d9bed5249b2cb9e081309ccb06b4416d56f0da574be1",
+  "data/wbes_share_analysis.csv": "2999c459675de08a7afe4416fa5744c9086087cdb39e84f7a3dc3b0db3d03a83",
+  "data/wbes_share_source.csv": "df44bba6d445c22d7fc2b9836726ebfdcd1f4495ebf99c4dfc7c73a0b253befb",
+  "results/python_validation.json": "172daf5e0c8ee6b5a66e947ee599483895baa8df9f8e756a07ce1e9386e720e4",
+  "results/python_means.csv": "0c032b8d604bfd92f57b1773e97bc578549416c92b6d46f97b5b46ede9e59069"
+}

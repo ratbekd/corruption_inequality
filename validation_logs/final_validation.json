@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "all_499_draw_reruns": [
+    "country_all_three_samples",
+    "four_country_growth",
+    "four_country_dispersion_replay",
+    "earlier_payment",
+    "earlier_growth",
+    "earlier_growth_balanced"
+  ],
+  "saved_estimate_comparison": "passed",
+  "stata_exports_roundtrip": 41,
+  "stata_engine_run": false,
+  "tex_without_pdf": "passed",
+  "scope": "Included analytical inputs; see README.md for raw-data and archived-summary limitations"
+}

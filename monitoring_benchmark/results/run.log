@@ -1,0 +1,68 @@
+Inventory saved: /workspace/scratch/12943a1abe39/olken_audit/data_audit/inventory.json
+             outcome fixed_effects   N  audit_estimate       se        p  estimate_diff       se_diff
+         lndiffeall4          none 477       -0.084668 0.044257 0.057745   7.831664e-09  3.589611e-08
+         lndiffeall4    z7enumcode 477       -0.075798 0.036807 0.041292   3.367467e-08  4.304862e-04
+         lndiffeall4 auditstratnum 477       -0.048318 0.032855 0.143594  -4.760436e-09  1.748316e-03
+lndiffeall4mainancil          none 538       -0.090954 0.042566 0.034261   1.066276e-09 -2.389049e-08
+lndiffeall4mainancil    z7enumcode 538       -0.086301 0.037649 0.023299   3.827788e-08  3.898143e-04
+lndiffeall4mainancil auditstratnum 538       -0.090372 0.035508 0.011948  -2.298412e-08  1.668318e-03
+      lndiffeall3mat          none 477       -0.077731 0.052733 0.142681   3.946290e-08 -5.359487e-09
+      lndiffeall3mat    z7enumcode 477       -0.062714 0.042367 0.141015   1.220670e-09  4.955488e-04
+      lndiffeall3mat auditstratnum 477       -0.033525 0.039579 0.398398   2.254831e-09  2.106129e-03
+        lndiffeburuh          none 426       -0.076666 0.107522 0.477072   2.834925e-08  6.729649e-09
+        lndiffeburuh    z7enumcode 426       -0.089816 0.088203 0.310377   3.803394e-08  1.157152e-03
+        lndiffeburuh auditstratnum 426       -0.041117 0.076139 0.590076  -1.807145e-08  4.460843e-03
+{
+  "raw_files": {
+    "jperandomizationdata": {
+      "rows": 606,
+      "villages": 606,
+      "subdistricts": 155
+    },
+    "jpeauditdata": {
+      "rows": 283,
+      "villages": 283,
+      "subdistricts": 73
+    },
+    "jpeproblemdata": {
+      "rows": 4272,
+      "villages": 608,
+      "subdistricts": 156
+    },
+    "jperoaddata": {
+      "rows": 567,
+      "villages": 567,
+      "subdistricts": 152
+    },
+    "jpehouseholddata": {
+      "rows": 4679,
+      "villages": 608,
+      "subdistricts": 156
+    },
+    "jpemeetingdata": {
+      "rows": 4270,
+      "villages": 606,
+      "subdistricts": 155
+    }
+  },
+  "archive_sha256": "edd77bfb7bb82699438a718b12aa10a121a58c71013485213de5ca664daac971",
+  "assignment_constant_within_subdistrict": true,
+  "village_linkage": {
+    "road_rows": 567,
+    "linked_to_balance_file": 565,
+    "unlinked_to_balance_file": 2,
+    "assignment_agrees_for_linked_rows": true
+  },
+  "households_per_village": {
+    "mean": 7.6957236842105265,
+    "median": 6.0,
+    "min": 1,
+    "max": 13
+  },
+  "household_pce_proxy_nonmissing": 4418,
+  "resource_concentration_baseline": "Not verified: no released population-baseline wealth Gini; predicted expenditure is measured in a late-project household survey.",
+  "baseline_poverty_field": "zpercentpoorpra exists for 601 of 606 balance-file villages; poverty prevalence is not wealth concentration. Timing requires additional documentation before a moderator design.",
+  "new_heterogeneity_run": false,
+  "go_no_go": "No-go for treating a sample Gini of late-project predicted expenditure as baseline wealth inequality. Archive reproduction supports an enforcement\u2013extraction component; the four requested mechanisms require additional measurement/identification."
+}
+Reproduction report and four-mechanism strategy written.

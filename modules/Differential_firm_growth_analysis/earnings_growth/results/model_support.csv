@@ -1,0 +1,9 @@
+status,N,firms,regions,markets,rank,countries,model
+estimated,1914,1904,28,87,96,4,partial_surplus_linear
+estimated,1914,1904,28,87,97,4,partial_surplus_quadratic
+estimated,1914,1904,28,87,96,4,sales_same_sample_linear
+estimated,3355,3058,29,183,215,4,sales_all_sectors_linear
+estimated,1914,1904,28,87,96,4,partial_surplus_equal_country_linear
+estimated,1914,1904,28,87,96,4,partial_surplus_survey_gap_linear
+insufficient support or target not identified,354,352,15,47,64,4,sales_later_intervals_linear
+estimated,2165,2153,32,100,110,4,partial_surplus_min_tax5_linear

@@ -1,0 +1,23 @@
+{
+  "India": {
+    "filename": "India_2014_2022_2025.dta",
+    "bytes": 89219206,
+    "sha256": "347bfb1aeb319413d19fddafe7354c5bbda332e54207c09bd50887df03820b98"
+  },
+  "Kenya": {
+    "filename": "Kenya _2007_2013_2018_2025_.dta",
+    "bytes": 14229991,
+    "sha256": "94075f4d7ec08c130e1aedd0d80398ad9574389da9064f435d121018500f6c65"
+  },
+  "Nepal": {
+    "filename": "Nepal_2009_2013_2023.dta",
+    "bytes": 3891138,
+    "sha256": "7b34e37a88a6f68effefe0f19382ad37888d4568de58f370dbd465bbef50bdc2"
+  },
+  "Philippines": {
+    "filename": "Philippines_2009_2015_2023.dta",
+    "bytes": 25044905,
+    "sha256": "2a325930e1835ca518b30d7aec7836d52c65c08baf48528fd03e7646bba6b196"
+  },
+  "clean_input_sha256": "eed6fbdea96937b4329dc48b923ce3a310df5cfabe1b51dabe7d7529fa20872b"
+}

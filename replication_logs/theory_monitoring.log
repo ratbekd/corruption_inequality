@@ -1,0 +1,71 @@
+{
+  "rejected_interior_candidate_at_gap_095": {
+    "c": 0.7336384189114946,
+    "e": [
+      0.009793124767879358,
+      0.04556456019913965
+    ],
+    "maximum_unilateral_utility_gain": 0.00014785255892019178,
+    "chi": 0.060357684967019015
+  },
+  "monitoring_illustrations": [
+    {
+      "c": 0.26648939907214675,
+      "e": [
+        0.2314398217145637,
+        0.24336072738935358
+      ],
+      "maximum_unilateral_utility_gain": 5.551115123125783e-17,
+      "chi": 0.6748005491039172,
+      "case": "strong",
+      "I": 0.317859917600185,
+      "invariant_gap_interval": [
+        0.3,
+        0.32663277834294474
+      ],
+      "checked_gap_points": 501,
+      "maximum_grid_deviation_gain": 2.220446049250313e-16,
+      "displayed_phase_range": [
+        0.2,
+        0.45
+      ],
+      "maximum_phase_range_deviation_gain": 2.220446049250313e-16
+    },
+    {
+      "c": 0.6996524124621839,
+      "e": [
+        0.031861082112282856,
+        0.03322182514541145
+      ],
+      "maximum_unilateral_utility_gain": 0.0,
+      "chi": 0.07008290725769431,
+      "case": "weak",
+      "I": 0.32539375715304636,
+      "invariant_gap_interval": [
+        0.3,
+        0.32663277834294474
+      ],
+      "checked_gap_points": 501,
+      "maximum_grid_deviation_gain": 1.6653345369377348e-16,
+      "displayed_phase_range": [
+        0.2,
+        0.45
+      ],
+      "maximum_phase_range_deviation_gain": 2.220446049250313e-16
+    }
+  ],
+  "lorenz_cases_passed": 1000,
+  "targeted_support_example": {
+    "earnings_before": [
+      5.25,
+      10.5
+    ],
+    "earnings_after": [
+      5.465,
+      10.5
+    ],
+    "gini_before": 0.16666666666666666,
+    "gini_after": 0.15768869401816474
+  },
+  "scope": "Numerical checks supplement proofs; grids are not uniqueness or global stability theorems. No empirical regression rerun."
+}

@@ -1,0 +1,17 @@
+India
+2014 {'_2025_a2': [], '_2022_a2': [], '_2014_a2': ['Andhra Pradesh', 'Bihar', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Orissa', 'Punjab', 'Rajasthan', 'Tamil Nadu', 'Arunachal Pradesh, Nagaland, Manipur, Tripura, and Meghalaya', 'Uttar Pradesh', 'Uttaranchal', 'West Bengal', 'Jammu & Kashmir', 'Himachal Pradesh', 'Chhattisgarh', 'Jharkhand', 'Assam']}
+2022 {'_2025_a2': [], '_2022_a2': ['Telangana', 'Bihar', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Odisha', 'Punjab', 'Rajasthan', 'Tamil Nadu', 'Arunachal Pradesh, Nagaland, Manipur, Tripura, & Meghalaya', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal', 'Jammu & Kashmir (union territory)', 'Himachal Pradesh', 'Chhattisgarh', 'Jharkhand ', 'Assam', 'Andhra Pradesh'], '_2014_a2': []}
+2025 {'_2025_a2': ['Telangana', 'Bihar', 'Delhi', 'Goa', 'Gujarat, Dadra & Nagar Haveli & Daman & Diu', 'Haryana', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Odisha', 'Punjab, Chandigarh', 'Rajasthan', 'Tamil Nadu, Puducherry', 'Arunachal Pradesh, Nagaland, Manipur, Tripura, Meghalaya, Mizoram, Sikkim', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal', 'Jammu & Kashmir (union territory), Ladakh', 'Himachal Pradesh', 'Chhattisgarh', 'Jharkhand', 'Assam', 'Andhra Pradesh, A&N Islands'], '_2022_a2': [], '_2014_a2': []}
+Kenya
+2007 {'a2': ['Nairobi', 'Rift Valley', 'Nyanza and Western', 'Coast']}
+2013 {'a2': ['Central', 'Nyanza and Western', 'Coast', 'Nairobi', 'Rift Valley']}
+2018 {'a2': ['Coast', 'East and Northeastern', 'Central', 'Rift Valley', 'Nyanza and Western', 'Nairobi']}
+2025 {'a2': ['Central', 'Rift Valley', 'East and Northeastern', 'Nairobi', 'Coast', 'Nyanza and Western']}
+Nepal
+2009 {'a2': ['East', 'West', 'Central']}
+2013 {'a2': ['East', 'West', 'Central']}
+2023 {'a2': ['East', 'Central', 'West']}
+Philippines
+2009 {'a2': ['National Capital Region', 'Central Luzon and Northern', 'Calabarzon and Bicol', 'Cebu and Central Eastern']}
+2015 {'a2': ['National Capital Region', 'Central Luzon and Northern', 'Calabarzon and Bicol', 'Cebu and Central Eastern']}
+2023 {'a2': ['National Capital Region', 'Central Luzon and Northern', 'Calabarzon and Bicol', 'Cebu and Central Eastern', 'Davao and Southern']}

@@ -1,0 +1,17 @@
+model,outcome,lag,interaction,N,countries,rank,primary,interaction_wald_chi2,interaction_wald_asymptotic_p
+mkt_lag0_benchmark,mkt,0,False,2454,166,186,False,,
+mkt_lag0_interaction,mkt,0,True,2454,166,188,False,0.4750532100048719,0.7885759106379635
+disp_lag0_benchmark,disp,0,False,2454,166,186,False,,
+disp_lag0_interaction,disp,0,True,2454,166,188,False,1.3673359812588997,0.5047621298736258
+mkt_lag1_benchmark,mkt,1,False,2454,166,186,False,,
+mkt_lag1_interaction,mkt,1,True,2454,166,188,False,0.5768002400028893,0.7494616576385895
+disp_lag1_benchmark,disp,1,False,2454,166,186,False,,
+disp_lag1_interaction,disp,1,True,2454,166,188,False,1.7214604662685822,0.4228531881401728
+mkt_lag3_benchmark,mkt,3,False,2454,166,186,False,,
+mkt_lag3_interaction,mkt,3,True,2454,166,188,True,1.2186962734889675,0.543705175007866
+disp_lag3_benchmark,disp,3,False,2454,166,186,False,,
+disp_lag3_interaction,disp,3,True,2454,166,188,False,2.802987649637925,0.24622886628175095
+mkt_lag5_benchmark,mkt,5,False,2454,166,186,False,,
+mkt_lag5_interaction,mkt,5,True,2454,166,188,False,0.6103638325493215,0.7369892918496612
+disp_lag5_benchmark,disp,5,False,2454,166,186,False,,
+disp_lag5_interaction,disp,5,True,2454,166,188,False,1.656264941343635,0.4368643820229393

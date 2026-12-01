@@ -1,0 +1,8 @@
+{
+  "full_dummy_coefficient_error": 7.498342224909749e-16,
+  "full_dummy_covariance_error": 5.811323644522304e-16,
+  "rank_equal": true,
+  "same_linear_quadratic_sample": true,
+  "no_own_reports": true,
+  "service_roster_exact_match": true
+}

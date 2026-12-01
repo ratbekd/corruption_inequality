@@ -1,0 +1,21 @@
+{
+  "seed": 20261105,
+  "bootstrap_draws": 499,
+  "input": "<package-root>\\modules\\normalized_wgi_results\\normalized_wgi\\results\\official_nonimputed_panel.csv",
+  "measures": [
+    "corruption"
+  ],
+  "support_quantiles": [
+    0.05,
+    0.95
+  ],
+  "spline_knot_quantiles": [
+    0.05,
+    0.35,
+    0.65,
+    0.95
+  ],
+  "confidence": "pointwise CR1 t with country clusters; Fieller for quadratic turning point",
+  "controls": "Country and year indicators in FE; none in between-country means.",
+  "interpretation": "Descriptive associations; no causal identification or structural peak calibration."
+}

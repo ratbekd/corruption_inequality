@@ -1,0 +1,511 @@
+model,country,n
+share_market,India,24405
+share_market,Egypt,6922
+share_market,Russian Federation,4454
+share_market,Türkiye,4097
+share_market,China,4039
+share_market,Nigeria,3602
+share_market,Philippines,2826
+share_market,Poland,2775
+share_market,Kenya,2400
+share_market,Spain,2345
+share_market,Indonesia,2177
+share_market,Malaysia,2092
+share_market,Portugal,1917
+share_market,Denmark,1791
+share_market,Italy,1754
+share_market,Peru,1691
+share_market,Colombia,1676
+share_market,El Salvador,1636
+share_market,Argentina,1632
+share_market,Kazakhstan,1612
+share_market,Tunisia,1598
+share_market,Bulgaria,1498
+share_market,Jordan,1474
+share_market,Uzbekistan,1445
+share_market,Georgia,1387
+share_market,Hungary,1361
+share_market,Finland,1330
+share_market,Ethiopia,1326
+share_market,Mexico,1315
+share_market,Nepal,1293
+share_market,Romania,1235
+share_market,Uruguay,1197
+share_market,Ireland,1194
+share_market,Sweden,1153
+share_market,Belgium,1148
+share_market,Greece,1106
+share_market,Iraq,1095
+share_market,Morocco,1070
+share_market,West Bank and Gaza,1057
+share_market,South Africa,1040
+share_market,Myanmar,996
+share_market,Chile,989
+share_market,Ecuador,982
+share_market,Slovak Republic,973
+share_market,Serbia,947
+share_market,Lebanon,915
+share_market,Armenia,911
+share_market,Paraguay,907
+share_market,Viet Nam,906
+share_market,Uganda,893
+share_market,Bosnia and Herzegovina,880
+share_market,Guatemala,865
+share_market,Zimbabwe,845
+share_market,Slovenia,832
+share_market,Albania,824
+share_market,Ukraine,814
+share_market,Lao PDR,798
+share_market,Azerbaijan,796
+share_market,South Sudan,723
+share_market,Kyrgyz Republic,721
+share_market,Zambia,673
+share_market,Afghanistan,671
+share_market,Moldova,669
+share_market,Bangladesh,667
+share_market,Bhutan,645
+share_market,Democratic Republic of the Congo,643
+share_market,Nicaragua,627
+share_market,Honduras,617
+share_market,Dominican Republic,613
+share_market,Croatia,608
+share_market,Bolivia,597
+share_market,North Macedonia,589
+share_market,Cambodia,584
+share_market,Mongolia,569
+share_market,Belarus,556
+share_market,Lithuania,552
+share_market,Latvia,543
+share_market,Czechia,538
+share_market,Rwanda,534
+share_market,Cameroon,523
+share_market,Kosovo,494
+share_market,Estonia,468
+share_market,Suriname,458
+share_market,Malta,444
+share_market,Tajikistan,441
+share_market,Ghana,438
+share_market,Cyprus,437
+share_market,Senegal,427
+share_market,Tanzania,421
+share_market,Malawi,408
+share_market,Costa Rica,371
+share_market,Montenegro,344
+share_market,Mauritius,335
+share_market,Niger,322
+share_market,Sierra Leone,313
+share_market,Panama,305
+share_market,Mali,284
+share_market,Côte d’Ivoire,280
+share_market,Liberia,273
+share_market,Lesotho,250
+share_market,Burundi,243
+share_market,Botswana,235
+share_market,Tonga,235
+share_market,Yemen,233
+share_market,Chad,230
+share_market,Togo,229
+share_market,Samoa,218
+share_market,Guinea,212
+share_market,Vanuatu,208
+share_market,Venezuela,189
+share_market,Solomon Islands,186
+share_market,Benin,179
+share_market,Angola,172
+share_market,Brazil,153
+share_market,Papua New Guinea,146
+share_market,Timor-Leste,102
+native_amount_market,India,1159
+native_amount_market,Nigeria,1003
+native_amount_market,Bangladesh,344
+native_amount_market,Lao PDR,247
+native_amount_market,Iraq,242
+native_amount_market,Viet Nam,108
+native_amount_market,Indonesia,103
+native_amount_market,Mongolia,95
+native_amount_market,Myanmar,84
+native_amount_market,Russian Federation,70
+native_amount_market,Egypt,69
+native_amount_market,Azerbaijan,60
+native_amount_market,Mexico,57
+native_amount_market,Peru,47
+native_amount_market,Philippines,44
+native_amount_market,Yemen,42
+native_amount_market,Cambodia,41
+native_amount_market,Argentina,32
+native_amount_market,Ukraine,31
+native_amount_market,Slovak Republic,30
+native_amount_market,South Sudan,30
+positive_share_market,India,3310
+positive_share_market,Nigeria,1403
+positive_share_market,Kenya,643
+positive_share_market,Philippines,531
+positive_share_market,Egypt,485
+positive_share_market,Russian Federation,441
+positive_share_market,Cambodia,383
+positive_share_market,Morocco,322
+positive_share_market,Democratic Republic of the Congo,266
+positive_share_market,Uganda,206
+positive_share_market,Indonesia,205
+positive_share_market,Lao PDR,202
+positive_share_market,Cameroon,201
+positive_share_market,Kyrgyz Republic,193
+positive_share_market,South Sudan,191
+positive_share_market,Iraq,185
+positive_share_market,Viet Nam,172
+positive_share_market,Côte d’Ivoire,170
+positive_share_market,Kazakhstan,168
+positive_share_market,Brazil,153
+positive_share_market,Ukraine,140
+positive_share_market,Romania,111
+positive_share_market,Albania,106
+positive_share_market,Lebanon,102
+positive_share_market,Sierra Leone,101
+positive_share_market,Yemen,101
+positive_share_market,Slovak Republic,100
+positive_share_market,Myanmar,99
+positive_share_market,Peru,99
+positive_share_market,Mexico,94
+positive_share_market,Liberia,92
+positive_share_market,Chad,91
+positive_share_market,Argentina,89
+positive_share_market,Timor-Leste,89
+positive_share_market,Afghanistan,88
+positive_share_market,Ghana,74
+positive_share_market,Mongolia,70
+positive_share_market,Zambia,69
+positive_share_market,Angola,67
+positive_share_market,China,67
+positive_share_market,Nepal,67
+positive_share_market,Papua New Guinea,59
+positive_share_market,Benin,58
+positive_share_market,Czechia,58
+positive_share_market,Serbia,58
+positive_share_market,Moldova,53
+positive_share_market,Solomon Islands,51
+positive_share_market,Türkiye,50
+positive_share_market,Colombia,49
+positive_share_market,Niger,49
+positive_share_market,Suriname,47
+positive_share_market,Venezuela,46
+positive_share_market,Burundi,43
+positive_share_market,Bolivia,41
+positive_share_market,Mali,41
+positive_share_market,Malawi,40
+positive_share_market,Slovenia,40
+positive_share_market,Tajikistan,40
+positive_share_market,Zimbabwe,39
+positive_share_market,Kosovo,38
+positive_share_market,North Macedonia,38
+positive_share_market,Paraguay,38
+positive_share_market,Poland,38
+positive_share_market,West Bank and Gaza,37
+positive_share_market,Uzbekistan,36
+positive_share_market,Armenia,32
+positive_share_market,Tanzania,32
+positive_share_market,Nicaragua,30
+share_within_firm,India,10414
+share_within_firm,Egypt,2411
+share_within_firm,Türkiye,1483
+share_within_firm,Kenya,982
+share_within_firm,El Salvador,781
+share_within_firm,Philippines,748
+share_within_firm,Russian Federation,650
+share_within_firm,Nepal,616
+share_within_firm,Ethiopia,562
+share_within_firm,Georgia,555
+share_within_firm,West Bank and Gaza,551
+share_within_firm,Spain,536
+share_within_firm,Peru,532
+share_within_firm,Portugal,524
+share_within_firm,Tunisia,482
+share_within_firm,Colombia,476
+share_within_firm,Bulgaria,434
+share_within_firm,Denmark,416
+share_within_firm,Finland,400
+share_within_firm,Argentina,386
+share_within_firm,Myanmar,384
+share_within_firm,Greece,372
+share_within_firm,Ireland,364
+share_within_firm,Sweden,354
+share_within_firm,Hungary,348
+share_within_firm,Jordan,348
+share_within_firm,Albania,344
+share_within_firm,Poland,335
+share_within_firm,Bhutan,332
+share_within_firm,Lebanon,316
+share_within_firm,China,310
+share_within_firm,Uruguay,304
+share_within_firm,Bosnia and Herzegovina,292
+share_within_firm,Kyrgyz Republic,282
+share_within_firm,Guatemala,280
+share_within_firm,Slovenia,280
+share_within_firm,Uzbekistan,278
+share_within_firm,Paraguay,273
+share_within_firm,Serbia,270
+share_within_firm,Malaysia,266
+share_within_firm,Moldova,249
+share_within_firm,Zimbabwe,246
+share_within_firm,Armenia,243
+share_within_firm,Bolivia,242
+share_within_firm,Ecuador,233
+share_within_firm,Romania,220
+share_within_firm,Nicaragua,214
+share_within_firm,Mongolia,210
+share_within_firm,Morocco,210
+share_within_firm,Slovak Republic,207
+share_within_firm,Montenegro,175
+share_within_firm,North Macedonia,168
+share_within_firm,Kosovo,162
+share_within_firm,Lao PDR,161
+share_within_firm,Cameroon,158
+share_within_firm,Malta,154
+share_within_firm,Rwanda,152
+share_within_firm,Dominican Republic,148
+share_within_firm,Azerbaijan,144
+share_within_firm,Kazakhstan,140
+share_within_firm,Suriname,134
+share_within_firm,Uganda,134
+share_within_firm,Liberia,133
+share_within_firm,Sierra Leone,131
+share_within_firm,Cyprus,128
+share_within_firm,Honduras,128
+share_within_firm,Iraq,120
+share_within_firm,Latvia,115
+share_within_firm,Belgium,98
+share_within_firm,South Sudan,98
+share_within_firm,Chad,94
+share_within_firm,Lithuania,94
+share_within_firm,Afghanistan,90
+share_within_firm,Tajikistan,90
+share_within_firm,Cambodia,86
+share_within_firm,Italy,86
+share_within_firm,Niger,85
+share_within_firm,Viet Nam,78
+share_within_firm,Croatia,76
+share_within_firm,Estonia,72
+share_within_firm,Burundi,68
+share_within_firm,Togo,60
+share_within_firm,Lesotho,58
+share_within_firm,Czechia,56
+share_within_firm,Zambia,56
+share_within_firm,Benin,52
+share_within_firm,Mali,52
+share_within_firm,Solomon Islands,44
+share_within_firm,Mexico,42
+share_within_firm,Samoa,38
+share_within_firm,Guinea,32
+share_within_firm,Tonga,32
+growth_tax,Egypt,595
+growth_tax,India,511
+growth_tax,Kenya,313
+growth_tax,Peru,172
+growth_tax,Albania,121
+growth_tax,Bulgaria,93
+growth_tax,Kyrgyz Republic,83
+growth_tax,West Bank and Gaza,71
+growth_tax,Kosovo,62
+growth_tax,Slovenia,50
+growth_tax,Portugal,41
+growth_tax,Montenegro,37
+growth_tax,Georgia,36
+growth_electric,Peru,45
+growth_electric,India,36
+growth_electric,Kenya,35
+growth_electric,Egypt,33
+growth_electric,Georgia,31
+growth_electric_backup_secondary,Peru,45
+growth_electric_backup_secondary,India,36
+growth_electric_backup_secondary,Kenya,35
+growth_electric_backup_secondary,Egypt,33
+growth_electric_backup_secondary,Georgia,31
+dispersion_sd_quadratic,India,90
+dispersion_sd_quadratic,Nigeria,50
+dispersion_sd_quadratic,Kenya,44
+dispersion_sd_quadratic,China,40
+dispersion_sd_quadratic,Philippines,40
+dispersion_sd_quadratic,Bulgaria,39
+dispersion_sd_quadratic,Egypt,34
+dispersion_sd_quadratic,Albania,24
+dispersion_sd_quadratic,Türkiye,24
+dispersion_sd_quadratic,Viet Nam,24
+dispersion_sd_quadratic,Kosovo,23
+dispersion_sd_quadratic,Serbia,22
+dispersion_sd_quadratic,Bosnia and Herzegovina,21
+dispersion_sd_quadratic,Argentina,20
+dispersion_sd_quadratic,Colombia,20
+dispersion_sd_quadratic,El Salvador,20
+dispersion_sd_quadratic,Lao PDR,20
+dispersion_sd_quadratic,Moldova,20
+dispersion_sd_quadratic,West Bank and Gaza,20
+dispersion_sd_quadratic,Nepal,19
+dispersion_sd_quadratic,North Macedonia,19
+dispersion_sd_quadratic,Jordan,18
+dispersion_sd_quadratic,Peru,18
+dispersion_sd_quadratic,Russian Federation,18
+dispersion_sd_quadratic,Zambia,18
+dispersion_sd_quadratic,Bangladesh,16
+dispersion_sd_quadratic,Indonesia,16
+dispersion_sd_quadratic,Kyrgyz Republic,16
+dispersion_sd_quadratic,Zimbabwe,16
+dispersion_sd_quadratic,Slovenia,15
+dispersion_sd_quadratic,Lebanon,14
+dispersion_sd_quadratic,Uganda,14
+dispersion_sd_quadratic,Armenia,12
+dispersion_sd_quadratic,Belgium,12
+dispersion_sd_quadratic,Cambodia,12
+dispersion_sd_quadratic,Georgia,12
+dispersion_sd_quadratic,Greece,12
+dispersion_sd_quadratic,Hungary,12
+dispersion_sd_quadratic,Mongolia,12
+dispersion_sd_quadratic,Cameroon,10
+dispersion_sd_quadratic,Ethiopia,10
+dispersion_sd_quadratic,Kazakhstan,10
+dispersion_sd_quadratic,Liberia,10
+dispersion_sd_quadratic,Myanmar,10
+dispersion_sd_quadratic,Ukraine,10
+dispersion_sd_quadratic,Uruguay,10
+dispersion_sd_spline,India,90
+dispersion_sd_spline,Nigeria,50
+dispersion_sd_spline,Kenya,44
+dispersion_sd_spline,China,40
+dispersion_sd_spline,Philippines,40
+dispersion_sd_spline,Bulgaria,39
+dispersion_sd_spline,Egypt,34
+dispersion_sd_spline,Albania,24
+dispersion_sd_spline,Türkiye,24
+dispersion_sd_spline,Viet Nam,24
+dispersion_sd_spline,Kosovo,23
+dispersion_sd_spline,Serbia,22
+dispersion_sd_spline,Bosnia and Herzegovina,21
+dispersion_sd_spline,Argentina,20
+dispersion_sd_spline,Colombia,20
+dispersion_sd_spline,El Salvador,20
+dispersion_sd_spline,Lao PDR,20
+dispersion_sd_spline,Moldova,20
+dispersion_sd_spline,West Bank and Gaza,20
+dispersion_sd_spline,Nepal,19
+dispersion_sd_spline,North Macedonia,19
+dispersion_sd_spline,Jordan,18
+dispersion_sd_spline,Peru,18
+dispersion_sd_spline,Russian Federation,18
+dispersion_sd_spline,Zambia,18
+dispersion_sd_spline,Bangladesh,16
+dispersion_sd_spline,Indonesia,16
+dispersion_sd_spline,Kyrgyz Republic,16
+dispersion_sd_spline,Zimbabwe,16
+dispersion_sd_spline,Slovenia,15
+dispersion_sd_spline,Lebanon,14
+dispersion_sd_spline,Uganda,14
+dispersion_sd_spline,Armenia,12
+dispersion_sd_spline,Belgium,12
+dispersion_sd_spline,Cambodia,12
+dispersion_sd_spline,Georgia,12
+dispersion_sd_spline,Greece,12
+dispersion_sd_spline,Hungary,12
+dispersion_sd_spline,Mongolia,12
+dispersion_sd_spline,Cameroon,10
+dispersion_sd_spline,Ethiopia,10
+dispersion_sd_spline,Kazakhstan,10
+dispersion_sd_spline,Liberia,10
+dispersion_sd_spline,Myanmar,10
+dispersion_sd_spline,Ukraine,10
+dispersion_sd_spline,Uruguay,10
+dispersion_iqr_quadratic,India,90
+dispersion_iqr_quadratic,Nigeria,50
+dispersion_iqr_quadratic,Kenya,44
+dispersion_iqr_quadratic,China,40
+dispersion_iqr_quadratic,Philippines,40
+dispersion_iqr_quadratic,Bulgaria,39
+dispersion_iqr_quadratic,Egypt,34
+dispersion_iqr_quadratic,Albania,24
+dispersion_iqr_quadratic,Türkiye,24
+dispersion_iqr_quadratic,Viet Nam,24
+dispersion_iqr_quadratic,Kosovo,23
+dispersion_iqr_quadratic,Serbia,22
+dispersion_iqr_quadratic,Bosnia and Herzegovina,21
+dispersion_iqr_quadratic,Argentina,20
+dispersion_iqr_quadratic,Colombia,20
+dispersion_iqr_quadratic,El Salvador,20
+dispersion_iqr_quadratic,Lao PDR,20
+dispersion_iqr_quadratic,Moldova,20
+dispersion_iqr_quadratic,West Bank and Gaza,20
+dispersion_iqr_quadratic,Nepal,19
+dispersion_iqr_quadratic,North Macedonia,19
+dispersion_iqr_quadratic,Jordan,18
+dispersion_iqr_quadratic,Peru,18
+dispersion_iqr_quadratic,Russian Federation,18
+dispersion_iqr_quadratic,Zambia,18
+dispersion_iqr_quadratic,Bangladesh,16
+dispersion_iqr_quadratic,Indonesia,16
+dispersion_iqr_quadratic,Kyrgyz Republic,16
+dispersion_iqr_quadratic,Zimbabwe,16
+dispersion_iqr_quadratic,Slovenia,15
+dispersion_iqr_quadratic,Lebanon,14
+dispersion_iqr_quadratic,Uganda,14
+dispersion_iqr_quadratic,Armenia,12
+dispersion_iqr_quadratic,Belgium,12
+dispersion_iqr_quadratic,Cambodia,12
+dispersion_iqr_quadratic,Georgia,12
+dispersion_iqr_quadratic,Greece,12
+dispersion_iqr_quadratic,Hungary,12
+dispersion_iqr_quadratic,Mongolia,12
+dispersion_iqr_quadratic,Cameroon,10
+dispersion_iqr_quadratic,Ethiopia,10
+dispersion_iqr_quadratic,Kazakhstan,10
+dispersion_iqr_quadratic,Liberia,10
+dispersion_iqr_quadratic,Myanmar,10
+dispersion_iqr_quadratic,Ukraine,10
+dispersion_iqr_quadratic,Uruguay,10
+dispersion_iqr_spline,India,90
+dispersion_iqr_spline,Nigeria,50
+dispersion_iqr_spline,Kenya,44
+dispersion_iqr_spline,China,40
+dispersion_iqr_spline,Philippines,40
+dispersion_iqr_spline,Bulgaria,39
+dispersion_iqr_spline,Egypt,34
+dispersion_iqr_spline,Albania,24
+dispersion_iqr_spline,Türkiye,24
+dispersion_iqr_spline,Viet Nam,24
+dispersion_iqr_spline,Kosovo,23
+dispersion_iqr_spline,Serbia,22
+dispersion_iqr_spline,Bosnia and Herzegovina,21
+dispersion_iqr_spline,Argentina,20
+dispersion_iqr_spline,Colombia,20
+dispersion_iqr_spline,El Salvador,20
+dispersion_iqr_spline,Lao PDR,20
+dispersion_iqr_spline,Moldova,20
+dispersion_iqr_spline,West Bank and Gaza,20
+dispersion_iqr_spline,Nepal,19
+dispersion_iqr_spline,North Macedonia,19
+dispersion_iqr_spline,Jordan,18
+dispersion_iqr_spline,Peru,18
+dispersion_iqr_spline,Russian Federation,18
+dispersion_iqr_spline,Zambia,18
+dispersion_iqr_spline,Bangladesh,16
+dispersion_iqr_spline,Indonesia,16
+dispersion_iqr_spline,Kyrgyz Republic,16
+dispersion_iqr_spline,Zimbabwe,16
+dispersion_iqr_spline,Slovenia,15
+dispersion_iqr_spline,Lebanon,14
+dispersion_iqr_spline,Uganda,14
+dispersion_iqr_spline,Armenia,12
+dispersion_iqr_spline,Belgium,12
+dispersion_iqr_spline,Cambodia,12
+dispersion_iqr_spline,Georgia,12
+dispersion_iqr_spline,Greece,12
+dispersion_iqr_spline,Hungary,12
+dispersion_iqr_spline,Mongolia,12
+dispersion_iqr_spline,Cameroon,10
+dispersion_iqr_spline,Ethiopia,10
+dispersion_iqr_spline,Kazakhstan,10
+dispersion_iqr_spline,Liberia,10
+dispersion_iqr_spline,Myanmar,10
+dispersion_iqr_spline,Ukraine,10
+dispersion_iqr_spline,Uruguay,10
+cohort_delta_sd_quadratic,India,47
+cohort_delta_sd_quadratic,Egypt,12
+cohort_delta_sd_quadratic,West Bank and Gaza,5
+cohort_delta_iqr_quadratic,India,47
+cohort_delta_iqr_quadratic,Egypt,12
+cohort_delta_iqr_quadratic,West Bank and Gaza,5

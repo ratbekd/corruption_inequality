@@ -1,0 +1,14 @@
+          model              outcome  estimate       se     lower    upper        df        p  nonlinearity_p_asymptotic
+         linear               market  0.031941 0.222772 -0.414750 0.478633 53.683717 0.886526                        NaN
+         linear           disposable  0.030728 0.231865 -0.432657 0.494114 62.724774 0.894992                        NaN
+         linear derived_absolute_gap  0.001213 0.225608 -0.451576 0.454002 51.646953 0.995731                        NaN
+         linear derived_relative_gap -0.099707 0.443583 -0.989826 0.790413 51.990342 0.823035                        NaN
+         spline               market       NaN      NaN       NaN      NaN       NaN      NaN                   0.768905
+         spline           disposable       NaN      NaN       NaN      NaN       NaN      NaN                   0.180464
+         spline derived_absolute_gap       NaN      NaN       NaN      NaN       NaN      NaN                   0.762348
+         spline derived_relative_gap       NaN      NaN       NaN      NaN       NaN      NaN                   0.608940
+spline_original               market       NaN      NaN       NaN      NaN       NaN      NaN                   0.914699
+spline_original           disposable       NaN      NaN       NaN      NaN       NaN      NaN                   0.237736
+spline_original derived_absolute_gap       NaN      NaN       NaN      NaN       NaN      NaN                   0.604874
+spline_original derived_relative_gap       NaN      NaN       NaN      NaN       NaN      NaN                   0.553413
+Pooled sample and estimation checks passed.

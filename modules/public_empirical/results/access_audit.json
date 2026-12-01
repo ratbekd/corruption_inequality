@@ -1,0 +1,47 @@
+{
+  "checked_on": "2026-11-12",
+  "direct_downloads": [
+    {
+      "dataset": "wbes",
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published-v2/0037947/5/DR0094302/indicators_long_view_November_11_2024.csv",
+      "result": "HTTP 403 from this workspace; no input bytes obtained"
+    },
+    {
+      "dataset": "afro",
+      "url": "https://www.afrobarometer.org/wp-content/uploads/2025/06/R9.Merge_39ctry.20Nov23.final_.release_Updated.4Jun25-3.sav",
+      "result": "HTTP 403 from this workspace; no input bytes obtained"
+    }
+  ],
+  "web_access": "Official catalog pages, profile table text and Afrobarometer codebook can be read. This is distinct from obtaining the bulk files.",
+  "sources": [
+    {
+      "name": "WBES public catalog",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0037947/enterprise-surveys"
+    },
+    {
+      "name": "WBES subgroup selector",
+      "url": "https://www.enterprisesurveys.org/en/data"
+    },
+    {
+      "name": "Afrobarometer merged downloads",
+      "url": "https://www.afrobarometer.org/data/merged-data/"
+    },
+    {
+      "name": "Round 9 codebook",
+      "url": "https://www.afrobarometer.org/wp-content/uploads/2025/07/AB_R9.MergeCodebook_25Jun24.final_.pdf",
+      "checked_fields": [
+        "COUNTRY",
+        "RESPNO",
+        "URBRUR",
+        "Q6E",
+        "Q39B",
+        "Q40A-C",
+        "Q41A-C",
+        "Q42A-C",
+        "Q43A-C",
+        "Q41E-H",
+        "withinwt_hh"
+      ]
+    }
+  ]
+}

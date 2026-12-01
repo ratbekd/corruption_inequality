@@ -1,0 +1,27 @@
+raw_name,economy,iso3,wgi_country_name,method
+Antiguaandbarbuda,Antiguaandbarbuda,ATG,Antigua and Barbuda,manual ISO code
+Bahamas,Bahamas,BHS,"Bahamas, The",manual ISO code
+BurkinaFaso,Burkina Faso,BFA,Burkina Faso,"renamed to the payment-sample spelling, then exact WGI name"
+Congo,Congo,COG,"Congo, Rep.",manual ISO code
+CÃ´te d'Ivoire,Côte d’Ivoire,CIV,Côte d’Ivoire,"renamed to the payment-sample spelling, then exact WGI name"
+DRC,Democratic Republic of the Congo,COD,"Congo, Dem. Rep.",manual ISO code
+DominicanRepublic,DominicanRepublic,DOM,Dominican Republic,manual ISO code
+Egypt,Egypt,EGY,"Egypt, Arab Rep.",manual ISO code
+ElSalvador,El Salvador,SLV,El Salvador,"renamed to the payment-sample spelling, then exact WGI name"
+Gambia,Gambia,GMB,"Gambia, The",manual ISO code
+Hong Kong SAR China,Hong Kong SAR China,HKG,"Hong Kong SAR, China",manual ISO code
+Korea Republic,Korea Republic,KOR,"Korea, Rep.",manual ISO code
+Micronesia,Micronesia,FSM,"Micronesia, Fed. Sts.",manual ISO code
+Russia,Russian Federation,RUS,Russian Federation,"renamed to the payment-sample spelling, then exact WGI name"
+Sao Tome and Principe,Sao Tome and Principe,STP,São Tomé and Príncipe,manual ISO code
+SaudiArabia,SaudiArabia,SAU,Saudi Arabia,manual ISO code
+SouthAfrica,South Africa,ZAF,South Africa,"renamed to the payment-sample spelling, then exact WGI name"
+SriLanka,SriLanka,LKA,Sri Lanka,manual ISO code
+StKittsandNevis,StKittsandNevis,KNA,St. Kitts and Nevis,manual ISO code
+StLucia,StLucia,LCA,St. Lucia,manual ISO code
+StVincentandGrenadines,StVincentandGrenadines,VCT,St. Vincent and the Grenadines,manual ISO code
+Taiwan China,Taiwan China,TWN,"Taiwan, China",manual ISO code
+Turkiye,Türkiye,TUR,Türkiye,"renamed to the payment-sample spelling, then exact WGI name"
+Venezuela,Venezuela,VEN,"Venezuela, RB",manual ISO code
+West Bank And Gaza,West Bank and Gaza,PSE,West Bank and Gaza,"renamed to the payment-sample spelling, then exact WGI name"
+Yemen,Yemen,YEM,"Yemen, Rep.",manual ISO code

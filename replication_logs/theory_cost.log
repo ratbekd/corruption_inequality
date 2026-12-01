@@ -1,0 +1,45 @@
+{
+  "symbolic_gap_derivative_verified": true,
+  "symbolic_eta_derivative_verified": true,
+  "grid_points": 10001,
+  "interpretation": "Conditional earnings schedules, not equilibrium simulations.",
+  "parameters": {
+    "yP": 0.7,
+    "yR": 1.3,
+    "v": 1,
+    "Q0": 4,
+    "delta": 3,
+    "omega": 0.5,
+    "fP": 0.02,
+    "fR": 0.02
+  },
+  "checks": [
+    {
+      "eta": 0.0,
+      "min_participation_margin": 0.059403791430019046,
+      "all_earnings_derivatives_negative": true,
+      "H_at_zero": 0.3,
+      "H_at_one": 0.31132530474646064,
+      "maximum_H": 0.31132530474646064,
+      "grid_argmax": 1.0
+    },
+    {
+      "eta": 0.5,
+      "min_participation_margin": 0.12155337861814466,
+      "all_earnings_derivatives_negative": true,
+      "H_at_zero": 0.3,
+      "H_at_one": 0.30245501723544677,
+      "maximum_H": 0.30246508647048753,
+      "grid_argmax": 0.9424
+    },
+    {
+      "eta": 1.0,
+      "min_participation_margin": 0.13542082596058994,
+      "all_earnings_derivatives_negative": true,
+      "H_at_zero": 0.3,
+      "H_at_one": 0.30054432786290547,
+      "maximum_H": 0.30081759587342577,
+      "grid_argmax": 0.5726
+    }
+  ]
+}

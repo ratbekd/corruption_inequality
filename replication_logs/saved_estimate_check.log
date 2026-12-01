@@ -1,0 +1,3 @@
+PASS modules/normalized_wgi_results/normalized_wgi/results/combined_summary.csv
+PASS modules/Firm_panel_followup_package/results/relative_growth_contrasts.csv
+PASS modules/Firm_panel_followup_package/results/dispersion_slopes.csv

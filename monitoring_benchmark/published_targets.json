@@ -1,0 +1,15 @@
+{
+  "status": "Published benchmarks only; not independently reproduced",
+  "source": "Olken (2007), Journal of Political Economy 115(2), Table 4, printed page 219 (PDF page 20)",
+  "outcome_role": "Major items in roads and ancillary projects; log reported value minus log independently estimated actual value",
+  "sample_n_published": 538,
+  "specifications": [
+    {"fixed_effects": "none", "audit_coefficient": -0.091, "clustered_se": 0.043, "published_p": 0.034},
+    {"fixed_effects": "engineer", "audit_coefficient": -0.086, "clustered_se": 0.036, "published_p": 0.017},
+    {"fixed_effects": "audit randomization stratum", "audit_coefficient": -0.084, "clustered_se": 0.031, "published_p": 0.007}
+  ],
+  "controls_roles": ["audit treatment", "invitations treatment", "invitations plus comment forms treatment"],
+  "cluster_role": "subdistrict",
+  "actual_variable_names": null,
+  "warning": "Paper rounds coefficients, standard errors and p-values. Reproduction requires archived code, matching sample and covariance/reference distribution. Log discrepancies are not exact fractions stolen."
+}

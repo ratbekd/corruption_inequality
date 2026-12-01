@@ -1,0 +1,88 @@
+{
+  "constructed_fixture_only": true,
+  "contact_gating_verified": true,
+  "noncontact_never_recoded_as_no_bribe": true,
+  "nonresponse_excluded_from_resources": true,
+  "equal_country_weighting_invariant_to_country_weight_scale": true,
+  "duplicate_respondent_check": true,
+  "holm_correction_checked": true,
+  "full_pipeline_fixture_checks": true,
+  "WBES_metadata_units_wave_selection_and_duplicate_checks": true,
+  "scope": "Software fixture checks only. Actual survey execution is documented separately in real_data_checks.json and per-analysis status files."
+}
+Excluded malformed final record and whole partial SVK 2019 survey; wrote 1045178 rows
+{
+  "status": "Run on supplied public indicator CSV",
+  "sha256": "b42121e06811e9c0b66312675b7a7e4ef03d7a6d94a493d7b25558d37c249eb7",
+  "mapping": {
+    "geography_scope": "national",
+    "encoding": "utf-8-sig",
+    "unit_multiplier": 1,
+    "columns": {
+      "country": "cabr",
+      "year": "year",
+      "indicator": "indicator",
+      "size": "subcut",
+      "estimate": "value",
+      "se": "se",
+      "n": "N"
+    },
+    "filters": {
+      "cut": [
+        "Size"
+      ],
+      "method": [
+        "Global"
+      ]
+    },
+    "size_map": {
+      "Small (5-19)": "small",
+      "Medium (20-99)": "medium",
+      "Large (100+)": "large"
+    },
+    "indicator_map": {
+      "bribery_incidence": "graft3",
+      "tax_gifts": "corr1",
+      "construction_gifts": "corr8",
+      "outage_sales_loss": null
+    },
+    "measurement_note": "bready_in4_median is deliberately not substituted for the planned outage-loss mean.",
+    "excluded_source_survey": "Slovak Republic2019"
+  },
+  "filtered_rows": 2634,
+  "selected_surveys": 92,
+  "comparisons": 177,
+  "rule": "Latest survey per country with all three bribery-incidence sizes and n>=30 in each. Other indicators use that same country-survey.",
+  "scope": "Descriptive national size-group means; request incidence is not a payment burden, and outage losses are not attributed to corruption."
+}
+{
+  "status": "Run on supplied microdata",
+  "source_file": "afrobarometer_round9.sav",
+  "sha256": "3afcecd08d2f4b531a926d455a943084d9f71c1276b4f3a58e77a9162e6879d8",
+  "source_rows": 53444,
+  "countries": 39,
+  "round": 9,
+  "resource": "Any cash-income deprivation (Q6E=1..4) versus none (Q6E=0); not monetary income or wealth concentration.",
+  "uncertainty": "Country-clustered conditional-model inference; no actual episode timing, reporting action, effective redress, or causal mediation observed.",
+  "weighting": "Within-country HH weights, normalized to equal country totals in each estimation sample.",
+  "tests": "Holm correction across 8 primary contact/bribery coefficients and, separately, 4 clinic co-occurrence coefficients.",
+  "assumptions": "Country and urban/rural effects. No causal interpretation or monetary payment-share estimate."
+}
+Decoded 53444 cases and 22 selected variables
+ RESPNO  COUNTRY  URBRUR  Q6E  Q39B  Q40A  Q40B  Q40C  Q41A  Q41B  Q41C  Q41E  Q41F  Q41G  Q41H  Q42A  Q42B  Q42C  Q43A  Q43B  Q43C  withinwt_hh
+ANG0001      2.0     1.0  9.0   1.0   0.0   7.0   7.0   1.0   2.0   0.0   0.0   0.0   0.0   0.0   0.0   7.0   7.0   1.0   2.0   0.0     1.257853
+ANG0002      2.0     1.0  1.0   0.0   1.0   1.0   1.0   1.0   4.0   0.0   3.0   3.0   3.0   3.0   1.0   4.0   2.0   0.0   7.0   7.0     0.696875
+{
+  "actual_Afrobarometer_run": true,
+  "actual_WBES_run": true,
+  "respondents": 53444,
+  "countries": 39,
+  "streaming_numeric_checkpoints": 126,
+  "compression_opcode_fixture": true,
+  "FWL_coefficient_and_cluster_SE_match": true,
+  "India_profile_incidence_match": true,
+  "partial_WBES_tail_excluded": true,
+  "reader_limit": "Independent checkpoint traversal, not validation by a separate SPSS library."
+}
+Built completed-data report
+Completed analyses and report rebuilt from original supplied inputs.

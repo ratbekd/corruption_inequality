@@ -1,0 +1,10 @@
+{
+  "upload/wgidataset_with_sourcedata-2026.xlsx": {
+    "bytes": 10958620,
+    "sha256": "67c38d2e9253fb1a72ee302c3b7c47b2ba7b177a04673163796ca1666f506ecb"
+  },
+  "swiid_analysis/swiid9_92/swiid9_92.dta": {
+    "bytes": 21670196,
+    "sha256": "9855f129b6e9931979de9d3b4539c33caeaea0c258b6ec55ae54a41fdc60e999"
+  }
+}

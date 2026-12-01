@@ -1,0 +1,22 @@
+{
+  "panel_rows": 37478,
+  "firms": 27219,
+  "pairs_before_baseline_exposure": 9000,
+  "pairs_baseline_exposure": 6687,
+  "next_scheduled_exposure_pairs": 6687,
+  "primary_N": 6400,
+  "primary_firms": 5359,
+  "primary_regions": 35,
+  "country_counts": {
+    "India": 5590,
+    "Kenya": 445,
+    "Nepal": 196,
+    "Philippines": 169
+  },
+  "baseline_exposure_range": {
+    "0.1": 0.0,
+    "0.9": 0.48
+  },
+  "region_movers": 308,
+  "balanced_cells": 126
+}

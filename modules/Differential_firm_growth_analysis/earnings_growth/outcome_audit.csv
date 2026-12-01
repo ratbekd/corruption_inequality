@@ -1,0 +1,14 @@
+country,wave,N,manufacturing,manufacturing_complete_costs,manufacturing_positive_surplus,verified_fiscal_year,fy_sources
+India,2014,9281,7163,6511,6371,9281,2014 questionnaire explicitly FY2012/2013
+India,2022,9376,5417,5186,4967,9376,reported _2022_2025_a20y
+India,2025,10479,5708,0,0,10479,reported _2022_2025_a20y
+Kenya,2007,448,396,396,389,448,2007 questionnaire and legacy field labels refer to 2006
+Kenya,2013,781,414,283,274,781,reported _2013_2018_2025_a20y
+Kenya,2018,1001,455,383,313,1001,reported _2013_2018_2025_a20y
+Kenya,2025,1024,366,0,0,1024,reported _2013_2018_2025_a20y
+Nepal,2009,367,137,132,101,367,legacy fiscal-year labels explicitly 2007/2008
+Nepal,2013,482,242,240,234,482,legacy fiscal-year labels explicitly 2011/2012
+Nepal,2023,582,215,205,196,582,reported _2023_a20y
+Philippines,2009,1320,981,700,617,0,unverified
+Philippines,2015,1335,1037,785,760,1335,decoded eaa3a3y value labels (codes are not years)
+Philippines,2023,1002,430,278,265,1002,reported _2023_a20y

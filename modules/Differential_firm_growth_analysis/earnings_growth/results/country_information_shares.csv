@@ -1,0 +1,9 @@
+model,country,information_share
+primary,India,0.8814953595364018
+primary,Kenya,0.004190835451012282
+primary,Nepal,0.10482996428077941
+primary,Philippines,0.009483840731806505
+equal_country,India,0.2339047978990052
+equal_country,Kenya,0.01765442540819947
+equal_country,Nepal,0.6929398685144519
+equal_country,Philippines,0.055500908178343314

@@ -1,0 +1,23 @@
+{
+  "panel_rows": 37478,
+  "observed_consecutive_pairs_before_same_market_date_filters": 10259,
+  "eligible_pre_exposure_pairs": 9000,
+  "exposure_matched_pairs": 3573,
+  "primary_pairs": 1914,
+  "primary_firms": 1904,
+  "primary_regions": 28,
+  "primary_markets": 87,
+  "primary_country_counts": {
+    "India": 1668,
+    "Kenya": 104,
+    "Philippines": 75,
+    "Nepal": 67
+  },
+  "median_fiscal_gap": 9.0,
+  "min_fiscal_gap": 4.0,
+  "max_fiscal_gap": 9.0,
+  "india_share": 0.8714733542319749,
+  "primary_rank_min": 0.0004188774085450991,
+  "primary_rank_max": 1.0,
+  "source_region_mover_firms": 308
+}

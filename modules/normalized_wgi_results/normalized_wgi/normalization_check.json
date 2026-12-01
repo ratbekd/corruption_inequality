@@ -1,0 +1,9 @@
+{
+  "wgi_rows": 5588,
+  "score_intercept": 48.04266317742691,
+  "score_slope": 20.171524524699834,
+  "score_max_abs_residual": 5.0637197546166135e-08,
+  "normalized_intercept": 0.5195733682257309,
+  "normalized_slope_on_negative_estimate": 0.20171524524699833,
+  "normalized_max_abs_residual": 5.063719443754167e-10
+}

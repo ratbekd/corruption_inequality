@@ -1,0 +1,12 @@
+[
+  {
+    "step": "saved_estimate_check",
+    "returncode": 0,
+    "seconds": 4.25
+  },
+  {
+    "step": "stata_export",
+    "returncode": 0,
+    "seconds": 20.25
+  }
+]

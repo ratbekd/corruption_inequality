@@ -1,0 +1,24 @@
+lag_linear {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367}
+lag_quadratic {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 368}
+no_baseline_control {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 366}
+sales_growth {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367}
+equal_country {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367}
+earlier_classification {'N': 1268, 'firms': 1266, 'regions': 26, 'countries': 4, 'status': 'estimated', 'rank': 144}
+followup_weighted {'N': 6400, 'firms': 5359, 'regions': 35, 'countries': 4, 'status': 'estimated', 'rank': 367}
+leave_out_India {'N': 810, 'firms': 748, 'regions': 12, 'countries': 3, 'status': 'insufficient support or unidentified target', 'rank': 120}
+leave_out_Kenya {'N': 5955, 'firms': 4973, 'regions': 30, 'countries': 3, 'status': 'estimated', 'rank': 282}
+leave_out_Nepal {'N': 6204, 'firms': 5166, 'regions': 32, 'countries': 3, 'status': 'estimated', 'rank': 352}
+leave_out_Philippines {'N': 6231, 'firms': 5190, 'regions': 31, 'countries': 3, 'status': 'estimated', 'rank': 350}
+balanced_sd {'N': 126, 'regions': 26, 'countries': 4, 'rank': 38, 'status': 'estimated'}
+balanced_iqr {'N': 126, 'regions': 26, 'countries': 4, 'rank': 38, 'status': 'estimated'}
+balanced_sd_baseline_control {'N': 126, 'regions': 26, 'countries': 4, 'rank': 39, 'status': 'estimated'}
+Bootstrap 50
+Bootstrap 100
+Bootstrap 150
+Bootstrap 200
+Bootstrap 250
+Bootstrap 300
+Bootstrap 350
+Bootstrap 400
+Bootstrap 450
+All checks passed; models, bootstrap and contrasts written.

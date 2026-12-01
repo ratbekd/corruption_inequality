@@ -1,0 +1,18 @@
+{
+  "fixture_only_numerical_checks": [
+    "Two-way absorbed coefficient and full-rank country CR1 covariance match independent dense dummy estimator",
+    "Restricted cubic spline has linear tails"
+  ],
+  "actual_data_checks": [
+    "119 selected sources, one per economy",
+    "Noncontact never coded as no request",
+    "Payment/scale value ranges",
+    "Unique identified firm/year keys",
+    "Fixed firm halves",
+    "No imputed fiscal dates; Philippine 2009 excluded",
+    "Future fiscal outcome timing and same-market adjacent pairs",
+    "Independently reconstructed cross-fit cell",
+    "Actual payment-share coefficient and SE independently reproduced"
+  ],
+  "frozen_exploratory_design_hash_matches": true
+}

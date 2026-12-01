@@ -1,0 +1,24 @@
+{
+  "status": "Exploratory extension fixed before new regression estimates; existing four-country results and support known. Not preregistered.",
+  "fixed_at_utc": "2026-11-09T05:29:20.950109+00:00",
+  "countries": "India, Kenya, Nepal, Philippines; reuse one already audited latest-release panel per country and verified fiscal dates. No overlapping raw release appends.",
+  "primary": "Annual log sales per permanent worker growth over the next scheduled country interview, same region and broad sector, positive sales/employment at both verified fiscal endpoints; initial employment percentile fixed at earliest interview before survivor selection. Local baseline tax request incidence B0 in opposite fixed firm half, at least 10 valid inspected answers; no end-date B1 requirement. All main linear/quadratic samples identical.",
+  "equation": "g = market-period-half FE + country-sector-period-specific initial rank slopes + theta1 Z B0 + theta2 Z B0^2 + baseline log revenue/worker + baseline log(1+age). Market FE include common fiscal endpoints. Initial rank Z=R0-0.5. These are relative-growth associations, not absolute effects. Common endpoint deflators cancel in within-market estimation, not product-specific prices.",
+  "growth_checks": [
+    "linear",
+    "quadratic",
+    "no_baseline_performance_control",
+    "sales_growth_same_sample_with_baseline_sales_control",
+    "equal_country_weights",
+    "later_classification_wave_strictly_before_interval",
+    "inverse_usable_followup_weights",
+    "leave_each_country_out"
+  ],
+  "support": "Primary growth >=200 intervals and >=20 region clusters, >=10 residual df and full target rank. Report all failures. Diagnostics with weaker support are not promoted. Thresholds not tuned to coefficients.",
+  "followup": "Every cleaned baseline observation with positive sales/employment, known age/date and a future scheduled country wave. Distinguish raw next-wave reinterview (using complete electricity service roster) from usable same-market growth. Logistic usable-inclusion probability on baseline log employment, log revenue/worker and log age plus country-sector-wave intercepts. Stabilize by stratum observed inclusion and clip predictions to [.05,.95], weights at 10. Label selection-on-observables sensitivity, not closure correction or panel survey weights.",
+  "dispersion": "Balanced outcome cohort within region-sector-period-half, >=20 same firms at both endpoints; annual change in SD log revenue/worker (primary) or IQR (sensitivity). Opposite-half baseline B0 >=10; regress on B0 and B0^2 with country-sector-period and country-region FE. Equal cell weights, no post-selection threshold changes. This is business revenue dispersion, not household inequality.",
+  "services": "Preselect electricity connection applications, not purchased-electricity expenses as public-input dependence. Audit exact firm-year linkage. Among applicants, noncompletion (pending -6 or denied -5) versus completed >=0, unknown statuses missing. Baseline own electricity gift request and later performance or same-date noncompletion are descriptive diagnostics; include country-sector-wave and region effects, baseline size/performance/age as feasible. Growth diagnostic needs >=200 rows and20 regions; otherwise show availability only. No switching to other services for significance; public-input dependence and appeals remain unobserved.",
+  "payment_scope": "Retain previous J7a/J7b audit: establishments like this one, alternative share/amount responses; no own-payment reconstruction, no zero-imputation for missing/noninspection, no identified fixed-cost intercept.",
+  "inference": "Primary country-region CR1 t(G-1), residual rank corrected. 499 region-within-country / firm-history two-stage bootstrap draws recompute baseline exposure, pair eligibility and balanced-cohort moments, fixed initial ranks/half assignments; movers split across geographic blocks, documented. Bootstrap main linear/quadratic and dispersion, not selection model. Country-cluster CR1 and all16 Rademacher restricted wild-country draws for primary linear as very-few-country sensitivity, not reliable identification. Country common conditions and size trends absorbed; residual cross-region dependence possible.",
+  "interpretation": "No causal reform or instrument; no net profits; revenue/worker not physical productivity. All results and selection losses retained, no p-based mechanism or country choice."
+}

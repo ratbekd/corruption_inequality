@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-11-11",
+  "replication_archive_obtained": true,
+  "raw_data_files_inspected": 6,
+  "archived_table4_models_reproduced": 12,
+  "archived_output_precision_tolerance": 1e-06,
+  "exact_journal_reproduction": false,
+  "journal_archive_discrepancies_documented": true,
+  "new_heterogeneity_regression_run": false,
+  "original_manuscript_changed": false,
+  "baseline_wealth_concentration_verified": false
+}

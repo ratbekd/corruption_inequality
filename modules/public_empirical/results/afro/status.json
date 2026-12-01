@@ -1,0 +1,16 @@
+{
+  "status": "Run on supplied microdata",
+  "source_file": "afrobarometer_round9.sav",
+  "sha256": "3afcecd08d2f4b531a926d455a943084d9f71c1276b4f3a58e77a9162e6879d8",
+  "source_rows": 53444,
+  "countries": 39,
+  "round": 9,
+  "resource": "Any cash-income deprivation (Q6E=1..4) versus none (Q6E=0); not monetary income or wealth concentration.",
+  "uncertainty": "Country-clustered conditional-model inference; no actual episode timing, reporting action, effective redress, or causal mediation observed.",
+  "weighting": "Within-country HH weights, normalized to equal country totals in each estimation sample.",
+  "tests": "Holm correction across 8 primary contact/bribery coefficients and, separately, 4 clinic co-occurrence coefficients.",
+  "assumptions": "Country and urban/rural effects. No causal interpretation or monetary payment-share estimate.",
+  "original_sav_file": "afrobarometer_round9.sav",
+  "original_sav_sha256": "3afcecd08d2f4b531a926d455a943084d9f71c1276b4f3a58e77a9162e6879d8",
+  "reader": "Local strict classic-compression reader; header/dictionary checks, complete declared unit count, unique respondent keys, 126 independently streamed numeric checkpoints. Not cross-validated against readstat."
+}

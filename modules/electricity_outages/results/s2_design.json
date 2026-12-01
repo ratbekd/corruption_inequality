@@ -1,0 +1,9 @@
+{
+ "source": "New_Comprehensive_October_26_2026.dta",
+ "sample": "harmonized surveys",
+ "cells": "country x location x broad sector x wave",
+ "note": "Conversions are illustrative and rely on unverified assumptions; they are not bounds.",
+ "estimator": "expanded_analysis/firm_panel_expansion/estimators.py (fit)",
+ "weights": "equal total weight per country within each estimation sample",
+ "inference": "country-clustered CR1, t(G-1); intervals require >= 20 countries"
+}

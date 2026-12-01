@@ -1,0 +1,5 @@
+Model,N,Countries,Estimate,CI,Units,p
+Reported share: all valid responses,"141,383",116,-0.057,"[-0.093, -0.021]",percentage-point share difference per doubling employment,0.002
+Reported share: positive responses,"12,927",68,-0.348,"[-0.589, -0.108]",percentage-point share difference per doubling employment,0.005
+Reported share: within-firm change,"36,767",92,-0.009,"[-0.409, 0.391]",percentage-point share difference per doubling employment,0.964
+Native amount: positive responses,"3,938",21,45.516,"[34.527, 57.404]",% amount difference per doubling employment,<0.001

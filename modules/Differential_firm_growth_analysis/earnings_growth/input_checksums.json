@@ -1,0 +1,30 @@
+{
+  "India": {
+    "bytes": 89219206,
+    "sha256": "347bfb1aeb319413d19fddafe7354c5bbda332e54207c09bd50887df03820b98"
+  },
+  "Kenya": {
+    "bytes": 14229991,
+    "sha256": "94075f4d7ec08c130e1aedd0d80398ad9574389da9064f435d121018500f6c65"
+  },
+  "Nepal": {
+    "bytes": 3891138,
+    "sha256": "7b34e37a88a6f68effefe0f19382ad37888d4568de58f370dbd465bbef50bdc2"
+  },
+  "Philippines": {
+    "bytes": 25044905,
+    "sha256": "2a325930e1835ca518b30d7aec7836d52c65c08baf48528fd03e7646bba6b196"
+  },
+  "panel_input.csv": {
+    "bytes": 10077521,
+    "sha256": "93c976f4771300113269bb650264b1fe80209bc0afd7d8a7f6675f93bbb70bbd"
+  },
+  "pair_input.csv": {
+    "bytes": 6679705,
+    "sha256": "fa1beaff1bc0f72e4c9a6316451794ce34d486b56740a9dca499825e2c89887e"
+  },
+  "design.json": {
+    "bytes": 6322,
+    "sha256": "6b9e8d92254fdb871004138f4de4f2656627e4cd8d219ebd089ad913dab53540"
+  }
+}

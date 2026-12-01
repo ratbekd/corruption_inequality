@@ -1,0 +1,25 @@
+country,survey_year,indicator,all,large,medium,small,small_minus_large_pp,inference
+India,2022,bribery_incidence,27.2,36.0,31.1,25.9,-10.100000000000001,Unavailable: profile lacks subgroup SE and covariance
+India,2022,construction_gifts,38.7,27.5,55.7,32.2,4.700000000000003,Unavailable: profile lacks subgroup SE and covariance
+India,2022,government_contract_gifts,45.8,72.6,49.9,43.8,-28.799999999999997,Unavailable: profile lacks subgroup SE and covariance
+India,2022,outage_experience,19.9,26.1,25.9,18.7,-7.400000000000002,Unavailable: profile lacks subgroup SE and covariance
+India,2022,outage_sales_loss,,,,,,Unavailable: profile lacks subgroup SE and covariance
+India,2022,tax_gifts,31.4,42.3,33.6,30.2,-12.099999999999998,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,bribery_incidence,23.9,27.3,23.6,23.6,-3.6999999999999993,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,construction_gifts,30.0,21.7,49.2,17.6,-4.099999999999998,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,government_contract_gifts,34.0,17.3,31.3,38.6,21.3,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,outage_experience,,,,,,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,outage_sales_loss,4.3,3.8,4.6,4.2,0.40000000000000036,Unavailable: profile lacks subgroup SE and covariance
+Kenya,2018,tax_gifts,20.9,23.6,14.4,22.8,-0.8000000000000007,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,bribery_incidence,6.2,27.6,5.1,5.3,-22.3,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,construction_gifts,6.9,33.6,1.7,2.5,-31.1,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,government_contract_gifts,,,,,,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,outage_experience,75.8,85.2,86.3,73.3,-11.900000000000006,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,outage_sales_loss,,,,,,Unavailable: profile lacks subgroup SE and covariance
+Nepal,2023,tax_gifts,4.7,20.2,4.4,3.7,-16.5,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,bribery_incidence,8.3,18.4,5.4,8.6,-9.799999999999999,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,construction_gifts,7.3,0.2,0.7,11.8,11.600000000000001,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,government_contract_gifts,,,,,,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,outage_experience,43.9,43.1,34.1,47.3,4.199999999999996,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,outage_sales_loss,,,,,,Unavailable: profile lacks subgroup SE and covariance
+Philippines,2023,tax_gifts,5.5,3.4,5.4,5.7,2.3000000000000003,Unavailable: profile lacks subgroup SE and covariance

@@ -1,0 +1,12 @@
+{
+  "status": "Additional sensitivity fixed before fitting its coefficients, after main follow-up estimates were inspected",
+  "fixed_at_utc": "2026-11-20T02:25:25.155966+00:00",
+  "reason": "Complete the previously proposed comparison of initial employment with initial sales classifications",
+  "rank": "Initial sales percentile among all cleaned country-sector-wave firms with positive sales; freeze earliest observed interview before growth-survivor selection; missing initial sales rank remains missing.",
+  "models": [
+    "initial_sales_rank",
+    "employment_same_sales_rank_sample",
+    "initial_sales_rank_earlier_classification"
+  ],
+  "outcome": "Same annual log revenue/worker growth, same controls and FE, conditional region-clustered inference; no significance-driven model choice."
+}

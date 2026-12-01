@@ -1,0 +1,20 @@
+SOURCE-BASED IMPLEMENTATION AUDIT — 12 November 2026
+Original design.json is unchanged; design.sha256 preserves its original hash.
+
+1. WBES Latin-1 decoding preserves source bytes; analysis uses ASCII ISO codes.
+   Strict UTF-8 and cp1252 fail on source text. No country-name inference used.
+2. Entire partial Slovakia 2019 tail survey removed, plus malformed final row.
+   Selection is latest eligible within this incomplete extract, not global.
+3. Exact official mappings: graft3 incidence, corr1 tax gifts, corr8 permits.
+   Units are percentages; no additional factor of 100 applied.
+4. Outage-loss indicator is a median (bready_in4_median); planned mean comparison
+   unavailable. No substitution or alternative-outcome search.
+5. pyreadstat is unavailable. Strict local SAV reader handles this source format.
+   Dictionary codes, case count, complete unit count, unique keys, independent
+   numeric stream checkpoints and opcode fixture verified. No separate SPSS
+   package cross-validation is claimed.
+6. Additional, explicitly supplementary Holm check across four secondary
+   difficulty outcomes added for reporting caution after estimates were seen.
+   The original eight-test primary and four-test clinic families are unchanged.
+7. All reported results are cross-sectional conditional diagnostics. Existing
+   country-panel results and the main manuscript have not been overwritten.

@@ -1,0 +1,35 @@
+{
+  "geography_scope": "national",
+  "encoding": "utf-8-sig",
+  "unit_multiplier": 1,
+  "columns": {
+    "country": "cabr",
+    "year": "year",
+    "indicator": "indicator",
+    "size": "subcut",
+    "estimate": "value",
+    "se": "se",
+    "n": "N"
+  },
+  "filters": {
+    "cut": [
+      "Size"
+    ],
+    "method": [
+      "Global"
+    ]
+  },
+  "size_map": {
+    "Small (5-19)": "small",
+    "Medium (20-99)": "medium",
+    "Large (100+)": "large"
+  },
+  "indicator_map": {
+    "bribery_incidence": "graft3",
+    "tax_gifts": "corr1",
+    "construction_gifts": "corr8",
+    "outage_sales_loss": null
+  },
+  "measurement_note": "bready_in4_median is deliberately not substituted for the planned outage-loss mean.",
+  "excluded_source_survey": "Slovak Republic2019"
+}

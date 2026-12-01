@@ -1,0 +1,38 @@
+{
+  "balanced_sd_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.3882674654918706,
+    "upper": 0.37295322837502737
+  },
+  "balanced_sd_b2": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.7499279322333058,
+    "upper": 0.5124331210410403
+  },
+  "balanced_iqr_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.461488845242227,
+    "upper": 0.8752709213163901
+  },
+  "balanced_iqr_b2": {
+    "success": 499,
+    "requested": 499,
+    "lower": -1.488446985964621,
+    "upper": 0.5602893674184974
+  },
+  "balanced_sd_baseline_control_b1": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.22908159513826973,
+    "upper": 0.2818525260317126
+  },
+  "balanced_sd_baseline_control_b2": {
+    "success": 499,
+    "requested": 499,
+    "lower": -0.5883307847403677,
+    "upper": 0.2709204533355094
+  }
+}

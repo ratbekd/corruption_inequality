@@ -1,0 +1,5 @@
+conversion,reliance_pp,ci_low,ci_high,ratio_to_payer_contrast,scenarios_satisfied_of_5,ratio_to_all_contrast
+lambda set to one,0.603319873268388,,,0.746066198468292,2.0,
+loss per unit of supply lost varies by size,1.578332557714871,-0.6423799373597415,3.7990450527894835,1.9517682467078932,3.0,
+measured common lambda,11.818831171565696,,,14.615183144457815,4.0,
+"lambda set to one, all establishments",0.18911560596443863,0.030265192909849668,0.34796601901902763,,,1.4341047309194217
